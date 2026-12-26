@@ -1,11 +1,11 @@
 {
  "issue": 2,
  "date": "Saturday 26 December 2026",
- "built": "at 5:26 pm Riyadh time",
+ "built": "at 11:05 pm Riyadh time, evening edition",
  "summary": [
-  "The coalition shot down a Houthi cruise missile fired towards the Riyadh region.",
-  "Electricity and water prices go up on Friday, with a new fixed monthly charge.",
-  "On X, Al-Ittihad fans are pushing for Anis Hadj Moussa, and people are leaving each other كرتون تمر for Ramadan."
+  "Debris from a Houthi missile killed two women and injured 24 people in Riyadh this afternoon.",
+  "Electricity and water prices go up on Friday, salaries arrive tomorrow, and rain is expected from Monday.",
+  "The talk: an ambassador’s answer about New Year, a food truck that “makes SAR 50,000 a day”, and Anis Hadj Moussa at number one on X."
  ],
  "figures": [
   {
@@ -30,22 +30,45 @@
      "stories": [
       {
        "status": "Confirmed",
-       "tag": "New",
-       "h": "A Houthi cruise missile aimed at the Riyadh region is shot down",
-       "what": "The Saudi-led coalition said on Saturday afternoon that air defences destroyed a cruise missile the Houthis had fired towards the Riyadh region. Its short statement gives no time or place for the interception and doesn't mention injuries or damage.",
-       "why": "It came a day after a drone aimed at Riyadh was shot down.",
+       "tag": "Update",
+       "h": "Missile debris kills two women and injures 24 in Riyadh",
+       "what": "Pieces of a Houthi cruise missile fell on Riyadh this afternoon after it was shot down. Civil Defence says the two women were Egyptian and Syrian, eight of the injured are Saudi, and civilian buildings had limited damage. The first statement, at 2:28 pm, mentioned no injuries, and neither did this page until now.",
+       "why": "The Houthis say they were aiming at two power stations, in answer to strikes on power stations in Yemen. The BBC reports that phones in Riyadh gave no warning this time.",
+       "next": "The deputy governor of Riyadh visited the injured tonight. The Gulf states, Egypt and Jordan condemned the attack.",
        "sources": [
         {
-         "n": "Sabq",
-         "u": "https://sabq.org/article/1ergpnu"
+         "n": "Ajel, Civil Defence statement",
+         "u": "https://ajel.sa/local/pi6oafa5s"
         },
         {
-         "n": "Asharq Al-Awsat",
-         "u": "https://aawsat.com/%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A/%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D8%AC/5357077-%D8%A7%D9%84%D8%AA%D8%AD%D8%A7%D9%84%D9%81-%D8%A7%D8%B9%D8%AA%D8%B1%D8%A7%D8%B6-%D9%88%D8%AA%D8%AF%D9%85%D9%8A%D8%B1-%D8%B5%D8%A7%D8%B1%D9%88%D8%AE-%D9%83%D8%B1%D9%88%D8%B2-%D8%AD%D9%88%D8%AB%D9%8A-%D8%A3%D9%8F%D8%B7%D9%84%D9%82-%D8%A8%D8%A7%D8%AA%D8%AC%D8%A7%D9%87-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6"
+         "n": "Asharq Al-Awsat in English",
+         "u": "https://english.aawsat.com/gulf/5357151-civil-defense-2-women-killed-24-injured-debris-intercepted-houthi-missile-riyadh"
         },
         {
-         "n": "The Saudi Post on X",
-         "u": "https://x.com/TheSaudi_post/status/2136788143445839897"
+         "n": "BBC Arabic",
+         "u": "https://www.bbc.com/arabic/articles/cm200w28pj07o"
+        },
+        {
+         "n": "Saudi Press Agency, on the visit",
+         "u": "https://www.spa.gov.sa/N2765392"
+        }
+       ],
+       "ksa": true
+      },
+      {
+       "status": "Confirmed",
+       "tag": "New",
+       "h": "The coalition acts against four ships heading for a Houthi port",
+       "what": "The Saudi-led coalition says it dealt with four ships that were smuggling supplies to Ras Isa port in Yemen. They had entered without permits and avoided the UN inspection system. It did not say what it did to them, or what they carried.",
+       "why": "The coalition says it will act against any other ship that does the same.",
+       "sources": [
+        {
+         "n": "Ajel, coalition statement",
+         "u": "https://ajel.sa/local/j7xhlvxbk"
+        },
+        {
+         "n": "BBC Arabic",
+         "u": "https://www.bbc.com/arabic/articles/cm200w28pj07o"
         }
        ],
        "ksa": true
@@ -155,21 +178,17 @@
       {
        "status": "Reported",
        "tag": "Update",
-       "h": "Taiz: seven killed in a strike on a school",
-       "what": "Two medical sources told Reuters that seven people died when a school in the Yemeni city was hit on Saturday. The reports I read don't say who fired. This morning's story was the Houthis taking the peak above the city.",
+       "h": "Taiz: Yemen blames a Houthi drone for the school strike",
+       "what": "The Yemeni government says a Houthi drone hit a school full of displaced families on Saturday, killing seven people and injuring 60. Earlier reports did not say who fired.",
        "why": "The UN chief says about a million people in Taiz are trapped by the fighting.",
        "sources": [
         {
+         "n": "BBC Arabic",
+         "u": "https://www.bbc.com/arabic/articles/cm200w28pj07o"
+        },
+        {
          "n": "Times of Israel live, from Reuters",
          "u": "https://www.timesofisrael.com/liveblog-december-26-2026/"
-        },
-        {
-         "n": "EA WorldView",
-         "u": "https://eaworldview.com/2026/12/us-war-on-iran-israel-eisenkot-visits-trump/"
-        },
-        {
-         "n": "Yemen Monitor",
-         "u": "https://www.yemenmonitor.com/en/Details/ArtMID/908/ArticleID/192063"
         }
        ]
       }
@@ -179,58 +198,240 @@
   },
   {
    "title": "السالفة",
-   "note": "From the live list of Saudi trends on X, captured today at about 4:50 pm. #٢٠٣٠_بلا_نقاب was also near the top, but it looks like an organised campaign, so it is only mentioned here.",
+   "note": "What people are arguing about tonight, and what they say. The counts are readers’ comments on Al-Marsd, a Saudi news site, read at about 10:55 pm.",
    "groups": [
     {
+     "name": "The arguments",
+     "stories": [
+      {
+       "status": "Reported",
+       "tag": "New",
+       "h": "After the missile: where was the alarm, and should Riyadh Season stop?",
+       "what": "The statement about the two women and the 24 injured is one of the most discussed stories of the day.",
+       "say": "The most liked comment wants the celebrations in Riyadh stopped until the war is won. Others ask where the phone alarm was, and some want lessons moved online.",
+       "heat": "73 comments",
+       "sources": [
+        {
+         "n": "Al-Marsd, with the comments",
+         "u": "https://al-marsd.com/article/273519"
+        }
+       ]
+      },
+      {
+       "status": "Reported",
+       "tag": "New",
+       "h": "سلطان بن سعد: “December is just like January”",
+       "what": "A reporter asked the Saudi ambassador to Kuwait where he will spend New Year. Anywhere, he said: the days we wait for are Ramadan and the two Eids, and the rest are all the same.",
+       "say": "Almost everybody praised him. The answer was still among the top trends on X tonight.",
+       "heat": "56 comments",
+       "sources": [
+        {
+         "n": "Al-Marsd, with the video",
+         "u": "https://al-marsd.com/article/273510"
+        }
+       ]
+      },
+      {
+       "status": "Reported",
+       "tag": "New",
+       "h": "فود ترك: “I made SAR 50,000 in one day”",
+       "what": "A food truck owner says he earned SAR 9,265 yesterday, close to 30,000 on a weekend day, and 50,000 a day in his first two weeks. The interviewer looked doubtful too.",
+       "say": "Hardly anybody believes him. One reader worked out that he would have to sell a SAR 30 meal every ten seconds, for 12 hours. Another asked if we should all quit our jobs and buy a truck.",
+       "heat": "61 comments",
+       "sources": [
+        {
+         "n": "Al-Marsd, with the video",
+         "u": "https://al-marsd.com/article/273426"
+        }
+       ]
+      },
+      {
+       "status": "Reported",
+       "tag": "New",
+       "h": "غازي الذيابي sits, and two men stand behind him",
+       "what": "A clip of the Snapchat star at an event, prayer beads in hand and two men standing behind his chair, is the most discussed story of the evening.",
+       "say": "Most call it showing off. Many ask why famous people are news at all, and some say the money should go to soldiers on the southern border.",
+       "heat": "78 comments",
+       "sources": [
+        {
+         "n": "Al-Marsd, with the video",
+         "u": "https://al-marsd.com/article/273536"
+        }
+       ]
+      },
+      {
+       "status": "Reported",
+       "tag": "New",
+       "h": "Left in the desert for seven days by his best friend",
+       "what": "A Saudi man says his car broke down far from any road, and that the friend who was with him drove off and never came back. He tells how he survived for a week.",
+       "say": "Split. Many think the story is made up for views. Others want the friend questioned, and one wants to hear his side first.",
+       "heat": "74 comments",
+       "sources": [
+        {
+         "n": "Al-Marsd, with the video",
+         "u": "https://al-marsd.com/article/273492"
+        }
+       ]
+      },
+      {
+       "status": "Reported",
+       "tag": "New",
+       "h": "الصياهد: a camel knocks a man down in front of the crowd",
+       "what": "People were running ahead of a herd at the King Abdulaziz Camel Festival on Friday when one camel hit a man and ran over him. How he is now is not known.",
+       "say": "It turned into a row about the festival itself. The most liked comments call it backward and a waste of money, and others feel sorry for the camels.",
+       "heat": "58 comments",
+       "sources": [
+        {
+         "n": "Al-Marsd, with the video",
+         "u": "https://al-marsd.com/article/273450"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Football",
      "stories": [
       {
        "status": "Rumour",
-       "tag": "New",
-       "h": "#AnisToAlittihad: Al-Ittihad fans want Anis Hadj Moussa",
-       "what": "Al-Ittihad fans are pushing the club to sign the Algerian winger from Feyenoord in January, with about 22,000 posts. Erem News says the club has reopened talks. Turkish journalists say he prefers Besiktas, for a fee of 28 to 30 million euros.",
-       "why": "A move to Al-Ittihad fell through last summer. His contract runs to 2030.",
+       "tag": "Update",
+       "h": "#BringAnisToIttihad is number one tonight",
+       "what": "Al-Ittihad fans started a second hashtag for Anis Hadj Moussa, with about 14,500 posts so far. The first one had 22,000. Erem News says the club has reopened talks, and Turkish journalists say the Feyenoord winger prefers Besiktas.",
+       "say": "Fans want the stadium to push too: last week a fan account asked everyone to chant his name in minute 23.",
+       "why": "A move to Al-Ittihad fell through in September.",
+       "heat": "No. 1 on X",
        "sources": [
-        {
-         "n": "Awras",
-         "u": "https://www.awras.com/%D8%AD%D8%A7%D8%AC-%D9%85%D9%88%D8%B3%D9%89-%D9%8A%D9%85%D9%86%D8%AD-%D8%A7%D9%84%D8%B6%D9%88%D8%A1-%D8%A7%D9%84%D8%A3%D8%AE%D8%B6%D8%B1-%D9%84%D9%86%D8%A7%D8%AF%D9%8D-%D8%AA%D8%B1%D9%83%D9%8A/"
-        },
         {
          "n": "Erem News",
          "u": "https://www.eremnews.com/sports/o3etfc7"
-        }
-       ]
-      },
-      {
-       "status": "Reported",
-       "tag": "Update",
-       "h": "#SaveTaiz: still top of the list, but it is a campaign",
-       "what": "The hashtag has been trending in Saudi Arabia for about 22 hours. It's an organised Yemeni campaign to draw attention to civilians in the city, so it isn't ranked first here.",
-       "sources": [
-        {
-         "n": "GetDayTrends",
-         "u": "https://getdaytrends.com/saudi-arabia/trend/%23SaveTaiz/"
         },
         {
-         "n": "EA WorldView, on Taiz",
-         "u": "https://eaworldview.com/2026/12/us-war-on-iran-israel-eisenkot-visits-trump/"
+         "n": "Al-Ittihad fan account on X",
+         "u": "https://x.com/ittihadWLD/status/2134708996485390833"
+        },
+        {
+         "n": "GetDayTrends",
+         "u": "https://getdaytrends.com/saudi-arabia/"
         }
        ]
       },
       {
        "status": "Reported",
        "tag": "Update",
-       "h": "الممر الشرفي: Al-Nassr fans asked for it, and now the club reportedly says no",
-       "what": "Al-Nassr fans campaigned on X for Al-Hilal to give the Super Cup winners a guard of honour. Journalist Abdulaziz Al-Mrisel, who is close to Al-Nassr, says the club would refuse it from anybody. Neither club has said anything official that I could find.",
-       "why": "The rules leave it to the other team. The last one for a Super Cup winner was in 2023, when Al-Adalah lined up for Al-Ittihad.",
-       "next": "Al-Nassr host the derby on Friday 1 January at Al-Awwal Park.",
+       "h": "الممر الشرفي: should Al-Hilal applaud Al-Nassr on Friday?",
+       "what": "Fans asked for a guard of honour for the Super Cup winners. TV pundits close to Al-Nassr now say the club doesn’t want one. Neither club has said anything official that I could find.",
+       "say": "Al-Hilal fans mostly say no, because to them it was a small tournament. One suggests that Al-Hilal and Al-Ahli do it together.",
+       "next": "The derby is on Friday 1 January at Al-Awwal Park.",
+       "heat": "63 comments",
        "sources": [
+        {
+         "n": "Al-Marsd, with the comments",
+         "u": "https://al-marsd.com/article/273440"
+        },
+        {
+         "n": "Al-Marsd, pundits’ debate",
+         "u": "https://al-marsd.com/article/273444"
+        },
         {
          "n": "Kooora",
          "u": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%85%D9%81%D8%A7%D8%AC%D8%A7%D9%94%D8%A9--%D8%A7%D9%84%D9%86%D8%B5%D8%B1-%D9%8A%D8%B1%D9%81%D8%B6-%D8%A7%D9%84%D9%85%D9%85%D8%B1-%D8%A7%D9%84%D8%B4%D8%B1%D9%81%D9%8A-%D9%85%D9%86-%D8%A7%D9%84%D9%87%D9%84%D8%A7%D9%84-%D8%A8%D8%B9%D8%AF-%D8%A7%D9%84%D8%B3%D9%88%D8%A8%D8%B1-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A/blt31ca01ff0136372b"
+        }
+       ]
+      },
+      {
+       "status": "Confirmed",
+       "tag": "New",
+       "h": "Al-Nassr’s coach calls tomorrow’s match “ridiculous”",
+       "what": "Ange Postecoglou says his players are exhausted, four days after the Super Cup final and five before the derby, and that nobody asked him about the date. Ronaldo is injured and out. Ten youngsters were called up to training.",
+       "next": "Al-Nassr v Al-Wasl, Asian Champions League, Sunday at 7 pm in Riyadh.",
+       "sources": [
+        {
+         "n": "Asharq Al-Awsat",
+         "u": "https://aawsat.com/node/5357142"
         },
         {
-         "n": "365Scores",
-         "u": "https://www.365scores.com/ar/news/magazine/%D8%A7%D9%84%D9%86%D8%B5%D8%B1-%D9%8A%D8%B1%D9%81%D8%B6-%D8%A7%D9%84%D9%85%D9%85%D8%B1-%D8%A7%D9%84%D8%B4%D8%B1%D9%81%D9%8A-%D9%82%D8%A8%D9%84-%D8%AF%D9%8A%D8%B1%D8%A8%D9%8A-%D8%A7%D9%84%D9%87%D9%84/"
+         "n": "Okaz, on Ronaldo",
+         "u": "https://www.okaz.com.sa/sport/na/2282723"
+        },
+        {
+         "n": "CNN Arabic",
+         "u": "https://arabic.cnn.com/sport/article/2026/12/26/ange-postecoglou-date-of-the-al-nassr-al-wasl-match"
+        },
+        {
+         "n": "Arriyadiyah, on the youngsters",
+         "u": "https://arriyadiyah.com/907894/%D8%A8%D9%88%D8%B3%D8%AA%D9%8A%D9%83%D9%88%D8%AC%D9%84%D9%88-%D9%8A%D8%B3%D8%AA%D8%B9%D9%8A%D9%86-%D8%A8%D9%80-10-%D8%B5%D8%A7%D8%B9%D8%AF%D9%8A%D9%86"
+        }
+       ]
+      },
+      {
+       "status": "Reported",
+       "tag": "New",
+       "h": "حسان تمبكتي got married in Paris",
+       "what": "Al-Hilal and Saudi defender Hassan Tambakti signed his marriage contract in Paris on Thursday, says @AZK_SA, with photos. The post has about 288,000 views.",
+       "sources": [
+        {
+         "n": "Abdullah Al-Khmais on X",
+         "u": "https://x.com/AZK_SA/status/2136564119226769676"
+        }
+       ],
+       "say": "Not all kind, in the few replies I could read. One said players are overpaid, and another asked why he didn’t marry someone local."
+      }
+     ]
+    },
+    {
+     "name": "Songs, shows and stories",
+     "stories": [
+      {
+       "status": "Confirmed",
+       "tag": "Update",
+       "h": "أصالة and جنات are banned from singing in Egypt",
+       "what": "Egypt’s musicians’ union has stopped both singers from working there while it investigates. An old clip shows them laughing about a singer they don’t name, and people link it to Mohamed Mounir, who died this month. Asala says she admired him and never meant him.",
+       "say": "Saudi readers mostly ask why an insult to a singer makes more noise than an insult to religion. Some say Egypt’s media wants a distraction.",
+       "next": "Jannat is called to a hearing on Monday.",
+       "heat": "52 comments",
+       "sources": [
+        {
+         "n": "Asharq Al-Awsat",
+         "u": "https://aawsat.com/node/5357193"
+        },
+        {
+         "n": "Okaz",
+         "u": "https://www.okaz.com.sa/variety/na/2282755"
+        },
+        {
+         "n": "Al-Marsd, her answer",
+         "u": "https://al-marsd.com/article/273452"
+        }
+       ]
+      },
+      {
+       "status": "Reported",
+       "tag": "New",
+       "h": "أحلام greets سعيد العويران from the stage",
+       "what": "She filled the theatre in Riyadh on Friday, sang 29 songs, and greeted the player whose goal against Belgium in 1994 everybody still knows.",
+       "say": "“What did he achieve, one lucky goal?” is the most liked comment. Others name the players who deserve it more, and some are upset that concerts go on while missiles fall.",
+       "heat": "54 comments",
+       "sources": [
+        {
+         "n": "Al-Marsd, with the video",
+         "u": "https://al-marsd.com/article/273489"
+        },
+        {
+         "n": "Almowaten, on the concert",
+         "u": "https://www.almowaten.net/2026/12/%D9%85%D9%88%D8%B3%D9%85-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6-%D8%AD%D9%81%D9%84-%D8%A3%D8%AD%D9%84%D8%A7%D9%85-%D9%83%D8%A7%D9%85%D9%84-%D8%A7%D9%84%D8%B9%D8%AF%D8%AF-%D9%81%D9%8A-%D9%84%D9%8A%D9%84%D8%A9/"
+        }
+       ]
+      },
+      {
+       "status": "Confirmed",
+       "tag": "New",
+       "h": "That Camila Cabello concert in AlUla never happened",
+       "what": "A clip seen more than 5 million times on X claims to show her on stage in AlUla. CNN traced it to a concert in Amsterdam in the summer of 2025.",
+       "heat": "5 million views",
+       "sources": [
+        {
+         "n": "CNN Arabic",
+         "u": "https://arabic.cnn.com/entertainment/article/2026/12/26/old-video-circulating-with-claim-camila-cabello-concert-saudi-arabia"
         }
        ]
       },
@@ -243,9 +444,22 @@
        "sources": [
         {
          "n": "GetDayTrends",
-         "u": "https://getdaytrends.com/saudi-arabia/trend/%D9%83%D8%B1%D8%AA%D9%88%D9%86%20%D8%AA%D9%85%D8%B1/"
+         "u": "https://getdaytrends.com/saudi-arabia/"
         }
        ]
+      },
+      {
+       "status": "Reported",
+       "tag": "New",
+       "h": "رمضان is coming back to winter",
+       "what": "A post about a cold Ramadan with short days in 2027 got about 26,000 views in under half an hour.",
+       "sources": [
+        {
+         "n": "Saudi News on X",
+         "u": "https://x.com/SaudiNews50/status/2136817156062843253"
+        }
+       ],
+       "say": "Mostly a prayer to live to see the month. One called it the best winter for fasting."
       },
       {
        "status": "Confirmed",
@@ -262,34 +476,69 @@
          "u": "https://www.al-jazirahonline.com/2026/12/26/560464/"
         }
        ]
-      },
-      {
-       "status": "Reported",
-       "tag": "New",
-       "h": "حسان تمبكتي got married in Paris",
-       "what": "Al-Hilal and Saudi defender Hassan Tambakti signed his marriage contract in Paris on Thursday, says @AZK_SA, with photos. The post has about 288,000 views. People on X weren't all kind in the few replies I could read: one said players are overpaid, and another asked why he didn't marry someone local.",
-       "sources": [
-        {
-         "n": "Abdullah Al-Khmais on X",
-         "u": "https://x.com/AZK_SA/status/2136564119226769676"
-        }
-       ]
-      },
-      {
-       "status": "Reported",
-       "tag": "New",
-       "h": "رمضان is coming back to winter",
-       "what": "A post by @SaudiNews50 about a cold, short-day Ramadan in 2027 got about 26,000 views in under half an hour. People on X mostly answered with a prayer to live to see the month, and one called it the best winter for fasting.",
-       "sources": [
-        {
-         "n": "Saudi News on X",
-         "u": "https://x.com/SaudiNews50/status/2136817156062843253"
-        }
-       ]
       }
      ]
     }
-   ]
+   ],
+   "trends": [
+    {
+     "name": "ورد كيد المعتدين، على الأعيان المدنية",
+     "t": "Prayers and phrases from the statements about the missile."
+    },
+    {
+     "name": "عميد البلد، عميد الأندية",
+     "t": "Al-Ittihad’s nickname. The club started the countdown to its 100th birthday tonight with a 99-second video.",
+     "n": "Akhbaar24",
+     "u": "https://www.akhbaar24.com/%D8%B3%D8%A8%D9%88%D8%B1%D8%AA-24/%D8%A7%D9%84%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9/%D8%A8%D9%81%D9%8A%D8%AF%D9%8A%D9%88-%D8%A7%D9%84%D9%8099-%D8%AB%D8%A7%D9%86%D9%8A%D8%A9-%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF-%D9%8A%D8%B7%D9%84%D9%82-%D8%B3%D8%A7%D8%B9%D8%A9-%D8%A7%D9%84%D8%B9%D8%AF-%D8%A7%D9%84%D8%AA%D9%86%D8%A7%D8%B2%D9%84%D9%8A-%D9%86%D8%AD%D9%88-%D8%A7%D9%84%D9%85%D8%A6%D9%88%D9%8A%D8%A9-780235"
+    },
+    {
+     "name": "هال سيتي، ليفربول، توتنهام، سندرلاند",
+     "t": "The Premier League’s Boxing Day matches. Hull held Liverpool 1-1.",
+     "n": "Akhbaar24",
+     "u": "https://www.akhbaar24.com/%D8%B3%D8%A8%D9%88%D8%B1%D8%AA-24/%D8%A7%D9%84%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D9%8A%D8%A9/%D9%87%D8%A7%D9%84-%D8%B3%D9%8A%D8%AA%D9%8A-%D9%8A%D9%81%D8%B1%D8%B6-%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D8%AF%D9%84-%D8%B9%D9%84%D9%89-%D9%84%D9%8A%D9%81%D8%B1%D8%A8%D9%88%D9%84-%D9%81%D9%8A-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D8%A5%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A-780252"
+    },
+    {
+     "name": "هاري بوتر",
+     "t": "The new HBO series has started. Asharq Al-Awsat’s critic was won over by the first two episodes.",
+     "n": "Asharq Al-Awsat",
+     "u": "https://aawsat.com/node/5357084"
+    },
+    {
+     "name": "جواو",
+     "t": "João Félix has the most assists in the Saudi league after 16 rounds: nine.",
+     "n": "Akhbaar24",
+     "u": "https://www.akhbaar24.com/%D8%B3%D8%A8%D9%88%D8%B1%D8%AA-24/%D8%A7%D9%84%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9/%D8%AC%D9%88%D8%A7%D9%88-%D9%81%D9%8A%D9%84%D9%8A%D9%83%D8%B3-%D9%8A%D8%AA%D8%B5%D8%AF%D8%B1-%D9%82%D8%A7%D8%A6%D9%85%D8%A9-%D8%B5%D9%86%D8%A7%D8%B9-%D8%A7%D9%84%D8%A3%D9%87%D8%AF%D8%A7%D9%81-%D8%A8%D8%B9%D8%AF-16-%D8%AC%D9%88%D9%84%D8%A9-780242"
+    },
+    {
+     "name": "هازارد",
+     "t": "Eden Hazard said he was at Ronaldo’s level, but not Messi’s.",
+     "n": "Asharq Al-Awsat",
+     "u": "https://aawsat.com/node/5356913"
+    },
+    {
+     "name": "ليبرون",
+     "t": "LeBron James went back to Los Angeles with Philadelphia and beat the Lakers 126-104.",
+     "n": "Asharq Al-Awsat",
+     "u": "https://aawsat.com/node/5357054"
+    },
+    {
+     "name": "الجيش السوداني، آبي أحمد",
+     "t": "Sudan accuses Ethiopia of letting its enemy attack from Ethiopian land. Ethiopia denies it.",
+     "n": "Asharq Al-Awsat",
+     "u": "https://aawsat.com/node/5357179"
+    },
+    {
+     "name": "شهر رجب، الأشهر الحرم",
+     "t": "It is 17 Rajab, one of the four sacred months."
+    },
+    {
+     "name": "#SaveTaiz",
+     "t": "An organised Yemeni campaign about the siege of Taiz, not Saudi talk.",
+     "n": "GetDayTrends",
+     "u": "https://getdaytrends.com/saudi-arabia/"
+    }
+   ],
+   "skip": "Trending, but I couldn’t find out why: هوم فايبر، الشبكات العصبيه، الحركات القصيره، أستراليا، الجنسيه الواحده، تاليسكا. Left out: adverts, loan spam and the names of private people."
   },
   {
    "title": "Yours",
@@ -342,16 +591,41 @@
       {
        "status": "Reported",
        "tag": "New",
-       "h": "Derby week: Al-Hilal lead, Al-Nassr worry about Angelo",
-       "what": "Al-Hilal go into Friday's derby three points ahead of Al-Nassr, after beating Al-Riyadh 4-0 on Monday. Al-Nassr are waiting for scans on winger Angelo Gabriel, who hurt a muscle in the Super Cup final.",
+       "h": "Inzaghi has his appendix out and may miss the derby",
+       "what": "Al-Hilal’s coach had the operation in Italy. The team starts training again on Sunday without him, and he isn’t expected on the bench against Al-Nassr on Friday. He has asked his assistants for a study of Al-Nassr’s last matches.",
+       "why": "Al-Hilal are three points ahead of Al-Nassr.",
        "sources": [
         {
-         "n": "Kooora",
-         "u": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D9%82%D8%AF%D9%85/%D9%81%D8%B1%D9%8A%D9%82/%D8%A7%D9%84%D8%A7%D9%94%D9%87%D9%84%D9%8A/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/aj1bdyuwq8pdwycaa9kba8uni"
+         "n": "Slaati",
+         "u": "https://slaati.com/2026/12/26/p2889024.html/"
+        }
+       ]
+      },
+      {
+       "status": "Reported",
+       "tag": "New",
+       "h": "Al-Ahli wait before deciding on their coach",
+       "what": "The board will not decide if Marino Pusic stays until the new sporting director, Laurence Stewart, has started.",
+       "sources": [
+        {
+         "n": "Akhbaar24",
+         "u": "https://www.akhbaar24.com/%D8%B3%D8%A8%D9%88%D8%B1%D8%AA-24/%D8%A7%D9%84%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9/%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A-%D9%8A%D8%A4%D8%AC%D9%84-%D9%82%D8%B1%D8%A7%D8%B1-%D8%A5%D9%82%D8%A7%D9%84%D8%A9-%D8%A8%D9%88%D8%B3%D9%8A%D8%AA%D8%B4-%D9%84%D8%AD%D9%8A%D9%86-%D9%88%D8%B5%D9%88%D9%84-%D8%B3%D8%AA%D9%8A%D9%88%D8%A7%D8%B1%D8%AA-780213"
+        }
+       ]
+      },
+      {
+       "status": "Confirmed",
+       "tag": "Update",
+       "h": "Boxing Day: Brighton go second, Hull hold Liverpool",
+       "what": "Brighton won 4-0 at Fulham and are four points behind Arsenal, who play Crystal Palace on Sunday. Hull drew 1-1 with Liverpool, and Villa beat Leeds 2-0. Newcastle against Manchester City hadn’t finished when this was made.",
+       "sources": [
+        {
+         "n": "Asharq Al-Awsat",
+         "u": "https://aawsat.com/node/5357174"
         },
         {
-         "n": "Mala3eb",
-         "u": "https://www.mala3eb.com/Section_114/%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A/%D9%82%D8%B1%D8%A7%D8%B1-%D8%B9%D8%A7%D8%AC%D9%84-%D9%85%D9%86-%D8%A5%D9%86%D8%B2%D8%A7%D8%AC%D9%8A-%D9%81%D9%8A-%D8%A7%D9%84%D9%87%D9%84%D8%A7%D9%84-%D8%A8%D8%B9%D8%AF-%D8%B1%D8%A8%D8%A7%D8%B9%D9%8A%D8%A9-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6-%D9%88%D9%82%D8%A8%D9%84-%D8%AF%D9%8A%D8%B1%D8%A8%D9%8A-%D8%A7%D9%84%D9%86%D8%B5%D8%B1_243142"
+         "n": "Akhbaar24",
+         "u": "https://www.akhbaar24.com/%D8%B3%D8%A8%D9%88%D8%B1%D8%AA-24/%D8%A7%D9%84%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D9%8A%D8%A9/%D9%87%D8%A7%D9%84-%D8%B3%D9%8A%D8%AA%D9%8A-%D9%8A%D9%81%D8%B1%D8%B6-%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D8%AF%D9%84-%D8%B9%D9%84%D9%89-%D9%84%D9%8A%D9%81%D8%B1%D8%A8%D9%88%D9%84-%D9%81%D9%8A-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D8%A5%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A-780252"
         }
        ]
       },
@@ -376,22 +650,6 @@
         {
          "n": "iMiaSanMia on X, from Omrop Fryslân",
          "u": "https://x.com/iMiaSanMia/status/2136539534489743374"
-        }
-       ]
-      },
-      {
-       "status": "Confirmed",
-       "tag": "New",
-       "h": "Villa beat Leeds 2-0, with a gift of an own goal",
-       "what": "Nicolas Jackson scored first, then Leeds midfielder Ilia Gruev rolled a back pass into his own empty net. Villa are now 13 league games unbeaten. The other six Premier League games today hadn't finished when this was made.",
-       "sources": [
-        {
-         "n": "TNT Sports",
-         "u": "https://www.tntsports.co.uk/football/premier-league/2026-2027/aston-villa-leeds-united_mtc21883351/live-commentary.shtml"
-        },
-        {
-         "n": "Bleacher Report",
-         "u": "https://bleacherreport.com/game/aston-villa-vs-leeds-united-2026-12-26-15-00"
         }
        ]
       }
@@ -464,21 +722,75 @@
  ],
  "also": [
   {
-   "t": "Pensions and social insurance payments will arrive early, on Thursday 31 December, because the usual date falls on a Friday, says @SaudiNews50.",
-   "n": "Saudi News on X",
-   "u": "https://x.com/SaudiNews50/status/2136819657298362852",
+   "t": "Government salaries arrive tomorrow, Sunday. Pensions, social insurance, social security and ساند come on Thursday.",
+   "n": "Saudi News on Telegram",
+   "u": "https://t.me/SaudiNews50/84100",
+   "ksa": true
+  },
+  {
+   "t": "Thunderstorms are expected on Monday and Tuesday in nine regions: Makkah, Madinah, Tabuk, Al-Jouf, the Northern Borders, Hail, Qassim, and the north of Riyadh and the Eastern Province.",
+   "n": "Sabq",
+   "u": "https://sabq.org/article/6ry8qck",
+   "ksa": true
+  },
+  {
+   "t": "Riyadh landowners have five days left to pay the white land fee.",
+   "n": "Saudi News on Telegram",
+   "u": "https://t.me/SaudiNews50/84094",
+   "ksa": true
+  },
+  {
+   "t": "Pupils have 45 days of holidays left this school year: nine in January, four for Founding Day, and 16 for each Eid.",
+   "n": "Saudi News on Telegram",
+   "u": "https://t.me/SaudiNews50/84087",
+   "ksa": true
+  },
+  {
+   "t": "Customs reminds online shoppers that every order from abroad pays 15% VAT, plus a handling fee of SAR 15 to 500.",
+   "n": "Ajel",
+   "u": "https://ajel.sa/thehour/gl2sff0y5",
+   "ksa": true
+  },
+  {
+   "t": "A man was caught lighting a fire in the wrong place in the Tuwaiq reserve, and many readers felt sorry for him: “What plants? It’s bare ground.”",
+   "n": "Al-Marsd",
+   "u": "https://al-marsd.com/article/273486",
+   "ksa": true
+  },
+  {
+   "t": "Snapchat star Reem Al-Sayari says she lent a friend a SAR 100,000 diamond set and got a fake one back; most readers don’t believe her.",
+   "n": "Al-Marsd",
+   "u": "https://al-marsd.com/article/273434",
+   "ksa": true
+  },
+  {
+   "t": "A court made two people pay SAR 230,000 for the other side’s lawyer, because they kept suing over the same thing.",
+   "n": "Al-Marsd",
+   "u": "https://al-marsd.com/article/273435",
+   "ksa": true
+  },
+  {
+   "t": "Prince Nawaf bin Mohammed tells how Al-Hilal got its name: it was “Al-Olympi” until King Saud asked for an Arabic one.",
+   "n": "Al-Marsd",
+   "u": "https://al-marsd.com/article/273507",
+   "ksa": true
+  },
+  {
+   "t": "Djokovic and Alcaraz are in Riyadh for the Six Kings Slam, which starts on Sunday and ends on Wednesday.",
+   "n": "Asharq Al-Awsat",
+   "u": "https://aawsat.com/node/5357183",
+   "ksa": true
+  },
+  {
+   "t": "Achraf Hakimi was photographed visiting the Prophet’s Mosque in Madinah.",
+   "n": "Akhbaar24",
+   "u": "https://www.akhbaar24.com/%D8%B3%D8%A8%D9%88%D8%B1%D8%AA-24/%D8%A7%D9%84%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9/%D8%A3%D8%B4%D8%B1%D9%81-%D8%AD%D9%83%D9%8A%D9%85%D9%8A-%D9%8A%D8%B2%D9%88%D8%B1-%D8%A7%D9%84%D9%85%D8%B3%D8%AC%D8%AF-%D8%A7%D9%84%D9%86%D8%A8%D9%88%D9%8A-780228",
    "ksa": true
   },
   {
    "t": "Sabq rejects a Telegraph report that the Crown Prince hasn't been seen since 17 December, and says SPA recorded his activities in Riyadh from 22 to 24 December.",
    "n": "Sabq",
    "u": "https://sabq.org/article/69b000x",
-   "ksa": true
-  },
-  {
-   "t": "The weather centre expects dust in most regions today, and thick fog at night in parts of the Eastern Province.",
-   "n": "Okaz",
-   "u": "https://www.okaz.com.sa/local/na/2282657",
    "ksa": true
   },
   {
@@ -494,57 +806,15 @@
    "ksa": true
   },
   {
-   "t": "Saudi customs made 887 seizures at border crossings and ports in a week, including drugs, tobacco and cash.",
-   "n": "Al-Jazirah",
-   "u": "https://www.al-jazirahonline.com/2026/12/26/560467/",
-   "ksa": true
-  },
-  {
-   "t": "A study estimates that 1.17 million falls a year in Saudi Arabia need medical care, and about four in ten of them break a bone.",
-   "n": "Okaz",
-   "u": "https://www.okaz.com.sa/local/na/2282704",
-   "ksa": true
-  },
-  {
    "t": "Riyadh is upgrading 12 km of Sheikh Jaber Al-Ahmad Al-Sabah Road, from Thumamah Road to Khurais Road, with four main lanes each way, says @SaudiNews50.",
    "n": "Saudi News on X",
    "u": "https://x.com/SaudiNews50/status/2136810670603620492",
    "ksa": true
   },
   {
-   "t": "The Crown Prince took a call from Ethiopian leader Abiy Ahmed on Thursday, about events in the region.",
-   "n": "Asharq Al-Awsat",
-   "u": "https://aawsat.com/node/5356516",
-   "ksa": true
-  },
-  {
-   "t": "The Crown Prince met FIFA president Gianni Infantino in Riyadh on Thursday to discuss sport.",
-   "n": "Asharq Al-Awsat",
-   "u": "https://aawsat.com/node/5356532",
-   "ksa": true
-  },
-  {
-   "t": "Prince Sattam University in Al-Kharj has 40 lecturer jobs open to men and women.",
-   "n": "Okaz",
-   "u": "https://okaz.com.sa/local/na/2282552",
-   "ksa": true
-  },
-  {
    "t": "The King Salman relief centre is handing out vouchers for winter clothes in central and southern Gaza.",
    "n": "The Saudi Post on X",
    "u": "https://x.com/TheSaudi_post/status/2136780562656342170",
-   "ksa": true
-  },
-  {
-   "t": "Seven Saudi aid trucks with 5,040 food parcels have reached Hadramout in Yemen.",
-   "n": "The Saudi Post on X",
-   "u": "https://x.com/TheSaudi_post/status/2136749357789577605",
-   "ksa": true
-  },
-  {
-   "t": "The Saudi handball team will play five friendlies to prepare for the 2027 World Championship in Germany.",
-   "n": "Okaz",
-   "u": "https://okaz.com.sa/sport/na/2282513",
    "ksa": true
   },
   {
@@ -560,36 +830,20 @@
    "ksa": true
   },
   {
-   "t": "Al-Diriyah's Scottish sporting director has left, just before the winter transfer window.",
-   "n": "Asharq Al-Awsat",
-   "u": "https://aawsat.com/node/5356540",
-   "ksa": true
-  },
-  {
    "t": "A herd named Mufarrakat won the King's Sword at the King Abdulaziz Camel Festival.",
    "n": "Asharq Al-Awsat",
    "u": "https://aawsat.com/node/5356570",
    "ksa": true
   },
   {
-   "t": "An air strike hit a fuel ship at Yemen's Ras Isa port on Friday; Houthi media blame Saudi Arabia and say two people died, and the coalition denies targeting civilians.",
-   "n": "Business Standard, from Reuters",
-   "u": "https://business-standard.com/amp/world-news/fuel-vessel-struck-at-yemen-s-ras-isa-port-amid-ongoing-houthi-conflict-126122600058_1.html"
-  },
-  {
-   "t": "Yemen's army says its فجر اليمن operation has made 723 strikes and taken 615 Houthis out of action, with coalition air support.",
-   "n": "The Saudi Post on X",
-   "u": "https://x.com/TheSaudi_post/status/2136805268012888458"
+   "t": "Hezbollah supporters blocked the road to Beirut airport with trucks and earth, and a flight crew had to walk in, pulling their bags.",
+   "n": "Al-Marsd",
+   "u": "https://al-marsd.com/article/273533"
   },
   {
    "t": "Qatar has written to the UN Security Council about the targeting of its gas tanker Al Shamal in the Gulf.",
    "n": "Khaleej Times live",
    "u": "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-december-26-2026"
-  },
-  {
-   "t": "Hezbollah supporters blocked the Beirut airport road with burning tyres on Saturday.",
-   "n": "Al-Jazirah",
-   "u": "https://www.al-jazirahonline.com/2026/12/26/560486/"
   },
   {
    "t": "Russian missiles were fired at Kyiv just over an hour after the Christmas truce ended.",
@@ -612,29 +866,19 @@
    "u": "https://aawsat.com/node/5356599"
   },
   {
-   "t": "Tripoli International Airport has reopened after 12 years.",
-   "n": "Asharq Al-Awsat",
-   "u": "https://aawsat.com/node/5356564"
-  },
-  {
    "t": "Turkey has started the steps to give up its Russian S-400 air defences, which could end US sanctions.",
    "n": "Asharq Al-Awsat",
    "u": "https://aawsat.com/node/5356676"
   },
   {
-   "t": "Sudan's army says an RSF attack in Gedaref on Friday came from inside Ethiopia.",
-   "n": "Okaz",
-   "u": "https://www.okaz.com.sa/politics/na/2282554"
-  },
-  {
-   "t": "A fire at a care home in southern Brazil killed at least 14 people.",
+   "t": "At least 21 people died in a crush at a Christmas charity event in Nigeria.",
    "n": "Asharq Al-Awsat",
-   "u": "https://aawsat.com/node/5356986"
+   "u": "https://aawsat.com/node/5357157"
   },
   {
-   "t": "Investor Carl Icahn has lost about 96% of his fortune by betting that markets would fall, says @AZK_SA, citing Al-Eqtisadiah.",
-   "n": "Abdullah Al-Khmais on X",
-   "u": "https://x.com/AZK_SA/status/2136733591312666718"
+   "t": "A military helicopter carrying wounded soldiers crashed in South Sudan on Friday, and 15 people died.",
+   "n": "Akhbaar24",
+   "u": "https://www.akhbaar24.com/%D8%AF%D9%88%D9%84%D9%8A%D8%A7%D8%AA/%D9%85%D9%82%D8%AA%D9%84-15-%D8%B4%D8%AE%D8%B5%D8%A7-%D8%A8%D8%AA%D8%AD%D8%B7%D9%85-%D9%85%D8%B1%D9%88%D8%AD%D9%8A%D8%A9-%D8%B9%D8%B3%D9%83%D8%B1%D9%8A%D8%A9-%D9%81%D9%8A-%D8%AC%D9%86%D9%88%D8%A8-%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86-780219"
   },
   {
    "t": "Barcelona's Alejandro Balde is open to joining Liverpool, says @433, citing a Spanish reporter.",
@@ -648,13 +892,12 @@
   }
  ],
  "unsure": [
-  "This replaces this morning's issue 2, which came out before the Riyadh missile was announced. It also left out Friday's price rises, which it should have had.",
-  "This morning I said I couldn't explain كرتون تمر. It's a Ramadan web game, and it's explained above.",
-  "This morning's Dakar story was one outlet's prediction, so I took it out.",
-  "هوم فايبر is trending. It's the name of Mobily's home internet, but I didn't find out why people are talking about it.",
-  "الشبكات العصبيه and الاشهر الحرم were also trending, and I didn't find out why.",
-  "The early pension date comes from one X account. I didn't find the official announcement.",
-  "Some personal names were trending too. I left them out because they may be private people."
+  "This evening edition replaces the one from 5:26 pm, which said no injuries were mentioned. That was out of date.",
+  "The Houthis say they badly damaged one power station in Riyadh and set another on fire. Saudi officials mention only limited damage to civilian buildings.",
+  "Several sites say Saudi tourist visas now allow stays of 90 days. I saw only headlines, so it isn’t a story yet.",
+  "Turkey may cancel hundreds of citizenships that were bought illegally, some of them held by Saudis, according to Arabi21. I couldn’t open the full report.",
+  "A campaign hashtag about the niqab was near the top for hours. I found no news behind it.",
+  "The food truck, the diamonds and the seven days in the desert are what these people say about themselves. Nobody has checked them."
  ],
- "coverage": "Made by Claude. X was read from six accounts, about five posts each, and one public list of Saudi trends. The rest of X was not seen, and WhatsApp, Snapchat and TikTok were not read, so some talk will be missing. Many news stories were read as feed or search extracts, not full pages. Two supporting links on Jubail and Taiz and a few smaller stories were read for this morning's issue and not opened again. The Brent and Tadawul figures are Thursday's closes, because neither market has traded since. @koorashow_ksa was not tried today, because X had suspended it at the last check. Status labels are Claude's judgement. Against what you agreed: 58 items, 4 of 7 top stories Saudi, 18 of 33 one-liners Saudi, 5 of your 6 X accounts read, 2 stories with people's views, from a handful of replies. Two lines are waiting for you: the X accounts (one is suspended, and you haven't said if five posts each is enough) and the news page having its own app and icon. Not fully kept: a few items are from Thursday, so they may not be new to you."
+ "coverage": "Made by Claude. What people say comes from the comments under the 20 most discussed stories on Al-Marsd, a Saudi news site, and from a few posts on X. That is one group of readers, not all Saudis, and insults and names are left out. X was read through public trend lists and search, not account by account, in this evening edition. WhatsApp, Snapchat, TikTok and Reddit were not read. The Brent and Tadawul figures are Thursday’s closes. Some stories come from the 5:26 pm edition and were not opened again. Status labels are Claude’s judgement. Against what you agreed: 66 items, 5 of 8 top stories Saudi, 19 of 30 one-liners Saudi, 12 stories with what people say. Two lines wait for you: the X accounts (one is suspended, and you haven’t said if a few posts each is enough), and X only or X with news sites to confirm. Not fully kept: a few items are from Thursday, so they may not be new to you."
 }

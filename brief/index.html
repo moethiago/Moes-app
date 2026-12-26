@@ -74,6 +74,9 @@ article p{margin-top:9px}
 .tags .Confirmed{background:var(--ink);color:var(--bg)}
 .tags .Disputed,.tags .Rumour{border-style:dashed}
 .tags .New,.tags .Update{background:var(--red);border-color:var(--red);color:#fff}
+.tags .heat{border-color:transparent;padding-inline:2px;color:var(--accent)}
+article .say{background:var(--tint);padding:11px 13px;border-radius:4px}
+.trends{margin-top:34px}.trends h3{font-size:21px;line-height:1.28}.trends ul{padding:0;list-style:none;margin-top:8px}.trends li{padding-block:10px;border-bottom:1px solid var(--line);font-size:16px}.trends b{unicode-bidi:isolate}.trends .skip{color:var(--soft);font-size:15px;margin-top:12px}
 .src{font-size:14px;color:var(--soft)}.src a{display:inline-block;padding-block:6px;margin-inline-end:14px}
 #also{padding:0;list-style:none;margin-top:14px}#also li{break-inside:avoid;padding-block:10px;border-bottom:1px solid var(--line);font-size:16px}
 .unsure{background:var(--tint);margin-top:40px;padding-block:26px}.unsure h2{font-size:21px}.unsure ul{padding-inline-start:20px;margin-top:10px;display:grid;gap:10px;font-size:16px}
@@ -95,7 +98,9 @@ const KNOWN=['Confirmed','Reported','Disputed','Rumour','New','Update'];
 const story=s=>{
   const a=el('article'),t=el('div','tags');
   for(const k of [s.tag,s.status])if(KNOWN.includes(k))t.append(el('span',k,k));
+  if(s.heat)t.append(el('span','heat',s.heat));
   a.append(t,el('h3','',s.h),el('p','',s.what));
+  if(s.say){const y=para('What people say:',s.say);y.className='say';a.append(y)}
   if(s.why)a.append(para('Why it matters:',s.why));
   if(s.next)a.append(para('Next:',s.next));
   const src=el('p','src');(s.sources||[]).forEach(x=>src.append(link(x)));a.append(src);
@@ -107,6 +112,9 @@ const draw=d=>{
   $('body').replaceChildren(...d.sections.map(s=>{
     const n=el('section','w sec');n.append(el('h2','',s.title));if(s.note)n.append(el('p','note',s.note));
     for(const g of s.groups){if(g.name)n.append(el('p','group',g.name));const r=el('div','grid');r.append(...g.stories.map(story));n.append(r)}
+    if(s.trends&&s.trends.length){const b=el('div','trends'),u=el('ul');
+      u.append(...s.trends.map(x=>{const l=el('li');l.append(el('b','',x.name),document.createTextNode(': '+x.t+' '));if(x.u)l.append(link({n:x.n||'Source',u:x.u}));return l}));
+      b.append(el('h3','','Also trending on X, explained'),u);if(s.skip)b.append(el('p','skip',s.skip));n.append(b)}
     return n}));
   $('also').replaceChildren(...d.also.map(x=>{const l=el('li','',x.t+' ');if(x.u)l.append(link({n:x.n||'Source',u:x.u}));return l}));
   $('unsure').replaceChildren(...d.unsure.map(x=>el('li','',x)));
