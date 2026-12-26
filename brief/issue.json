@@ -53,7 +53,12 @@
          "u": "https://www.spa.gov.sa/N2765392"
         }
        ],
-       "ksa": true
+       "ksa": true,
+       "s": "top",
+       "x": {
+        "n": "On X: @SaudiDCD",
+        "u": "https://x.com/SaudiDCD/status/2136829677255741942"
+       }
       },
       {
        "status": "Confirmed",
@@ -71,7 +76,12 @@
          "u": "https://www.bbc.com/arabic/articles/cm200w28pj07o"
         }
        ],
-       "ksa": true
+       "ksa": true,
+       "s": "top",
+       "x": {
+        "n": "On X: @Almadinanews",
+        "u": "https://x.com/Almadinanews/status/2136858691156476232"
+       }
       },
       {
        "status": "Confirmed",
@@ -93,7 +103,12 @@
          "u": "https://sabq.org/article/rwk4574"
         }
        ],
-       "ksa": true
+       "ksa": true,
+       "s": "top",
+       "x": {
+        "n": "On X: @SPAregions",
+        "u": "https://x.com/SPAregions/status/2114335002557341837"
+       }
       },
       {
        "status": "Confirmed",
@@ -109,13 +124,14 @@
         {
          "n": "Almasryingulf",
          "u": "https://www.almasryingulf.com/%D8%AF%D8%B9%D9%85-%D8%A3%D8%AC%D9%88%D8%B1-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D9%8A%D9%86-%D8%B9%D8%A8%D8%B1-%D8%B3%D8%A7%D9%86%D8%AF-60-%D9%85%D9%86-%D8%A7%D9%84%D8%A3%D8%AC%D8%B1-%D8%A8/"
-        },
-        {
-         "n": "Abdullah Al-Khmais on X",
-         "u": "https://x.com/AZK_SA/status/2136551972031365367"
         }
        ],
-       "ksa": true
+       "ksa": true,
+       "s": "saudi",
+       "x": {
+        "n": "On X: @AZK_SA",
+        "u": "https://x.com/AZK_SA/status/2136551972031365367"
+       }
       },
       {
        "status": "Confirmed",
@@ -137,7 +153,12 @@
          "u": "https://www.jpost.com/middle-east/article-919365"
         }
        ],
-       "ksa": true
+       "ksa": true,
+       "s": "saudi",
+       "x": {
+        "n": "On X: @anadoluagency",
+        "u": "https://x.com/anadoluagency/status/2136480710873534803"
+       }
       },
       {
        "status": "Confirmed",
@@ -157,7 +178,12 @@
          "n": "Asharq Al-Awsat",
          "u": "https://aawsat.com/node/5356982"
         }
-       ]
+       ],
+       "s": "top",
+       "x": {
+        "n": "Top posts on X",
+        "u": "https://x.com/search?q=%D8%A8%D8%BA%D8%AF%D8%A7%D8%AF%20%D8%A7%D9%84%D8%B3%D9%81%D8%A7%D8%B1%D8%A9%20%D8%A7%D9%84%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%8A%D8%A9%20%D9%83%D8%AA%D8%A7%D8%A6%D8%A8%20%D8%AD%D8%B2%D8%A8%20%D8%A7%D9%84%D9%84%D9%87%20since%3A2026-12-23&f=top"
+       }
       },
       {
        "status": "Reported",
@@ -173,7 +199,12 @@
          "n": "Times of Israel live",
          "u": "https://www.timesofisrael.com/liveblog-december-26-2026/"
         }
-       ]
+       ],
+       "s": "world",
+       "x": {
+        "n": "On X: @DropSiteNews",
+        "u": "https://x.com/DropSiteNews/status/2136578678800736557"
+       }
       },
       {
        "status": "Reported",
@@ -190,7 +221,12 @@
          "n": "Times of Israel live, from Reuters",
          "u": "https://www.timesofisrael.com/liveblog-december-26-2026/"
         }
-       ]
+       ],
+       "s": "world",
+       "x": {
+        "n": "On X: @ReutersWorld",
+        "u": "https://x.com/ReutersWorld/status/2136831962979422688"
+       }
       }
      ]
     }
@@ -198,7 +234,7 @@
   },
   {
    "title": "السالفة",
-   "note": "What people are arguing about tonight, and what they say. The counts are readers’ comments on Al-Marsd, a Saudi news site, read at about 10:55 pm.",
+   "note": "What people are arguing about tonight, and what they say. The counts are readers’ comments on Al-Marsd, a Saudi news site, read at about 10:55 pm. The food truck, the diamonds and the seven days in the desert are what these people say about themselves. Nobody has checked them.",
    "groups": [
     {
      "name": "The arguments",
@@ -215,7 +251,12 @@
          "n": "Al-Marsd, with the comments",
          "u": "https://al-marsd.com/article/273519"
         }
-       ]
+       ],
+       "s": "talk",
+       "x": {
+        "n": "On X: @SaudiNews50",
+        "u": "https://x.com/SaudiNews50/status/2136844383882534931"
+       }
       },
       {
        "status": "Reported",
@@ -229,7 +270,12 @@
          "n": "Al-Marsd, with the video",
          "u": "https://al-marsd.com/article/273510"
         }
-       ]
+       ],
+       "s": "talk",
+       "x": {
+        "n": "Top posts on X",
+        "u": "https://x.com/search?q=%D8%A7%D9%84%D8%B3%D9%81%D9%8A%D8%B1%20%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%20%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA%20%D8%B1%D8%A3%D8%B3%20%D8%A7%D9%84%D8%B3%D9%86%D8%A9%20since%3A2026-12-23&f=top"
+       }
       },
       {
        "status": "Reported",
@@ -243,7 +289,12 @@
          "n": "Al-Marsd, with the video",
          "u": "https://al-marsd.com/article/273426"
         }
-       ]
+       ],
+       "s": "talk",
+       "x": {
+        "n": "Top posts on X",
+        "u": "https://x.com/search?q=%D9%81%D9%88%D8%AF%20%D8%AA%D8%B1%D9%83%20%D8%A3%D8%B1%D8%A8%D8%A7%D8%AD%20since%3A2026-12-23&f=top"
+       }
       },
       {
        "status": "Reported",
@@ -257,7 +308,12 @@
          "n": "Al-Marsd, with the video",
          "u": "https://al-marsd.com/article/273536"
         }
-       ]
+       ],
+       "s": "talk",
+       "x": {
+        "n": "Top posts on X",
+        "u": "https://x.com/search?q=%D8%BA%D8%A7%D8%B2%D9%8A%20%D8%A7%D9%84%D8%B0%D9%8A%D8%A7%D8%A8%D9%8A%20since%3A2026-12-23&f=top"
+       }
       },
       {
        "status": "Reported",
@@ -271,7 +327,12 @@
          "n": "Al-Marsd, with the video",
          "u": "https://al-marsd.com/article/273492"
         }
-       ]
+       ],
+       "s": "talk",
+       "x": {
+        "n": "Top posts on X",
+        "u": "https://x.com/search?q=%D8%B5%D8%AF%D9%8A%D9%82%D9%87%20%D8%A7%D9%84%D8%B5%D8%AD%D8%B1%D8%A7%D8%A1%20%D8%B3%D8%A8%D8%B9%D8%A9%20%D8%A3%D9%8A%D8%A7%D9%85%20since%3A2026-12-23&f=top"
+       }
       },
       {
        "status": "Reported",
@@ -285,7 +346,12 @@
          "n": "Al-Marsd, with the video",
          "u": "https://al-marsd.com/article/273450"
         }
-       ]
+       ],
+       "s": "talk",
+       "x": {
+        "n": "Top posts on X",
+        "u": "https://x.com/search?q=%D8%A7%D9%84%D8%B5%D9%8A%D8%A7%D9%87%D8%AF%20%D9%86%D8%A7%D9%82%D8%A9%20since%3A2026-12-23&f=top"
+       }
       }
      ]
     },
@@ -313,7 +379,12 @@
          "n": "GetDayTrends",
          "u": "https://getdaytrends.com/saudi-arabia/"
         }
-       ]
+       ],
+       "s": "football",
+       "x": {
+        "n": "Top posts on X",
+        "u": "https://x.com/search?q=%23BringAnisToIttihad&f=top"
+       }
       },
       {
        "status": "Reported",
@@ -336,7 +407,12 @@
          "n": "Kooora",
          "u": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%85%D9%81%D8%A7%D8%AC%D8%A7%D9%94%D8%A9--%D8%A7%D9%84%D9%86%D8%B5%D8%B1-%D9%8A%D8%B1%D9%81%D8%B6-%D8%A7%D9%84%D9%85%D9%85%D8%B1-%D8%A7%D9%84%D8%B4%D8%B1%D9%81%D9%8A-%D9%85%D9%86-%D8%A7%D9%84%D9%87%D9%84%D8%A7%D9%84-%D8%A8%D8%B9%D8%AF-%D8%A7%D9%84%D8%B3%D9%88%D8%A8%D8%B1-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A/blt31ca01ff0136372b"
         }
-       ]
+       ],
+       "s": "football",
+       "x": {
+        "n": "Top posts on X",
+        "u": "https://x.com/search?q=%D8%A7%D9%84%D9%85%D9%85%D8%B1%20%D8%A7%D9%84%D8%B4%D8%B1%D9%81%D9%8A%20%D8%A7%D9%84%D9%87%D9%84%D8%A7%D9%84%20%D8%A7%D9%84%D9%86%D8%B5%D8%B1%20since%3A2026-12-23&f=top"
+       }
       },
       {
        "status": "Confirmed",
@@ -361,7 +437,12 @@
          "n": "Arriyadiyah, on the youngsters",
          "u": "https://arriyadiyah.com/907894/%D8%A8%D9%88%D8%B3%D8%AA%D9%8A%D9%83%D9%88%D8%AC%D9%84%D9%88-%D9%8A%D8%B3%D8%AA%D8%B9%D9%8A%D9%86-%D8%A8%D9%80-10-%D8%B5%D8%A7%D8%B9%D8%AF%D9%8A%D9%86"
         }
-       ]
+       ],
+       "s": "football",
+       "x": {
+        "n": "Top posts on X",
+        "u": "https://x.com/search?q=%D8%A8%D9%88%D8%B3%D8%AA%D9%8A%D9%83%D9%88%D8%AC%D9%84%D9%88%20%D8%A7%D9%84%D9%88%D8%B5%D9%84%20since%3A2026-12-23&f=top"
+       }
       },
       {
        "status": "Reported",
@@ -374,7 +455,12 @@
          "u": "https://x.com/AZK_SA/status/2136564119226769676"
         }
        ],
-       "say": "Not all kind, in the few replies I could read. One said players are overpaid, and another asked why he didn’t marry someone local."
+       "say": "Not all kind, in the few replies I could read. One said players are overpaid, and another asked why he didn’t marry someone local.",
+       "s": "football",
+       "x": {
+        "n": "On X: @AZK_SA",
+        "u": "https://x.com/AZK_SA/status/2136564119226769676"
+       }
       }
      ]
     },
@@ -402,7 +488,12 @@
          "n": "Al-Marsd, her answer",
          "u": "https://al-marsd.com/article/273452"
         }
-       ]
+       ],
+       "s": "shows",
+       "x": {
+        "n": "Top posts on X",
+        "u": "https://x.com/search?q=%D9%85%D9%86%D8%B9%20%D8%A3%D8%B5%D8%A7%D9%84%D8%A9%20%D8%AC%D9%86%D8%A7%D8%AA%20since%3A2026-12-23&f=top"
+       }
       },
       {
        "status": "Reported",
@@ -420,7 +511,12 @@
          "n": "Almowaten, on the concert",
          "u": "https://www.almowaten.net/2026/12/%D9%85%D9%88%D8%B3%D9%85-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6-%D8%AD%D9%81%D9%84-%D8%A3%D8%AD%D9%84%D8%A7%D9%85-%D9%83%D8%A7%D9%85%D9%84-%D8%A7%D9%84%D8%B9%D8%AF%D8%AF-%D9%81%D9%8A-%D9%84%D9%8A%D9%84%D8%A9/"
         }
-       ]
+       ],
+       "s": "shows",
+       "x": {
+        "n": "Top posts on X",
+        "u": "https://x.com/search?q=%D8%A3%D8%AD%D9%84%D8%A7%D9%85%20%D8%B3%D8%B9%D9%8A%D8%AF%20%D8%A7%D9%84%D8%B9%D9%88%D9%8A%D8%B1%D8%A7%D9%86%20since%3A2026-12-23&f=top"
+       }
       },
       {
        "status": "Confirmed",
@@ -433,7 +529,12 @@
          "n": "CNN Arabic",
          "u": "https://arabic.cnn.com/entertainment/article/2026/12/26/old-video-circulating-with-claim-camila-cabello-concert-saudi-arabia"
         }
-       ]
+       ],
+       "s": "shows",
+       "x": {
+        "n": "Top posts on X",
+        "u": "https://x.com/search?q=%D9%83%D8%A7%D9%85%D9%8A%D9%84%D8%A7%20%D9%83%D8%A7%D8%A8%D9%8A%D9%84%D9%88%20%D8%A7%D9%84%D8%B9%D9%84%D8%A7%20since%3A2026-12-23&f=top"
+       }
       },
       {
        "status": "Reported",
@@ -446,7 +547,12 @@
          "n": "GetDayTrends",
          "u": "https://getdaytrends.com/saudi-arabia/"
         }
-       ]
+       ],
+       "s": "talk",
+       "x": {
+        "n": "Top posts on X",
+        "u": "https://x.com/search?q=%D9%83%D8%B1%D8%AA%D9%88%D9%86%20%D8%AA%D9%85%D8%B1%20since%3A2026-12-23&f=top"
+       }
       },
       {
        "status": "Reported",
@@ -459,7 +565,12 @@
          "u": "https://x.com/SaudiNews50/status/2136817156062843253"
         }
        ],
-       "say": "Mostly a prayer to live to see the month. One called it the best winter for fasting."
+       "say": "Mostly a prayer to live to see the month. One called it the best winter for fasting.",
+       "s": "talk",
+       "x": {
+        "n": "On X: @SaudiNews50",
+        "u": "https://x.com/SaudiNews50/status/2136817156062843253"
+       }
       },
       {
        "status": "Confirmed",
@@ -475,7 +586,12 @@
          "n": "Al-Jazirah",
          "u": "https://www.al-jazirahonline.com/2026/12/26/560464/"
         }
-       ]
+       ],
+       "s": "saudi",
+       "x": {
+        "n": "Top posts on X",
+        "u": "https://x.com/search?q=%D8%B7%D8%A7%D9%84%D8%A8%20%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%20%D9%83%D9%8A%D8%A8%20%D8%AA%D8%A7%D9%88%D9%86%20since%3A2026-12-23&f=top"
+       }
       }
      ]
     }
@@ -483,59 +599,109 @@
    "trends": [
     {
      "name": "ورد كيد المعتدين، على الأعيان المدنية",
-     "t": "Prayers and phrases from the statements about the missile."
+     "t": "Prayers and phrases from the statements about the missile.",
+     "s": "talk",
+     "x": {
+      "n": "Top posts on X",
+      "u": "https://x.com/search?q=%D9%88%D8%B1%D8%AF%20%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D8%B9%D8%AA%D8%AF%D9%8A%D9%86%20since%3A2026-12-23&f=top"
+     }
     },
     {
      "name": "عميد البلد، عميد الأندية",
      "t": "Al-Ittihad’s nickname. The club started the countdown to its 100th birthday tonight with a 99-second video.",
      "n": "Akhbaar24",
-     "u": "https://www.akhbaar24.com/%D8%B3%D8%A8%D9%88%D8%B1%D8%AA-24/%D8%A7%D9%84%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9/%D8%A8%D9%81%D9%8A%D8%AF%D9%8A%D9%88-%D8%A7%D9%84%D9%8099-%D8%AB%D8%A7%D9%86%D9%8A%D8%A9-%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF-%D9%8A%D8%B7%D9%84%D9%82-%D8%B3%D8%A7%D8%B9%D8%A9-%D8%A7%D9%84%D8%B9%D8%AF-%D8%A7%D9%84%D8%AA%D9%86%D8%A7%D8%B2%D9%84%D9%8A-%D9%86%D8%AD%D9%88-%D8%A7%D9%84%D9%85%D8%A6%D9%88%D9%8A%D8%A9-780235"
+     "u": "https://www.akhbaar24.com/%D8%B3%D8%A8%D9%88%D8%B1%D8%AA-24/%D8%A7%D9%84%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9/%D8%A8%D9%81%D9%8A%D8%AF%D9%8A%D9%88-%D8%A7%D9%84%D9%8099-%D8%AB%D8%A7%D9%86%D9%8A%D8%A9-%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF-%D9%8A%D8%B7%D9%84%D9%82-%D8%B3%D8%A7%D8%B9%D8%A9-%D8%A7%D9%84%D8%B9%D8%AF-%D8%A7%D9%84%D8%AA%D9%86%D8%A7%D8%B2%D9%84%D9%8A-%D9%86%D8%AD%D9%88-%D8%A7%D9%84%D9%85%D8%A6%D9%88%D9%8A%D8%A9-780235",
+     "s": "football",
+     "x": {
+      "n": "Top posts on X",
+      "u": "https://x.com/search?q=%D8%B9%D9%85%D9%8A%D8%AF%20%D8%A7%D9%84%D8%A3%D9%86%D8%AF%D9%8A%D8%A9%20%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF%20%D8%A7%D9%84%D9%85%D8%A6%D9%88%D9%8A%D8%A9%20since%3A2026-12-23&f=top"
+     }
     },
     {
      "name": "هال سيتي، ليفربول، توتنهام، سندرلاند",
      "t": "The Premier League’s Boxing Day matches. Hull held Liverpool 1-1.",
      "n": "Akhbaar24",
-     "u": "https://www.akhbaar24.com/%D8%B3%D8%A8%D9%88%D8%B1%D8%AA-24/%D8%A7%D9%84%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D9%8A%D8%A9/%D9%87%D8%A7%D9%84-%D8%B3%D9%8A%D8%AA%D9%8A-%D9%8A%D9%81%D8%B1%D8%B6-%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D8%AF%D9%84-%D8%B9%D9%84%D9%89-%D9%84%D9%8A%D9%81%D8%B1%D8%A8%D9%88%D9%84-%D9%81%D9%8A-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D8%A5%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A-780252"
+     "u": "https://www.akhbaar24.com/%D8%B3%D8%A8%D9%88%D8%B1%D8%AA-24/%D8%A7%D9%84%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D9%8A%D8%A9/%D9%87%D8%A7%D9%84-%D8%B3%D9%8A%D8%AA%D9%8A-%D9%8A%D9%81%D8%B1%D8%B6-%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D8%AF%D9%84-%D8%B9%D9%84%D9%89-%D9%84%D9%8A%D9%81%D8%B1%D8%A8%D9%88%D9%84-%D9%81%D9%8A-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D8%A5%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A-780252",
+     "s": "football",
+     "x": {
+      "n": "Top posts on X",
+      "u": "https://x.com/search?q=Hull%20Liverpool%20since%3A2026-12-23&f=top"
+     }
     },
     {
      "name": "هاري بوتر",
      "t": "The new HBO series has started. Asharq Al-Awsat’s critic was won over by the first two episodes.",
      "n": "Asharq Al-Awsat",
-     "u": "https://aawsat.com/node/5357084"
+     "u": "https://aawsat.com/node/5357084",
+     "s": "shows",
+     "x": {
+      "n": "On X: @WW_Direct",
+      "u": "https://x.com/WW_Direct/status/2136833682560143380"
+     }
     },
     {
      "name": "جواو",
      "t": "João Félix has the most assists in the Saudi league after 16 rounds: nine.",
      "n": "Akhbaar24",
-     "u": "https://www.akhbaar24.com/%D8%B3%D8%A8%D9%88%D8%B1%D8%AA-24/%D8%A7%D9%84%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9/%D8%AC%D9%88%D8%A7%D9%88-%D9%81%D9%8A%D9%84%D9%8A%D9%83%D8%B3-%D9%8A%D8%AA%D8%B5%D8%AF%D8%B1-%D9%82%D8%A7%D8%A6%D9%85%D8%A9-%D8%B5%D9%86%D8%A7%D8%B9-%D8%A7%D9%84%D8%A3%D9%87%D8%AF%D8%A7%D9%81-%D8%A8%D8%B9%D8%AF-16-%D8%AC%D9%88%D9%84%D8%A9-780242"
+     "u": "https://www.akhbaar24.com/%D8%B3%D8%A8%D9%88%D8%B1%D8%AA-24/%D8%A7%D9%84%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9/%D8%AC%D9%88%D8%A7%D9%88-%D9%81%D9%8A%D9%84%D9%8A%D9%83%D8%B3-%D9%8A%D8%AA%D8%B5%D8%AF%D8%B1-%D9%82%D8%A7%D8%A6%D9%85%D8%A9-%D8%B5%D9%86%D8%A7%D8%B9-%D8%A7%D9%84%D8%A3%D9%87%D8%AF%D8%A7%D9%81-%D8%A8%D8%B9%D8%AF-16-%D8%AC%D9%88%D9%84%D8%A9-780242",
+     "s": "football",
+     "x": {
+      "n": "Top posts on X",
+      "u": "https://x.com/search?q=%D8%AC%D9%88%D8%A7%D9%88%20%D9%81%D9%8A%D9%84%D9%8A%D9%83%D8%B3%20%D8%B5%D9%86%D8%A7%D8%B9%D8%A9%20%D8%A7%D9%84%D8%A3%D9%87%D8%AF%D8%A7%D9%81%20since%3A2026-12-23&f=top"
+     }
     },
     {
      "name": "هازارد",
      "t": "Eden Hazard said he was at Ronaldo’s level, but not Messi’s.",
      "n": "Asharq Al-Awsat",
-     "u": "https://aawsat.com/node/5356913"
+     "u": "https://aawsat.com/node/5356913",
+     "s": "football",
+     "x": {
+      "n": "Top posts on X",
+      "u": "https://x.com/search?q=%D9%87%D8%A7%D8%B2%D8%A7%D8%B1%D8%AF%20%D8%B1%D9%88%D9%86%D8%A7%D9%84%D8%AF%D9%88%20%D9%85%D9%8A%D8%B3%D9%8A%20since%3A2026-12-23&f=top"
+     }
     },
     {
      "name": "ليبرون",
      "t": "LeBron James went back to Los Angeles with Philadelphia and beat the Lakers 126-104.",
      "n": "Asharq Al-Awsat",
-     "u": "https://aawsat.com/node/5357054"
+     "u": "https://aawsat.com/node/5357054",
+     "s": "sport",
+     "x": {
+      "n": "On X: @NBA",
+      "u": "https://x.com/NBA/status/2136254346232738085"
+     }
     },
     {
      "name": "الجيش السوداني، آبي أحمد",
      "t": "Sudan accuses Ethiopia of letting its enemy attack from Ethiopian land. Ethiopia denies it.",
      "n": "Asharq Al-Awsat",
-     "u": "https://aawsat.com/node/5357179"
+     "u": "https://aawsat.com/node/5357179",
+     "s": "world",
+     "x": {
+      "n": "On X: @AJEnglish",
+      "u": "https://x.com/AJEnglish/status/2136427990418334030"
+     }
     },
     {
      "name": "شهر رجب، الأشهر الحرم",
-     "t": "It is 17 Rajab, one of the four sacred months."
+     "t": "It is 17 Rajab, one of the four sacred months.",
+     "s": "talk",
+     "x": {
+      "n": "Top posts on X",
+      "u": "https://x.com/search?q=%D8%B4%D9%87%D8%B1%20%D8%B1%D8%AC%D8%A8%20since%3A2026-12-23&f=top"
+     }
     },
     {
      "name": "#SaveTaiz",
      "t": "An organised Yemeni campaign about the siege of Taiz, not Saudi talk.",
      "n": "GetDayTrends",
-     "u": "https://getdaytrends.com/saudi-arabia/"
+     "u": "https://getdaytrends.com/saudi-arabia/",
+     "s": "talk",
+     "x": {
+      "n": "Top posts on X",
+      "u": "https://x.com/search?q=%23SaveTaiz&f=top"
+     }
     }
    ],
    "skip": "Trending, but I couldn’t find out why: هوم فايبر، الشبكات العصبيه، الحركات القصيره، أستراليا، الجنسيه الواحده، تاليسكا. Left out: adverts, loan spam and the names of private people."
@@ -557,7 +723,12 @@
          "n": "Autosport",
          "u": "https://www.autosport.com/f1/news/oscar-piastri-first-time-in-my-career-i-had-to-adapt-so-much/10884897/"
         }
-       ]
+       ],
+       "s": "motor",
+       "x": {
+        "n": "Top posts on X",
+        "u": "https://x.com/search?q=Piastri%20McLaren%20adapt%20since%3A2026-12-23&f=top"
+       }
       },
       {
        "status": "Confirmed",
@@ -569,7 +740,12 @@
          "n": "Autosport",
          "u": "https://www.autosport.com/f1/news/honda-details-why-it-struggled-in-f1-2026/10885001/"
         }
-       ]
+       ],
+       "s": "motor",
+       "x": {
+        "n": "Top posts on X",
+        "u": "https://x.com/search?q=Honda%20Aston%20Martin%20F1%20since%3A2026-12-23&f=top"
+       }
       },
       {
        "status": "Confirmed",
@@ -581,7 +757,12 @@
          "n": "Autosport",
          "u": "https://www.autosport.com/f1/news/fia-reflects-on-f1s-2026-rules-far-more-complex-than-we-would-like-it-to-be/10884893/"
         }
-       ]
+       ],
+       "s": "motor",
+       "x": {
+        "n": "Top posts on X",
+        "u": "https://x.com/search?q=FIA%202026%20rules%20complicated%20since%3A2026-12-23&f=top"
+       }
       }
      ]
     },
@@ -599,7 +780,12 @@
          "n": "Slaati",
          "u": "https://slaati.com/2026/12/26/p2889024.html/"
         }
-       ]
+       ],
+       "s": "football",
+       "x": {
+        "n": "Top posts on X",
+        "u": "https://x.com/search?q=%D8%A5%D9%86%D8%B2%D8%A7%D8%BA%D9%8A%20%D8%A7%D9%84%D8%B2%D8%A7%D8%A6%D8%AF%D8%A9%20since%3A2026-12-23&f=top"
+       }
       },
       {
        "status": "Reported",
@@ -611,7 +797,12 @@
          "n": "Akhbaar24",
          "u": "https://www.akhbaar24.com/%D8%B3%D8%A8%D9%88%D8%B1%D8%AA-24/%D8%A7%D9%84%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9/%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A-%D9%8A%D8%A4%D8%AC%D9%84-%D9%82%D8%B1%D8%A7%D8%B1-%D8%A5%D9%82%D8%A7%D9%84%D8%A9-%D8%A8%D9%88%D8%B3%D9%8A%D8%AA%D8%B4-%D9%84%D8%AD%D9%8A%D9%86-%D9%88%D8%B5%D9%88%D9%84-%D8%B3%D8%AA%D9%8A%D9%88%D8%A7%D8%B1%D8%AA-780213"
         }
-       ]
+       ],
+       "s": "football",
+       "x": {
+        "n": "On X: @thmanyahsports",
+        "u": "https://x.com/thmanyahsports/status/2135862124819718300"
+       }
       },
       {
        "status": "Confirmed",
@@ -627,7 +818,12 @@
          "n": "Akhbaar24",
          "u": "https://www.akhbaar24.com/%D8%B3%D8%A8%D9%88%D8%B1%D8%AA-24/%D8%A7%D9%84%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D9%8A%D8%A9/%D9%87%D8%A7%D9%84-%D8%B3%D9%8A%D8%AA%D9%8A-%D9%8A%D9%81%D8%B1%D8%B6-%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D8%AF%D9%84-%D8%B9%D9%84%D9%89-%D9%84%D9%8A%D9%81%D8%B1%D8%A8%D9%88%D9%84-%D9%81%D9%8A-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D8%A5%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A-780252"
         }
-       ]
+       ],
+       "s": "football",
+       "x": {
+        "n": "On X: @brfootball",
+        "u": "https://x.com/brfootball/status/2136872029412634927"
+       }
       },
       {
        "status": "Reported",
@@ -639,7 +835,12 @@
          "n": "iMiaSanMia on X, from Bild",
          "u": "https://x.com/iMiaSanMia/status/2136765855065088050"
         }
-       ]
+       ],
+       "s": "football",
+       "x": {
+        "n": "On X: @iMiaSanMia",
+        "u": "https://x.com/iMiaSanMia/status/2136765855065088050"
+       }
       },
       {
        "status": "Rumour",
@@ -651,7 +852,12 @@
          "n": "iMiaSanMia on X, from Omrop Fryslân",
          "u": "https://x.com/iMiaSanMia/status/2136539534489743374"
         }
-       ]
+       ],
+       "s": "football",
+       "x": {
+        "n": "On X: @iMiaSanMia",
+        "u": "https://x.com/iMiaSanMia/status/2136539534489743374"
+       }
       }
      ]
     },
@@ -672,7 +878,12 @@
          "n": "Ajel",
          "u": "https://ajel.sa/economy/22q0gqw79"
         }
-       ]
+       ],
+       "s": "money",
+       "x": {
+        "n": "On X: @Zatca_sa",
+        "u": "https://x.com/Zatca_sa/status/2123395028706017641"
+       }
       },
       {
        "status": "Confirmed",
@@ -688,7 +899,12 @@
          "n": "Argaam, on the deal",
          "u": "https://www.argaam.com/ar/article/articledetail/id/1963363"
         }
-       ]
+       ],
+       "s": "money",
+       "x": {
+        "n": "Top posts on X",
+        "u": "https://x.com/search?q=%D8%AA%D8%A7%D9%84%D9%83%D9%88%20%D8%A7%D9%84%D8%B4%D8%B1%D9%82%D9%8A%D8%A9%20%D8%A7%D9%84%D8%A3%D9%84%D9%85%D9%86%D9%8A%D9%88%D9%85%20since%3A2026-12-23&f=top"
+       }
       },
       {
        "status": "Confirmed",
@@ -700,7 +916,12 @@
          "n": "Argaam",
          "u": "https://www.argaam.com/ar/article/articledetail/id/1963489"
         }
-       ]
+       ],
+       "s": "money",
+       "x": {
+        "n": "Top posts on X",
+        "u": "https://x.com/search?q=%D8%A7%D9%84%D8%AE%D8%B1%D9%8A%D9%81%20%D8%A7%D9%84%D9%85%D9%8A%D8%A7%D9%87%20%D8%B9%D9%82%D8%AF%20since%3A2026-12-23&f=top"
+       }
       },
       {
        "status": "Confirmed",
@@ -713,7 +934,12 @@
          "n": "Saudi Exchange",
          "u": "https://www.saudiexchange.sa/wps/portal/saudiexchange/home/!ut/p/z1/04_Sj9CPykssy0xPLMnMz0vMAfIjo8ziTR3NDIw8LAz83Z29TAwC_Rx9DSxdLY0MDAz1w_Wj9KOQlRgEB5gaBLoF-Br7GAQZuBuYQRUY4ACOBvoF2dmBAERHA9g!/dz/d5/L0lDUmlTUSEhL3dHa0FKRnNBLzROV3FpQSEhL2Fy/"
         }
-       ]
+       ],
+       "s": "money",
+       "x": {
+        "n": "Top posts on X",
+        "u": "https://x.com/search?q=%D8%AA%D8%AF%D8%A7%D9%88%D9%84%20%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9%20%D8%A7%D9%84%D8%AA%D8%AF%D8%A7%D9%88%D9%84%20%D8%A7%D9%84%D8%AE%D9%88%D8%A7%D8%B1%D8%B2%D9%85%D9%8A%20since%3A2026-12-23&f=top"
+       }
       }
      ]
     }
@@ -725,179 +951,355 @@
    "t": "Government salaries arrive tomorrow, Sunday. Pensions, social insurance, social security and ساند come on Thursday.",
    "n": "Saudi News on Telegram",
    "u": "https://t.me/SaudiNews50/84100",
-   "ksa": true
+   "ksa": true,
+   "s": "saudi",
+   "x": {
+    "n": "Top posts on X",
+    "u": "https://x.com/search?q=%D8%A5%D9%8A%D8%AF%D8%A7%D8%B9%20%D8%B1%D9%88%D8%A7%D8%AA%D8%A8%20%D9%85%D9%88%D8%B8%D9%81%D9%8A%20%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A9%20since%3A2026-12-23&f=top"
+   }
   },
   {
    "t": "Thunderstorms are expected on Monday and Tuesday in nine regions: Makkah, Madinah, Tabuk, Al-Jouf, the Northern Borders, Hail, Qassim, and the north of Riyadh and the Eastern Province.",
    "n": "Sabq",
    "u": "https://sabq.org/article/6ry8qck",
-   "ksa": true
+   "ksa": true,
+   "s": "saudi",
+   "x": {
+    "n": "Top posts on X",
+    "u": "https://x.com/search?q=%D8%A7%D9%84%D8%A3%D8%B1%D8%B5%D8%A7%D8%AF%20%D8%A3%D9%85%D8%B7%D8%A7%D8%B1%20%D8%B1%D8%B9%D8%AF%D9%8A%D8%A9%20since%3A2026-12-23&f=top"
+   }
   },
   {
    "t": "Riyadh landowners have five days left to pay the white land fee.",
    "n": "Saudi News on Telegram",
    "u": "https://t.me/SaudiNews50/84094",
-   "ksa": true
+   "ksa": true,
+   "s": "money",
+   "x": {
+    "n": "On X: @Lands_sa",
+    "u": "https://x.com/Lands_sa/status/2135370265282388142"
+   }
   },
   {
    "t": "Pupils have 45 days of holidays left this school year: nine in January, four for Founding Day, and 16 for each Eid.",
    "n": "Saudi News on Telegram",
    "u": "https://t.me/SaudiNews50/84087",
-   "ksa": true
+   "ksa": true,
+   "s": "saudi",
+   "x": {
+    "n": "Top posts on X",
+    "u": "https://x.com/search?q=%D8%A5%D8%AC%D8%A7%D8%B2%D8%A7%D8%AA%20%D8%A7%D9%84%D8%B7%D9%84%D8%A7%D8%A8%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%20%D8%B9%D9%8A%D8%AF%20since%3A2026-12-23&f=top"
+   }
   },
   {
    "t": "Customs reminds online shoppers that every order from abroad pays 15% VAT, plus a handling fee of SAR 15 to 500.",
    "n": "Ajel",
    "u": "https://ajel.sa/thehour/gl2sff0y5",
-   "ksa": true
+   "ksa": true,
+   "s": "money",
+   "x": {
+    "n": "Top posts on X",
+    "u": "https://x.com/search?q=%D8%A7%D9%84%D8%AC%D9%85%D8%A7%D8%B1%D9%83%20%D8%A7%D9%84%D8%B4%D8%AD%D9%86%D8%A7%D8%AA%20%D8%A7%D9%84%D8%A8%D8%B1%D9%8A%D8%AF%D9%8A%D8%A9%20%D8%B6%D8%B1%D9%8A%D8%A8%D8%A9%20since%3A2026-12-23&f=top"
+   }
   },
   {
    "t": "A man was caught lighting a fire in the wrong place in the Tuwaiq reserve, and many readers felt sorry for him: “What plants? It’s bare ground.”",
    "n": "Al-Marsd",
    "u": "https://al-marsd.com/article/273486",
-   "ksa": true
+   "ksa": true,
+   "s": "talk",
+   "x": {
+    "n": "Top posts on X",
+    "u": "https://x.com/search?q=%D9%85%D8%AD%D9%85%D9%8A%D8%A9%20%D8%B7%D9%88%D9%8A%D9%82%20%D8%A5%D8%B4%D8%B9%D8%A7%D9%84%20%D8%A7%D9%84%D9%86%D8%A7%D8%B1%20since%3A2026-12-23&f=top"
+   }
   },
   {
    "t": "Snapchat star Reem Al-Sayari says she lent a friend a SAR 100,000 diamond set and got a fake one back; most readers don’t believe her.",
    "n": "Al-Marsd",
    "u": "https://al-marsd.com/article/273434",
-   "ksa": true
+   "ksa": true,
+   "s": "talk",
+   "x": {
+    "n": "On X: @marsdnews24",
+    "u": "https://x.com/marsdnews24/status/2136489850844967344"
+   }
   },
   {
    "t": "A court made two people pay SAR 230,000 for the other side’s lawyer, because they kept suing over the same thing.",
    "n": "Al-Marsd",
    "u": "https://al-marsd.com/article/273435",
-   "ksa": true
+   "ksa": true,
+   "s": "talk",
+   "x": {
+    "n": "Top posts on X",
+    "u": "https://x.com/search?q=%D8%A3%D8%AA%D8%B9%D8%A7%D8%A8%20%D8%A7%D9%84%D9%85%D8%AD%D8%A7%D9%85%D8%A7%D8%A9%20230%20%D8%A3%D9%84%D9%81%20since%3A2026-12-23&f=top"
+   }
   },
   {
    "t": "Prince Nawaf bin Mohammed tells how Al-Hilal got its name: it was “Al-Olympi” until King Saud asked for an Arabic one.",
    "n": "Al-Marsd",
    "u": "https://al-marsd.com/article/273507",
-   "ksa": true
+   "ksa": true,
+   "s": "football",
+   "x": {
+    "n": "Top posts on X",
+    "u": "https://x.com/search?q=%D9%86%D9%88%D8%A7%D9%81%20%D8%A8%D9%86%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%A7%D9%84%D9%87%D9%84%D8%A7%D9%84%20%D8%A7%D9%84%D8%A3%D9%88%D9%84%D9%85%D8%A8%D9%8A%20since%3A2026-12-23&f=top"
+   }
   },
   {
    "t": "Djokovic and Alcaraz are in Riyadh for the Six Kings Slam, which starts on Sunday and ends on Wednesday.",
    "n": "Asharq Al-Awsat",
    "u": "https://aawsat.com/node/5357183",
-   "ksa": true
+   "ksa": true,
+   "s": "sport",
+   "x": {
+    "n": "On X: @sixkingslam",
+    "u": "https://x.com/sixkingslam/status/2136083707286942168"
+   }
   },
   {
    "t": "Achraf Hakimi was photographed visiting the Prophet’s Mosque in Madinah.",
    "n": "Akhbaar24",
    "u": "https://www.akhbaar24.com/%D8%B3%D8%A8%D9%88%D8%B1%D8%AA-24/%D8%A7%D9%84%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9/%D8%A3%D8%B4%D8%B1%D9%81-%D8%AD%D9%83%D9%8A%D9%85%D9%8A-%D9%8A%D8%B2%D9%88%D8%B1-%D8%A7%D9%84%D9%85%D8%B3%D8%AC%D8%AF-%D8%A7%D9%84%D9%86%D8%A8%D9%88%D9%8A-780228",
-   "ksa": true
+   "ksa": true,
+   "s": "football",
+   "x": {
+    "n": "Top posts on X",
+    "u": "https://x.com/search?q=%D8%A3%D8%B4%D8%B1%D9%81%20%D8%AD%D9%83%D9%8A%D9%85%D9%8A%20%D8%A7%D9%84%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A7%D9%84%D9%86%D8%A8%D9%88%D9%8A%20since%3A2026-12-23&f=top"
+   }
   },
   {
    "t": "Sabq rejects a Telegraph report that the Crown Prince hasn't been seen since 17 December, and says SPA recorded his activities in Riyadh from 22 to 24 December.",
    "n": "Sabq",
    "u": "https://sabq.org/article/69b000x",
-   "ksa": true
+   "ksa": true,
+   "s": "saudi",
+   "x": {
+    "n": "Top posts on X",
+    "u": "https://x.com/search?q=%D8%A7%D9%84%D8%AA%D9%84%D8%BA%D8%B1%D8%A7%D9%81%20%D9%88%D9%84%D9%8A%20%D8%A7%D9%84%D8%B9%D9%87%D8%AF%20since%3A2026-12-23&f=top"
+   }
   },
   {
    "t": "Riyadh fell to 4°C this morning, and Sharurah was the coldest place in the Kingdom at 3°C.",
    "n": "Sabq",
    "u": "https://sabq.org/article/4x822mz",
-   "ksa": true
+   "ksa": true,
+   "s": "saudi",
+   "x": {
+    "n": "Top posts on X",
+    "u": "https://x.com/search?q=%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%204%20%D8%AF%D8%B1%D8%AC%D8%A7%D8%AA%20%D8%B4%D8%B1%D9%88%D8%B1%D8%A9%20since%3A2026-12-23&f=top"
+   }
   },
   {
    "t": "The interior ministry says 7,305 people were caught breaking residency, work or border rules in a week, and more than 9,000 were deported.",
    "n": "Akhbaar24",
    "u": "https://www.akhbaar24.com/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%AA%D8%B1%D8%AD%D9%8A%D9%84-9-%D8%A2%D9%84%D8%A7%D9%81-%D9%85%D8%AE%D8%A7%D9%84%D9%81-%D9%81%D9%8A-%D8%A3%D8%B3%D8%A8%D9%88%D8%B9-%D9%8845-%D8%A3%D9%84%D9%81%D8%A7-%D9%82%D9%8A%D8%AF-%D8%A5%D9%86%D9%81%D8%A7%D8%B0-%D8%A7%D9%84%D8%A3%D9%86%D8%B8%D9%85%D8%A9-780184",
-   "ksa": true
+   "ksa": true,
+   "s": "saudi",
+   "x": {
+    "n": "Top posts on X",
+    "u": "https://x.com/search?q=7305%20%D9%85%D8%AE%D8%A7%D9%84%D9%81%20since%3A2026-12-23&f=top"
+   }
   },
   {
    "t": "Riyadh is upgrading 12 km of Sheikh Jaber Al-Ahmad Al-Sabah Road, from Thumamah Road to Khurais Road, with four main lanes each way, says @SaudiNews50.",
    "n": "Saudi News on X",
    "u": "https://x.com/SaudiNews50/status/2136810670603620492",
-   "ksa": true
+   "ksa": true,
+   "s": "saudi",
+   "x": {
+    "n": "On X: @SaudiNews50",
+    "u": "https://x.com/SaudiNews50/status/2136810670603620492"
+   }
   },
   {
    "t": "The King Salman relief centre is handing out vouchers for winter clothes in central and southern Gaza.",
    "n": "The Saudi Post on X",
    "u": "https://x.com/TheSaudi_post/status/2136780562656342170",
-   "ksa": true
+   "ksa": true,
+   "s": "saudi",
+   "x": {
+    "n": "On X: @TheSaudi_post",
+    "u": "https://x.com/TheSaudi_post/status/2136780562656342170"
+   }
   },
   {
    "t": "Cristiano Ronaldo is eight goals away from 1,000 in his career.",
    "n": "Asharq Al-Awsat",
    "u": "https://aawsat.com/node/5356969",
-   "ksa": true
+   "ksa": true,
+   "s": "football",
+   "x": {
+    "n": "On X: @foxdeportes_mx",
+    "u": "https://x.com/foxdeportes_mx/status/2135790470454276590"
+   }
   },
   {
    "t": "Saudi player Al-Aliyan is going back to Al-Taawoun after eight years, and the clubs have a final agreement.",
    "n": "Asharq Al-Awsat",
    "u": "https://aawsat.com/node/5356647",
-   "ksa": true
+   "ksa": true,
+   "s": "football",
+   "x": {
+    "n": "Top posts on X",
+    "u": "https://x.com/search?q=%D8%A7%D9%84%D8%B9%D9%84%D9%8A%D8%A7%D9%86%20%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D9%88%D9%86%20since%3A2026-12-23&f=top"
+   }
   },
   {
    "t": "A herd named Mufarrakat won the King's Sword at the King Abdulaziz Camel Festival.",
    "n": "Asharq Al-Awsat",
    "u": "https://aawsat.com/node/5356570",
-   "ksa": true
+   "ksa": true,
+   "s": "saudi",
+   "x": {
+    "n": "Top posts on X",
+    "u": "https://x.com/search?q=%D9%85%D9%81%D8%B1%D9%82%D8%A7%D8%AA%20%D8%B3%D9%8A%D9%81%20%D8%A7%D9%84%D9%85%D9%84%D9%83%20since%3A2026-12-23&f=top"
+   }
   },
   {
    "t": "Hezbollah supporters blocked the road to Beirut airport with trucks and earth, and a flight crew had to walk in, pulling their bags.",
    "n": "Al-Marsd",
-   "u": "https://al-marsd.com/article/273533"
+   "u": "https://al-marsd.com/article/273533",
+   "s": "world",
+   "x": {
+    "n": "On X: @Reuters",
+    "u": "https://x.com/Reuters/status/2136869794699673995"
+   }
   },
   {
    "t": "Qatar has written to the UN Security Council about the targeting of its gas tanker Al Shamal in the Gulf.",
    "n": "Khaleej Times live",
-   "u": "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-december-26-2026"
+   "u": "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-december-26-2026",
+   "s": "world",
+   "x": {
+    "n": "Top posts on X",
+    "u": "https://x.com/search?q=Qatar%20Al%20Shamal%20tanker%20since%3A2026-12-23&f=top"
+   }
   },
   {
    "t": "Russian missiles were fired at Kyiv just over an hour after the Christmas truce ended.",
    "n": "Asharq Al-Awsat",
-   "u": "https://aawsat.com/node/5356968"
+   "u": "https://aawsat.com/node/5356968",
+   "s": "world",
+   "x": {
+    "n": "On X: @KyivIndependent",
+    "u": "https://x.com/KyivIndependent/status/2136619395191357763"
+   }
   },
   {
    "t": "Trump says he will decide in the coming weeks whether to take military action against Cuba.",
    "n": "Asharq Al-Awsat",
-   "u": "https://aawsat.com/node/5356979"
+   "u": "https://aawsat.com/node/5356979",
+   "s": "world",
+   "x": {
+    "n": "On X: @NBCNews",
+    "u": "https://x.com/NBCNews/status/2136280842129244249"
+   }
   },
   {
    "t": "The UN has appointed an interim secretary-general, after countries couldn't agree on who follows Guterres.",
    "n": "Asharq Al-Awsat",
-   "u": "https://aawsat.com/node/5356534"
+   "u": "https://aawsat.com/node/5356534",
+   "s": "world",
+   "x": {
+    "n": "On X: @BBCWorld",
+    "u": "https://x.com/BBCWorld/status/2135195828943753573"
+   }
   },
   {
    "t": "Libya's Khalifa Haftar has handed command of his army to his son Saddam.",
    "n": "Asharq Al-Awsat",
-   "u": "https://aawsat.com/node/5356599"
+   "u": "https://aawsat.com/node/5356599",
+   "s": "world",
+   "x": {
+    "n": "On X: @ReutersAfrica",
+    "u": "https://x.com/ReutersAfrica/status/2136243139639754991"
+   }
   },
   {
    "t": "Turkey has started the steps to give up its Russian S-400 air defences, which could end US sanctions.",
    "n": "Asharq Al-Awsat",
-   "u": "https://aawsat.com/node/5356676"
+   "u": "https://aawsat.com/node/5356676",
+   "s": "world",
+   "x": {
+    "n": "Top posts on X",
+    "u": "https://x.com/search?q=Turkey%20S-400%20since%3A2026-12-23&f=top"
+   }
   },
   {
    "t": "At least 21 people died in a crush at a Christmas charity event in Nigeria.",
    "n": "Asharq Al-Awsat",
-   "u": "https://aawsat.com/node/5357157"
+   "u": "https://aawsat.com/node/5357157",
+   "s": "world",
+   "x": {
+    "n": "On X: @ABC",
+    "u": "https://x.com/ABC/status/2136574629745696922"
+   }
   },
   {
    "t": "A military helicopter carrying wounded soldiers crashed in South Sudan on Friday, and 15 people died.",
    "n": "Akhbaar24",
-   "u": "https://www.akhbaar24.com/%D8%AF%D9%88%D9%84%D9%8A%D8%A7%D8%AA/%D9%85%D9%82%D8%AA%D9%84-15-%D8%B4%D8%AE%D8%B5%D8%A7-%D8%A8%D8%AA%D8%AD%D8%B7%D9%85-%D9%85%D8%B1%D9%88%D8%AD%D9%8A%D8%A9-%D8%B9%D8%B3%D9%83%D8%B1%D9%8A%D8%A9-%D9%81%D9%8A-%D8%AC%D9%86%D9%88%D8%A8-%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86-780219"
+   "u": "https://www.akhbaar24.com/%D8%AF%D9%88%D9%84%D9%8A%D8%A7%D8%AA/%D9%85%D9%82%D8%AA%D9%84-15-%D8%B4%D8%AE%D8%B5%D8%A7-%D8%A8%D8%AA%D8%AD%D8%B7%D9%85-%D9%85%D8%B1%D9%88%D8%AD%D9%8A%D8%A9-%D8%B9%D8%B3%D9%83%D8%B1%D9%8A%D8%A9-%D9%81%D9%8A-%D8%AC%D9%86%D9%88%D8%A8-%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86-780219",
+   "s": "world",
+   "x": {
+    "n": "On X: @cgtnafrica",
+    "u": "https://x.com/cgtnafrica/status/2136818910112391541"
+   }
   },
   {
    "t": "Barcelona's Alejandro Balde is open to joining Liverpool, says @433, citing a Spanish reporter.",
    "n": "433 on X",
-   "u": "https://x.com/433/status/2136820909566726502"
+   "u": "https://x.com/433/status/2136820909566726502",
+   "s": "football",
+   "x": {
+    "n": "On X: @433",
+    "u": "https://x.com/433/status/2136820909566726502"
+   }
   },
   {
    "t": "Victor Wembanyama and the Spurs beat the Knicks on Christmas Day, in a repeat of the NBA Finals.",
    "n": "Bleacher Report on X",
-   "u": "https://x.com/BleacherReport/status/2136553353916141945"
+   "u": "https://x.com/BleacherReport/status/2136553353916141945",
+   "s": "sport",
+   "x": {
+    "n": "On X: @BleacherReport",
+    "u": "https://x.com/BleacherReport/status/2136553353916141945"
+   }
   }
  ],
  "unsure": [
-  "This evening edition replaces the one from 5:26 pm, which said no injuries were mentioned. That was out of date.",
-  "The Houthis say they badly damaged one power station in Riyadh and set another on fire. Saudi officials mention only limited damage to civilian buildings.",
-  "Several sites say Saudi tourist visas now allow stays of 90 days. I saw only headlines, so it isn’t a story yet.",
-  "Turkey may cancel hundreds of citizenships that were bought illegally, some of them held by Saudis, according to Arabi21. I couldn’t open the full report.",
-  "A campaign hashtag about the niqab was near the top for hours. I found no news behind it.",
-  "The food truck, the diamonds and the seven days in the desert are what these people say about themselves. Nobody has checked them."
+  {
+   "t": "The Houthis say they badly damaged one power station in Riyadh and set another on fire. Saudi officials mention only limited damage to civilian buildings.",
+   "s": "saudi",
+   "x": {
+    "n": "Top posts on X",
+    "u": "https://x.com/search?q=%D8%A7%D9%84%D8%AD%D9%88%D8%AB%D9%8A%20%D9%85%D8%AD%D8%B7%D8%A9%20%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A1%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%20since%3A2026-12-23&f=top"
+   }
+  },
+  {
+   "t": "Several sites say Saudi tourist visas now allow stays of 90 days. I saw only headlines, so it isn’t a story yet.",
+   "s": "saudi",
+   "x": {
+    "n": "Top posts on X",
+    "u": "https://x.com/search?q=%D8%A7%D9%84%D8%AA%D8%A3%D8%B4%D9%8A%D8%B1%D8%A9%20%D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D8%AD%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9%2090%20%D9%8A%D9%88%D9%85%20since%3A2026-12-23&f=top"
+   }
+  },
+  {
+   "t": "Turkey may cancel hundreds of citizenships that were bought illegally, some of them held by Saudis, according to Arabi21. I couldn’t open the full report.",
+   "s": "saudi",
+   "x": {
+    "n": "Top posts on X",
+    "u": "https://x.com/search?q=%D8%AA%D8%B1%D9%83%D9%8A%D8%A7%20%D8%A5%D9%84%D8%BA%D8%A7%D8%A1%20%D8%A7%D9%84%D8%AC%D9%86%D8%B3%D9%8A%D8%A9%20%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D9%8A%D9%86%20since%3A2026-12-23&f=top"
+   }
+  },
+  {
+   "t": "A campaign hashtag about the niqab was near the top for hours. I found no news behind it.",
+   "s": "talk",
+   "x": {
+    "n": "Top posts on X",
+    "u": "https://x.com/search?q=%D8%A7%D9%84%D9%86%D9%82%D8%A7%D8%A8%20since%3A2026-12-23&f=top"
+   }
+  }
  ],
- "coverage": "Made by Claude. What people say comes from the comments under the 20 most discussed stories on Al-Marsd, a Saudi news site, and from a few posts on X. That is one group of readers, not all Saudis, and insults and names are left out. X was read through public trend lists and search, not account by account, in this evening edition. WhatsApp, Snapchat, TikTok and Reddit were not read. The Brent and Tadawul figures are Thursday’s closes. Some stories come from the 5:26 pm edition and were not opened again. Status labels are Claude’s judgement. Against what you agreed: 66 items, 5 of 8 top stories Saudi, 19 of 30 one-liners Saudi, 12 stories with what people say. Two lines wait for you: the X accounts (one is suspended, and you haven’t said if a few posts each is enough), and X only or X with news sites to confirm. Not fully kept: a few items are from Thursday, so they may not be new to you."
+ "coverage": "Made by Claude. Every headline has a post on X next to its other sources. For 33 of 80 it is one exact post I found. For the other 47 the link opens X’s own top posts about that news, because I found no single post to point to. I chose accounts that are official or well known, but I could not check follower numbers. What people say comes from the comments under the 20 most discussed stories on Al-Marsd, a Saudi news site, and from a few posts on X. That is one group of readers, not all Saudis, and insults and names are left out. WhatsApp, Snapchat, TikTok and Reddit were not read. The Brent and Tadawul figures are Thursday’s closes. Some stories come from the 5:26 pm edition and were not opened again. Status labels are Claude’s judgement. A few items are from Thursday. One of the X accounts you follow for football is suspended and has not been replaced."
 }

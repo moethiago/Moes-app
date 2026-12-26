@@ -57,16 +57,30 @@ h1,h2,h3,p,ul{margin:0}
 #fig span{display:block;font-size:14px;line-height:1.35;margin-top:4px;color:var(--soft)}
 </style>
 <div id="late" role="status" hidden><div class="w" id="lateText"></div></div>
-<main>
-<section class="w first"><h2>If you only have a minute</h2><ul id="sum"><li>Loading today's issue.</li></ul><div id="fig"></div></section>
 <style>
-.sec{padding-block:34px 6px}
+#nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top)}
+#nav .w{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;padding-inline:10px;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain}
+#nav .w::-webkit-scrollbar{display:none}
+button{font:inherit;color:inherit;background:none;border:0;margin:0;cursor:pointer;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+button:focus-visible{outline:3px solid var(--accent);outline-offset:-3px}
+#nav button{flex:none;display:flex;align-items:center;min-height:50px;padding:0 10px;font-size:17px;font-weight:500;color:var(--soft);border-bottom:3px solid transparent;white-space:nowrap}
+#nav button span{font-size:14px;margin-inline-start:5px;font-variant-numeric:tabular-nums;color:var(--accent);font-weight:700}
+#nav button[aria-current=true]{color:var(--ink);font-weight:700;border-color:var(--accent)}
+main{min-height:70vh}
+.first{padding-block:0 8px}
+.first h2{font-size:21px;line-height:1.3}
+.sum{padding:0;list-style:none;display:grid;gap:12px;margin-top:12px}
+.sum li{font-size:18px;line-height:1.45;padding-inline-start:18px;position:relative}
+.sum li::before{content:"";position:absolute;inset-inline-start:0;top:.5em;width:9px;height:9px;background:var(--accent);transform:rotate(45deg)}
+.fig{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-block:24px 14px;padding-block:16px;border-block:1px solid var(--line)}
+.fig b{display:block;font-size:clamp(21px,6vw,34px);line-height:1.1;font-variant-numeric:tabular-nums}
+.fig span{display:block;font-size:14px;line-height:1.35;margin-top:4px;color:var(--soft)}
+.sec{padding-block:26px 6px}
 .sec>h2{font:400 36px/1.05 Lalezar,"IBM Plex Sans Arabic",sans-serif;color:var(--accent)}
-.sec>.note{color:var(--soft);font-size:15px;margin-top:4px}
-.group{font-size:17px;margin-top:26px;font-weight:700;color:var(--soft)}
+.note{color:var(--soft);font-size:15px;margin-top:6px}
 .grid{display:grid;gap:0 44px}
-@media(min-width:820px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}#also{columns:2;column-gap:44px}}
-article{padding-block:20px;border-bottom:1px solid var(--line)}
+@media(min-width:820px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+article{padding-block:22px 16px;border-bottom:1px solid var(--line)}
 article h3{font-size:21px;line-height:1.28;text-wrap:pretty}
 article p{margin-top:9px}
 .tags{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:9px}
@@ -76,57 +90,121 @@ article p{margin-top:9px}
 .tags .New,.tags .Update{background:var(--red);border-color:var(--red);color:#fff}
 .tags .heat{border-color:transparent;padding-inline:2px;color:var(--accent)}
 article .say{background:var(--tint);padding:11px 13px;border-radius:4px}
-.trends{margin-top:34px}.trends h3{font-size:21px;line-height:1.28}.trends ul{padding:0;list-style:none;margin-top:8px}.trends li{padding-block:10px;border-bottom:1px solid var(--line);font-size:16px}.trends b{unicode-bidi:isolate}.trends .skip{color:var(--soft);font-size:15px;margin-top:12px}
 .src{font-size:14px;color:var(--soft)}.src a{display:inline-block;padding-block:6px;margin-inline-end:14px}
-#also{padding:0;list-style:none;margin-top:14px}#also li{break-inside:avoid;padding-block:10px;border-bottom:1px solid var(--line);font-size:16px}
-.unsure{background:var(--tint);margin-top:40px;padding-block:26px}.unsure h2{font-size:21px}.unsure ul{padding-inline-start:20px;margin-top:10px;display:grid;gap:10px;font-size:16px}
+.act{display:flex;align-items:center;gap:10px;margin-top:12px}
+.act a.x{flex:1;min-height:46px;display:flex;align-items:center;padding:0 14px;border:1px solid var(--accent);border-radius:4px;font-size:16px;font-weight:500;text-decoration:none;overflow-wrap:anywhere;line-height:1.25}
+.read{flex:none;min-height:46px;padding:0 18px;border-radius:4px;background:var(--red);color:#fff;font-weight:700;font-size:16px}
+h4{font-size:19px;margin:32px 0 2px}
+.line{display:flex;gap:10px;align-items:flex-start;padding-block:12px;border-bottom:1px solid var(--line);font-size:16px}
+.line>div{flex:1}.line b{unicode-bidi:isolate}.line p{margin-top:2px;font-size:14px}.line p a{display:inline-block;padding-block:8px;margin-inline-end:16px}
+.tick{flex:none;width:46px;height:46px;border:1px solid var(--line);border-radius:4px;display:grid;place-items:center;color:var(--accent)}
+.tick svg{width:20px;height:20px}
+.gone{opacity:.55}
+.end{padding-block:26px 8px;display:grid;gap:12px}
+.end button{min-height:52px;border-radius:4px;font-weight:700;font-size:17px;border:1px solid var(--accent);color:var(--accent);padding:0 16px}
+.end .next{background:var(--red);border-color:var(--red);color:#fff}
+.end .plain{border:0;font-weight:500;font-size:16px;text-decoration:underline;text-underline-offset:3px}
+.done{padding-block:34px 6px}.done h3{font-size:21px;line-height:1.3}.done p{color:var(--soft);margin-top:6px}
+#toast{position:fixed;inset-inline:14px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:9;max-width:520px;margin:0 auto;background:var(--ink);color:var(--bg);border-radius:6px;display:flex;align-items:center;justify-content:space-between;padding-inline:16px 6px;min-height:54px}
+#toast[hidden]{display:none}#toast button{min-height:46px;padding:0 14px;font-weight:700;text-decoration:underline;text-underline-offset:3px}
 #late{background:var(--ink);color:var(--bg);font-size:15px;padding:10px 0}#late[hidden]{display:none}
-footer{padding-block:24px calc(48px + env(safe-area-inset-bottom));color:var(--soft);font-size:14px}
+footer{padding-block:20px calc(90px + env(safe-area-inset-bottom));color:var(--soft);font-size:14px}
+summary{min-height:46px;display:flex;align-items:center;font-size:15px;cursor:pointer}
 </style>
-<div id="body"></div>
-<section class="w sec"><h2>Also today</h2><ul id="also"></ul></section>
-<section class="unsure"><div class="w"><h2>Heard, but not confirmed</h2><ul id="unsure"></ul></div></section>
-</main>
-<footer><div class="w" id="cov"></div></footer>
+<nav id="nav" aria-label="Sections"><div class="w"></div></nav>
+<main id="main"><section class="w sec"><p>Loading today's issue.</p></section></main>
+<footer><div class="w"><details><summary>How this issue was made</summary><p id="cov"></p></details></div></footer>
+<div id="toast" role="status" hidden><span></span><button type="button">Undo</button></div>
 <script>
 {
 const $=i=>document.getElementById(i);
 const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
-const link=s=>{const a=el('a','',s.n);if(/^https:\/\//.test(s.u||''))a.href=s.u;a.target='_blank';a.rel='noopener';return a};
+const btn=(c,x,f)=>{const b=el('button',c,x);b.type='button';b.onclick=f;return b};
+const link=(s,c)=>{const a=el('a',c||'',s.n);if(/^https:\/\//.test(s.u||''))a.href=s.u;a.target='_blank';a.rel='noopener';return a};
 const para=(b,t)=>{const p=el('p');p.append(el('strong','',b+' '),document.createTextNode(t));return p};
 const KNOWN=['Confirmed','Reported','Disputed','Rumour','New','Update'];
-const story=s=>{
-  const a=el('article'),t=el('div','tags');
+const SECTIONS=[['top','Top'],['saudi','Saudi'],['talk','السالفة'],['world','World'],['money','Money'],['football','Football'],['motor','Motorsport'],['shows','Shows'],['sport','More sport']];
+const OLD={'Motorsport':'motor','Football':'football','Saudi business':'money'};
+const box=(k,v)=>{try{if(v===undefined)return JSON.parse(localStorage.getItem(k));localStorage.setItem(k,JSON.stringify(v))}catch(e){return null}};
+const key=t=>{let h=5381;for(const c of String(t).toLowerCase().replace(/\s+/g,' ').trim())h=(h*33^c.codePointAt(0))>>>0;return h.toString(36)};
+/* what he has read: seen = {key:[time,pressed]} ; anything pressed, or seen before this opening, is gone */
+let seen=box('majlis_seen')||{},gate=box('majlis_gate')||0,showRead=false,issue=null,tab='top',all=[];
+const save=()=>{const w=Date.now()-14*864e5;for(const k in seen)if(seen[k][0]<w)delete seen[k];box('majlis_seen',seen)};
+const gone=i=>{const s=seen[i.k];return !!s&&(!!s[1]||s[0]<gate)};
+const opened=()=>{const last=box('majlis_active')||0,now=Date.now();if(now-last>5*6e4){gate=now;box('majlis_gate',gate);box('majlis_tab','');return true}return false};
+const beat=()=>box('majlis_active',Date.now());
+const sort=d=>{ /* every story and line gets one section; older issues have no section of their own, so it is worked out here */
+  const L=[],add=(s,type,o,t)=>L.push({s,type,o,k:key(t)});
+  add('top','sum',d,d.summary.join('|'));
+  d.sections.forEach((q,n)=>q.groups.forEach(g=>g.stories.forEach(t=>add(t.s||OLD[g.name]||(n===0?'top':n===1?'talk':'saudi'),'story',t,t.h))));
+  d.sections.forEach(q=>(q.trends||[]).forEach(t=>add(t.s||'talk','trend',t,t.name+t.t)));
+  d.also.forEach(t=>add(t.s||(t.ksa?'saudi':'world'),'line',t,t.t));
+  (d.unsure||[]).forEach(t=>{const o=typeof t==='string'?{t}:t;add(o.s||'saudi','unsure',o,o.t)});
+  return L};
+const story=i=>{
+  const s=i.o,a=el('article'),t=el('div','tags');
   for(const k of [s.tag,s.status])if(KNOWN.includes(k))t.append(el('span',k,k));
   if(s.heat)t.append(el('span','heat',s.heat));
   a.append(t,el('h3','',s.h),el('p','',s.what));
   if(s.say){const y=para('What people say:',s.say);y.className='say';a.append(y)}
   if(s.why)a.append(para('Why it matters:',s.why));
   if(s.next)a.append(para('Next:',s.next));
-  const src=el('p','src');(s.sources||[]).forEach(x=>src.append(link(x)));a.append(src);
-  return a};
-const draw=d=>{
-  $('date').textContent=d.date;$('built').textContent='Issue '+d.issue+', put together '+d.built;
-  $('sum').replaceChildren(...d.summary.map(x=>el('li','',x)));
-  $('fig').replaceChildren(...d.figures.map(f=>{const x=el('div');x.append(el('b','',f.value),el('span','',f.label));return x}));
-  $('body').replaceChildren(...d.sections.map(s=>{
-    const n=el('section','w sec');n.append(el('h2','',s.title));if(s.note)n.append(el('p','note',s.note));
-    for(const g of s.groups){if(g.name)n.append(el('p','group',g.name));const r=el('div','grid');r.append(...g.stories.map(story));n.append(r)}
-    if(s.trends&&s.trends.length){const b=el('div','trends'),u=el('ul');
-      u.append(...s.trends.map(x=>{const l=el('li');l.append(el('b','',x.name),document.createTextNode(': '+x.t+' '));if(x.u)l.append(link({n:x.n||'Source',u:x.u}));return l}));
-      b.append(el('h3','','Also trending on X, explained'),u);if(s.skip)b.append(el('p','skip',s.skip));n.append(b)}
-    return n}));
-  $('also').replaceChildren(...d.also.map(x=>{const l=el('li','',x.t+' ');if(x.u)l.append(link({n:x.n||'Source',u:x.u}));return l}));
-  $('unsure').replaceChildren(...d.unsure.map(x=>el('li','',x)));
-  $('cov').textContent=d.coverage};
-const KEY='majlis_last',keep=d=>{try{localStorage.setItem(KEY,JSON.stringify(d))}catch(e){}},kept=()=>{try{return JSON.parse(localStorage.getItem(KEY))}catch(e){return null}};
+  const src=el('p','src');(s.sources||[]).filter(x=>!s.x||x.u!==s.x.u).forEach(x=>src.append(link(x)));if(src.childNodes.length)a.append(src);
+  const r=el('div','act');if(s.x)r.append(link(s.x,'x'));else r.append(el('span','x'));
+  r.append(gone(i)?btn('read','Unread',()=>undo([i])):btn('read','Read',()=>mark([i])));a.append(r);return a};
+const TICK='<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10.5l4.5 4.5L17 5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+const line=i=>{
+  const o=i.o,r=el('div','line'),d=el('div');
+  if(o.name)d.append(el('b','',o.name),document.createTextNode(': '));d.append(document.createTextNode(o.t));
+  const p=el('p');if(o.x)p.append(link(o.x));if(o.u&&!(o.x&&o.x.u===o.u))p.append(link({n:o.n||'Source',u:o.u}));if(p.childNodes.length)d.append(p);
+  const b=btn('tick','',()=>gone(i)?undo([i]):mark([i]));b.innerHTML=TICK;b.setAttribute('aria-label',gone(i)?'Mark as unread':'Mark as read');r.append(d,b);return r};
+const top=i=>{const d=i.o,x=el('div','first'),u=el('ul','sum'),f=el('div','fig');
+  u.append(...d.summary.map(t=>el('li','',t)));f.append(...d.figures.map(v=>{const q=el('div');q.append(el('b','',v.value),el('span','',v.label));return q}));
+  const r=el('div','act');r.append(el('span','x'),btn('read',gone(i)?'Unread':'Read',()=>gone(i)?undo([i]):mark([i])));r.firstChild.style.flex='1';
+  x.append(el('h2','','If you only have a minute'),u,f,r);return x};
+const of=s=>all.filter(i=>i.s===s),left=s=>of(s).filter(i=>!gone(i)),fresh=s=>of(s).filter(i=>!seen[i.k]);
+const names=()=>SECTIONS.filter(([s])=>of(s).length);
+const nav=()=>{const w=$('nav').firstElementChild,at=w.scrollLeft;
+  w.replaceChildren(...names().map(([s,n])=>{const b=btn('',n,()=>go(s)),c=left(s).length;if(c)b.append(el('span','',c));b.setAttribute('aria-current',s===tab);b.setAttribute('aria-label',n+', '+(c?c+' to read':'all read'));return b}));
+  w.scrollLeft=at;const b=w.querySelector('[aria-current=true]');if(b){const x=b.offsetLeft-(w.clientWidth-b.offsetWidth)/2;w.scrollLeft=Math.max(0,x)}};
+const nextOf=()=>{const n=names().map(q=>q[0]),i=n.indexOf(tab);return [...n.slice(i+1),...n.slice(0,i)].find(s=>left(s).length)};
+let shownItems=[];
+const draw=()=>{
+  nav();const m=$('main'),q=el('section','w sec'),name=(SECTIONS.find(x=>x[0]===tab)||[])[1],L=of(tab),V=showRead?L:left(tab),hid=L.length-left(tab).length;shownItems=[];
+  const put=(i,e)=>{e.dataset.k=i.k;if(gone(i))e.classList.add('gone');shownItems.push([i,e]);return e};
+  if(tab!=='top')q.append(el('h2','',name));
+  if(tab==='talk'&&V.length&&issue.sections[1]&&issue.sections[1].note)q.append(el('p','note',issue.sections[1].note));
+  V.filter(i=>i.type==='sum').forEach(i=>q.append(put(i,top(i))));
+  const S=V.filter(i=>i.type==='story');if(S.length){const g=el('div','grid');S.forEach(i=>g.append(put(i,story(i))));q.append(g)}
+  const part=(type,h)=>{const P=V.filter(i=>i.type===type);if(!P.length)return;if(h)q.append(el('h4','',h));P.forEach(i=>q.append(put(i,line(i))))};
+  part('trend','Also trending on X, explained');part('line',S.length?'In one line':'');part('unsure','Heard, but not confirmed');
+  if(tab==='talk'&&V.some(i=>i.type==='trend')&&issue.sections[1].skip)q.append(el('p','note',issue.sections[1].skip));
+  if(!V.length){const d=el('div','done'),any=nextOf();d.append(el('h3','',any?'You have read everything in '+name+'.':'You have read everything.'),el('p','',any?'New stories show up here when they come.':'This was the issue of '+issue.date+'. New stories show up when the next one comes.'));q.append(d)}
+  const e=el('div','end'),n=nextOf();
+  if(n)e.append(btn('next','Next: '+SECTIONS.find(x=>x[0]===n)[1]+' ('+left(n).length+')',()=>go(n)));
+  if(left(tab).length)e.append(btn('','Mark all of '+name+' as read',()=>mark(left(tab))));
+  if(hid)e.append(btn('plain',showRead?'Hide what I have read':'Show what I have read ('+hid+')',()=>{showRead=!showRead;draw()}));
+  q.append(e);m.replaceChildren(q);watch()};
+const go=s=>{tab=s;showRead=false;box('majlis_tab',s);draw();const y=$('nav').offsetTop;if(scrollY>y)scrollTo(0,y)};
+let timer;
+const toast=(t,f)=>{const q=$('toast');clearTimeout(timer);q.firstElementChild.textContent=t;q.lastElementChild.onclick=()=>{q.hidden=true;f()};q.hidden=false;timer=setTimeout(()=>q.hidden=true,6000)};
+const mark=L=>{const before=L.map(i=>[i.k,seen[i.k]]),keepY=scrollY,at=shownItems.findIndex(x=>x[0]===L[0]),after=L.length<2&&!showRead&&['story','sum'].includes(L[0].type)&&shownItems[at+1];L.forEach(i=>seen[i.k]=[Date.now(),1]);save();draw();if(L.length<2){scrollTo(0,keepY);const e=after&&shownItems.find(x=>x[0]===after[0]);if(e){const t=e[1].getBoundingClientRect().top,n=$('nav').offsetHeight;if(t<n)scrollBy(0,t-n)}}else scrollTo(0,Math.min(keepY,$('nav').offsetTop));
+  toast(L.length>1?L.length+' marked as read.':'Marked as read.',()=>{before.forEach(([k,v])=>v?seen[k]=v:delete seen[k]);save();draw()})};
+const undo=L=>{L.forEach(i=>delete seen[i.k]);save();draw()};
+/* a story counts as seen when its headline stays on the screen for 3 seconds */
+const time={};let pulse;
+const watch=()=>{clearInterval(pulse);pulse=setInterval(()=>{if(document.hidden)return;beat();const t=$('nav').getBoundingClientRect().bottom;let n=0;
+  for(const [i,e] of shownItems){if(seen[i.k])continue;const h=(e.querySelector('h3,h2')||e).getBoundingClientRect();if(h.height&&h.top>=t-4&&h.bottom<=innerHeight){time[i.k]=(time[i.k]||0)+500;if(time[i.k]>=3000){seen[i.k]=[Date.now(),0];n++}}}
+  if(n)save()},500)};
 const today=()=>new Date().toLocaleDateString('en-GB',{timeZone:'Asia/Riyadh',day:'numeric',month:'long',year:'numeric'});
 const say=t=>{$('lateText').textContent=t;$('late').hidden=!t};
 let shown='';
-const show=(d,off)=>{const k=JSON.stringify(d);if(k!==shown){draw(d);shown=k}
+const show=(d,off,isNew)=>{const k=JSON.stringify(d);
+  if(k!==shown||isNew){issue=d;all=sort(d);shown=k;$('date').textContent=d.date;$('built').textContent='Issue '+d.issue+', put together '+d.built;$('cov').textContent=d.coverage;
+    const t=box('majlis_tab');if(isNew||!t||!of(t).length){tab=(names().find(([s])=>left(s).length)||['top'])[0]}else tab=t;draw()}
   say(off?'No connection. This is the last issue you opened.':d.date.endsWith(today())?'':"Today's issue isn't out yet. This is the one from "+d.date+'.')};
-const load=()=>fetch('issue.json?t='+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw r.status;return r.json()}).then(d=>{show(d);keep(d)})
-  .catch(()=>{const d=kept();if(d)show(d,true);else $('sum').replaceChildren(el('li','',"The issue didn't load. Check your connection and open it again."))});
+const load=()=>{const isNew=opened();beat();return fetch('issue.json?t='+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw r.status;return r.json()}).then(d=>{show(d,false,isNew);box('majlis_last',d)})
+  .catch(()=>{const d=box('majlis_last');if(d)show(d,true,isNew);else $('main').replaceChildren(el('p','w sec',"The issue didn't load. Check your connection and open it again."))})};
 load();document.addEventListener('visibilitychange',()=>{if(!document.hidden)load()});
 }
 </script>
