@@ -44,7 +44,9 @@ function renderNewsFeed() {
 
   var source = parsedStoriesCache.slice();
   if (!source.length) {
-    container.innerHTML = '<div class="empty-state">Loading news...</div>';
+    var empty = typeof feedState === 'undefined' || feedState === 'loading' ? 'Loading news...'
+      : feedState === 'ok' ? 'No stories right now.' : "The news didn't load. Try again in a few minutes.";
+    container.innerHTML = '<div class="empty-state">' + empty + '</div>';
     return;
   }
 

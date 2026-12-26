@@ -5,6 +5,7 @@
 var FEED_URL       = 'https://moes-app-two.vercel.app/api/feed';
 var FEED_CACHE_KEY = 'feedCache_v1';
 var FEED_CACHE_TTL = 5 * 60 * 1000; // 5 min
+var feedState      = 'loading';      // loading | ok | failed: what an empty feed should say
 
 function loadFromCache() {
   try {
@@ -31,10 +32,12 @@ function loadNewsFeed() {
     return r.json();
   }).then(function(data) {
     if (!data || !data.stories) return;
+    feedState = 'ok';
     parsedStoriesCache = data.stories;
     saveToCache(data.stories);
     renderNewsFeed();
   }).catch(function(e) {
+    feedState = 'failed';
     console.error('Feed fetch failed:', e.message);
     renderNewsFeed();
   });

@@ -190,7 +190,7 @@ button{cursor:pointer;border:0;background:none;padding:0}
 .gate h1{font-size:36px;font-weight:700;margin:0 0 6px}
 .gate p{color:var(--dim);margin:0 0 26px;line-height:1.7}
 .gate input{width:100%;background:var(--sf);border:0;border-radius:14px;padding:16px;font-size:22px;letter-spacing:6px;text-align:center;outline:none;box-shadow:0 1px 2px rgba(0,0,0,.05)}
-.gate .btn{margin-top:12px}
+.gate .btn{margin-top:12px;flex:none}
 .gate .err{color:var(--late);font-size:13px;margin-top:10px;min-height:1.5em}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
@@ -223,7 +223,7 @@ button{cursor:pointer;border:0;background:none;padding:0}
 <script>
 (function(){
 "use strict";
-var BUILD_ID="3.1", BUILD=BUILD_ID+" · 12 Sep 2026";
+var BUILD_ID="3.1.1", BUILD=BUILD_ID+" · 26 Dec 2026";
 var API="https://moes-app-two.vercel.app/api/health-check";
 var DAY=86400000;
 var LANES=[{id:"today",name:"Today",c:"#D64545"},{id:"week",name:"This week",c:"#C98A12"},{id:"later",name:"Later",c:"#9AA1AD"}];
