@@ -109,7 +109,7 @@ const TTL = {
 // European season is "2025". The backend automatically falls forward to
 // SEASON+1 for upcoming fixtures once the new season is scheduled, so this
 // only needs bumping when a whole new cycle is fully under way.
-const SEASON = 2025;
+const SEASON = 2026;
 
 const LEAGUES = {
   epl:        { id: 39,  season: SEASON },
@@ -127,6 +127,9 @@ const LEAGUES = {
 
 // ============================================================
 // api/football.js — football scores, FREE-TIER BUDGET SAFE
+//
+// Source: ESPN's free public data (no key). API-Football is only asked
+// when ESPN doesn't answer, so its budget below is rarely touched.
 //
 // Request budget strategy (API-Football free = 100 req/day):
 //  - ?league=X          → schedule + upcoming. Cached 6 HOURS.
@@ -164,10 +167,122 @@ async function fetchFromAPI(path, apiKey) {
       signal: controller.signal,
     });
     if (!res.ok) throw new Error('API error ' + res.status);
-    return res.json();
+    const j = await res.json();
+    // API-Football refuses with a 200 and an empty list; the reason is only in "errors".
+    if (j.errors && Object.keys(j.errors).length) throw new Error('API-Football refused: ' + JSON.stringify(j.errors).slice(0, 160));
+    return j;
   } finally {
     clearTimeout(timer);
   }
+}
+
+// ---- ESPN: free, no key, always the current season. First choice; API-Football is the backup. ----
+const ESPN = 'https://site.api.espn.com/apis/';
+const ESPN_LEAGUE = {
+  epl: 'eng.1', laliga: 'esp.1', seriea: 'ita.1', bundesliga: 'ger.1', ligue1: 'fra.1',
+  ucl: 'uefa.champions', spl: 'ksa.1', nations: 'uefa.nations', worldcup: 'fifa.world',
+};
+const ESPN_STATUS = {
+  STATUS_FIRST_HALF: '1H', STATUS_HALFTIME: 'HT', STATUS_SECOND_HALF: '2H', STATUS_SHOOTOUT: 'P',
+  STATUS_FINAL_AET: 'AET', STATUS_FINAL_PEN: 'PEN',
+  STATUS_POSTPONED: 'PST', STATUS_CANCELED: 'CANC', STATUS_ABANDONED: 'ABD',
+};
+
+async function fetchESPN(path) {
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), 6000);
+  try {
+    const res = await fetch(ESPN + path, { signal: controller.signal });
+    if (!res.ok) throw new Error('ESPN error ' + res.status);
+    return await res.json();
+  } finally {
+    clearTimeout(timer);
+  }
+}
+
+// The app looks for "Al-Hilal"; ESPN writes "Al Hilal".
+const espnName = (league, n) => league === 'spl' ? String(n).replace(/^Al /, 'Al-') : n;
+const riyadhDay = iso => new Date(Date.parse(iso) + 3 * 3600e3).toISOString().slice(0, 10);
+
+function simplifyESPN(league, e) {
+  const c = e.competitions[0], st = e.status, state = st.type.state;
+  const side = w => c.competitors.find(t => t.homeAway === w);
+  const status = ESPN_STATUS[st.type.name] || (state === 'pre' ? 'NS' : state === 'in' ? 'LIVE' : 'FT');
+  const played = state !== 'pre' && !['PST', 'CANC', 'ABD'].includes(status);
+  const h = side('home'), a = side('away');
+  return {
+    id:        Number(e.id),
+    leagueId:  LEAGUES[league].id,
+    leagueKey: league,
+    status,
+    elapsed:   state === 'in' ? (parseInt(st.displayClock, 10) || null) : null,
+    time:      e.date,
+    home:      espnName(league, h.team.displayName),
+    homeLogo:  h.team.logo || '',
+    homeScore: played ? Number(h.score) : null,
+    away:      espnName(league, a.team.displayName),
+    awayLogo:  a.team.logo || '',
+    awayScore: played ? Number(a.score) : null,
+  };
+}
+
+async function espnMatches(league, dates) {
+  const d = await fetchESPN(`site/v2/sports/soccer/${ESPN_LEAGUE[league]}/scoreboard?dates=${dates}&limit=200`);
+  if (!Array.isArray(d.events)) throw new Error('ESPN sent no match list');
+  return d.events.map(e => simplifyESPN(league, e));
+}
+
+// Today's matches + the next 10, reading month by month (4 at most, for long breaks).
+async function espnSchedule(league, today) {
+  let all = [], upcoming = [];
+  for (let m = 0; m < 4 && upcoming.length < 10; m++) {
+    const month = new Date(Date.UTC(+today.slice(0, 4), +today.slice(5, 7) - 1 + m, 1)).toISOString().slice(0, 7).replace('-', '');
+    all = all.concat(await espnMatches(league, month));
+    upcoming = all.filter(x => x.status === 'NS' && Date.parse(x.time) > Date.now())
+      .sort((x, y) => Date.parse(x.time) - Date.parse(y.time)).slice(0, 10);
+  }
+  return { league, fixtures: all.filter(x => riyadhDay(x.time) === today), upcoming };
+}
+
+// One small call per league. A league that fails is left out; if every one fails, the backup is used.
+async function espnToday(today) {
+  const got = await Promise.all(Object.keys(ESPN_LEAGUE).map(k => espnMatches(k, today.replace(/-/g, '')).catch(() => null)));
+  if (got.every(x => !x)) throw new Error('ESPN did not answer');
+  const all = got.filter(Boolean).flat().filter(x => riyadhDay(x.time) === today);
+  return {
+    live:     all.filter(m => ['1H','2H','HT','P','LIVE'].includes(m.status)),
+    finished: all.filter(m => ['FT','AET','PEN'].includes(m.status)),
+    today:    all,
+  };
+}
+
+async function espnTable(league) {
+  const d = await fetchESPN(`v2/sports/soccer/${ESPN_LEAGUE[league]}/standings`);
+  const rows = d.children[0].standings.entries.map(e => {
+    const v = n => { const s = e.stats.find(x => x.name === n); return s ? s.value : 0; };
+    return {
+      rank: v('rank'), team: espnName(league, e.team.displayName), logo: (e.team.logos && e.team.logos[0] && e.team.logos[0].href) || '',
+      played: v('gamesPlayed'), win: v('wins'), draw: v('ties'), lose: v('losses'),
+      gd: v('pointDifferential'), points: v('points'), form: '',
+    };
+  });
+  return { league, standings: rows.sort((a, b) => a.rank - b.rank) };
+}
+
+// null when ESPN fails, so the caller goes on to API-Football.
+async function espnFirst(key, ttl, get) {
+  try { return await cached('cache:football:espn:' + key, ttl, async () => ({ ...(await get()), fetchedAt: Date.now() })); }
+  catch (e) { console.warn('ESPN football:', e.message); return null; }
+}
+
+async function espnScorers(league) {
+  const d = await fetchESPN(`site/v2/sports/soccer/${ESPN_LEAGUE[league]}/statistics`);
+  const scorers = d.stats.find(s => s.name === 'goalsLeaders').leaders.slice(0, 10).map(l => ({
+    name: l.athlete.displayName, photo: '',
+    team: espnName(league, (l.athlete.team && l.athlete.team.displayName) || ''),
+    goals: l.value, assists: Number((/A: (\d+)/.exec(l.shortDisplayValue || '') || [])[1] || 0),
+  }));
+  return { league, scorers };
 }
 
 function simplifyFixture(f) {
@@ -221,7 +336,7 @@ export default async function handler(req, res) {
     // world in ONE request. We filter to tracked leagues. This means scores
     // of finished matches update too (live=all would miss them).
     if (type === 'live') {
-      const { data, fromCache, ageSeconds } = await cached(
+      const { data, fromCache, ageSeconds } = await espnFirst('today-all:' + today, 60, () => espnToday(today)) || await cached(
         'cache:football:today-all:' + today,
         150, // 2.5 min — frontend polls every 2 min, server dedupes
         async () => {
@@ -247,7 +362,7 @@ export default async function handler(req, res) {
 
     // ── STANDINGS ───────────────────────────────────────────────────────
     if (type === 'standings') {
-      const { data, fromCache, ageSeconds } = await cached(
+      const { data, fromCache, ageSeconds } = await espnFirst('standings:' + league, 1800, () => espnTable(league)) || await cached(
         'cache:football:standings:' + league,
         TTL_STANDINGS,
         async () => {
@@ -269,7 +384,7 @@ export default async function handler(req, res) {
 
     // ── TOP SCORERS ─────────────────────────────────────────────────────
     if (type === 'topscorers') {
-      const { data, fromCache, ageSeconds } = await cached(
+      const { data, fromCache, ageSeconds } = await espnFirst('scorers:' + league, TTL_STANDINGS, () => espnScorers(league)) || await cached(
         'cache:football:scorers:' + league,
         TTL_SCORERS,
         async () => {
@@ -283,7 +398,8 @@ export default async function handler(req, res) {
     }
 
     // ── FIXTURES (schedule) — cached 6h, scores overlaid from live ──────
-    const { data, fromCache, ageSeconds } = await cached(
+    // 2 min, not 6h: the Today screen shows these scores and has no refresh of its own.
+    const { data, fromCache, ageSeconds } = await espnFirst('sched:' + league + ':' + today, 120, () => espnSchedule(league, today)) || await cached(
       'cache:football:sched:' + league + ':' + today,
       TTL_SCHEDULE,
       async () => {
