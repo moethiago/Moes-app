@@ -49,6 +49,7 @@ svg{display:block;flex:none}
 .st i{width:8px;height:8px;border-radius:50%;background:var(--new);margin-inline-end:8px}
 .st i.Update{background:var(--upd)}
 .st b{color:var(--ink);font-weight:600}
+.meta .st,.dig .all .st,.dig .row .st{white-space:normal;line-height:1.35;min-height:44px;flex-wrap:nowrap}.st b{white-space:nowrap}.meta .mk,.st i{flex:none}
 .src{display:flex;flex-wrap:wrap;column-gap:20px}
 .src a,.src button{display:inline-flex;align-items:center;gap:5px;min-height:44px;font-size:15px;line-height:1.25;font-weight:600;color:var(--go)}
 .dig .st{font-size:13px}.dig .st i{margin-inline-end:6px}.dig .src{column-gap:12px}.dig .row{column-gap:8px}.dig .row .src a,.dig .row .src button{font-size:13.500px;gap:3px}
@@ -109,6 +110,24 @@ summary{min-height:44px;display:flex;align-items:center;cursor:pointer;list-styl
 .fin{margin:0 calc(var(--pad)*-1)}.fin h2{font-size:32px}.fin .pic{max-height:42vh}
 #toast{position:fixed;inset-inline:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:30;max-width:608px;margin:0 auto;background:var(--bar);color:var(--barink);border-radius:16px;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:0 8px 0 16px;min-height:60px;font-size:15px;line-height:1.3;box-shadow:0 8px 28px rgb(8 38 42/.28)}
 #toast[hidden]{display:none}#toast button{display:flex;align-items:center;gap:6px;min-height:44px;padding:0 8px;font-weight:700;color:var(--barlink);white-space:nowrap}
+.under{display:flex;justify-content:space-between;align-items:center;gap:12px}.under .date{margin-top:0}
+.lang{display:inline-flex;align-items:center;gap:6px;min-height:44px;font-size:15px;font-weight:600;color:var(--go);white-space:nowrap}
+.night .top{position:relative}.night .lang{position:absolute;inset-inline-end:24px;bottom:-8px}.ring.short{font-size:15px;font-weight:700;color:var(--go)}
+.head{grid-template-columns:44px 1fr auto}.head .two{display:flex;gap:4px}
+/* Arabic: right to left, joined letters need no letter spacing and more line height */
+[dir=rtl]{--serif:"Noto Sans Arabic",var(--sans);--sans:"Noto Sans Arabic","DM Sans",system-ui,sans-serif}
+[lang=ar] *{letter-spacing:0!important}
+[lang=ar] body{line-height:1.75}
+[lang=ar] .brand,[lang=ar] .night .top{font-family:Newsreader,Georgia,serif;letter-spacing:-.02em!important}
+[lang=ar] .dig .t{line-height:1.7}[lang=ar] .dig.lead .t{font-size:22px;line-height:1.6;font-weight:600}
+[lang=ar] .it h3{font-size:22px;line-height:1.6;font-weight:600}[lang=ar] .talk h3{font-size:26px;line-height:1.5}
+[lang=ar] .it .short{font-size:18px;line-height:1.7}[lang=ar] .claim{line-height:1.6}[lang=ar] .night h2{font-size:34px;line-height:1.4;font-weight:600}
+[lang=ar] .date,[lang=ar] .late,[lang=ar] .all p,[lang=ar] .small,[lang=ar] details{line-height:1.7}
+[lang=ar] .fig span,[lang=ar] .head .title span{line-height:1.6}
+[lang=ar] .it h3 bdi,[lang=ar] bdi.en{font-size:1em;font-weight:inherit;font-family:"DM Sans",var(--sans)}
+[lang=ar] [lang=en]{font-family:"DM Sans",system-ui,sans-serif;text-align:left}
+[dir=rtl] .flip{transform:scaleX(-1)}
+[dir=rtl] #toast{padding:0 16px 0 8px}[lang=ar] .meta .st{white-space:nowrap}
 .leave{transition:height .24s ease,opacity .16s ease,padding .24s ease;opacity:0}
 @media(prefers-reduced-motion:reduce){.leave{transition:none}}
 </style>
@@ -118,22 +137,37 @@ summary{min-height:44px;display:flex;align-items:center;cursor:pointer;list-styl
 <script>
 {
 const $=i=>document.getElementById(i),app=$('app');
-const svg=(w,h,d,o)=>`<svg width="${w}" height="${h}" viewBox="0 0 ${o&&o.v||w+' '+h}" fill="none" stroke="currentColor" stroke-width="${o&&o.s||2}" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
-const I={out:svg(10,10,'<path d="M2 8l6-6M3.2 2H8v4.8"/>',{s:1.6}),back:svg(20,20,'<path d="M12.5 4L6.5 10l6 6"/>'),down:svg(12,12,'<path d="M2.5 4.5L6 8l3.500-3.500"/>',{s:1.8}),next:svg(18,18,'<path d="M3 9h12M10.500 4.500L15 9l-4.500 4.500"/>'),ok:svg(18,18,'<path d="M3 9.500l4 4L15 5"/>'),
+const svg=(w,h,d,o)=>`<svg width="${w}" height="${h}" viewBox="0 0 ${o&&o.v||w+' '+h}" fill="none" stroke="currentColor" stroke-width="${o&&o.s||2}" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"${o&&o.f?' class="flip"':''}>${d}</svg>`;
+const I={out:svg(10,10,'<path d="M2 8l6-6M3.2 2H8v4.8"/>',{s:1.6,f:1}),back:svg(20,20,'<path d="M12.5 4L6.5 10l6 6"/>',{f:1}),down:svg(12,12,'<path d="M2.5 4.5L6 8l3.500-3.500"/>',{s:1.8}),next:svg(18,18,'<path d="M3 9h12M10.500 4.500L15 9l-4.500 4.500"/>',{f:1}),ok:svg(18,18,'<path d="M3 9.500l4 4L15 5"/>'),
 grid:svg(22,22,'<path d="M4 4h5v5H4zM13 4h5v5h-5zM4 13h5v5H4zM13 13h5v5h-5z"/>',{s:1.8}),
 clock:svg(22,22,'<path d="M3.600 8.300A8 8 0 1 1 3 11.500M3.200 4.200v4.300h4.300M11 7v4.300l3 1.800"/>',{s:1.8}),undo:svg(18,18,'<path d="M6.500 3.500L3 7l3.500 3.500M3.300 7H11a4 4 0 0 1 0 8H8"/>',{s:1.8}),talk:svg(16,16,'<path d="M8 2.500c3.300 0 6 2.200 6 5s-2.700 5-6 5c-.7 0-1.300-.1-1.900-.3L3 13.500l.7-2.600C2.600 10 2 8.800 2 7.500c0-2.800 2.700-5 6-5z"/>',{s:1.4}),two:svg(20,20,'<path d="M12.500 8.500V5a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v8l2.600-2.200H7.500M9.500 8.500H16a2 2 0 0 1 2 2V18l-2.600-2.200H9.500a2 2 0 0 1-2-2v-3.300a2 2 0 0 1 2-2z"/>',{s:1.6})};
 const MARK='<svg width="34" height="28" viewBox="0 0 34 28" aria-hidden="true"><circle cx="17" cy="11" r="9.500" fill="#F88323"/><path d="M1 15c6-3 11-2 16 0s10 2.500 16-1v6c-6 3-11 2.500-16 .5S7 18 1 20.500z" fill="#8FD0B4"/><path d="M1 20c6-3 11-1.500 16 .5s10 2 16-.5v5c-6 3-11 2.500-16 1.500S7 24 1 26z" fill="#006456"/></svg>';
-const SCENE='<picture><source media="(prefers-color-scheme:dark)" srcset="scene-dark.webp"><img class="pic" src="scene-light.webp" width="1179" height="1100" alt="The sun going down behind Riyadh and the dunes"></picture>';
+const SCENE=()=>'<picture><source media="(prefers-color-scheme:dark)" srcset="scene-dark.webp"><img class="pic" src="scene-light.webp" width="1179" height="1100" alt="'+_('The sun going down behind Riyadh and the dunes')+'"></picture>';
+/* two languages. The English text stays the memory of what is read, so changing language never brings read news back. */
+const box=(k,v)=>{try{if(v===undefined)return JSON.parse(localStorage.getItem(k));localStorage.setItem(k,JSON.stringify(v))}catch(e){return null}};
+let lang=box('majlis_lang')==='ar'?'ar':'en';const ar=()=>lang==='ar';
+const U={'New':'جديد','Update':'تحديث','Confirmed':'مؤكد','Reported':'بحسب مصدر','Disputed':'محل خلاف','Rumour':'إشاعة','Not confirmed':'غير مؤكد','Trending on X':'متداول في X',
+'Sources and X posts':'المصادر ومنشورات X','Search on X':'ابحث في X','Source':'المصدر','Sections':'الأقسام','Reading history':'ما قرأته','Mark as read':'قرأته','Mark all as read':'قرأتها كلها','Bring back':'أعِده','Back':'رجوع',
+'What people say':'ماذا يقول الناس','Why it matters':'لماذا يهم','What comes next':'ما القادم','In one line':'في سطر واحد','Also trending, explained':'متداول أيضًا، مع الشرح','Heard, not confirmed':'يُقال ولم يتأكد',
+'How this issue was made':'كيف أُعدّ هذا العدد','All caught up.':'قرأت كل شيء.','New stories show up here when they come.':'الأخبار الجديدة تظهر هنا عند وصولها.','Nothing here yet. What you read moves here.':'لا شيء هنا بعد. ما تقرأه ينتقل إلى هنا.',
+'No connection. This is the last issue you opened.':'لا يوجد اتصال. هذا آخر عدد فتحته.',"The issue didn't load. Check your connection and open it again.":'لم يُحمَّل العدد. تأكد من الاتصال ثم افتحه من جديد.',"Loading today's issue.":'جارٍ تحميل عدد اليوم.','The sun going down behind Riyadh and the dunes':'الشمس تغيب خلف الرياض والكثبان'};
+const _=t=>ar()&&U[t]||t,num=(n,a,b,c,d)=>n===1?a:n===2?b:n%100>2&&n%100<11?n+' '+c:n+' '+d,stories=n=>ar()?num(n,'خبر واحد','خبران','أخبار','خبرًا'):n+' stories',unreadT=n=>ar()?n+' غير مقروء':n+' unread';
+/* the text of an item in his language. Without an Arabic text it stays English, from left to right. */
+const say=(o,f)=>ar()&&o.ar&&o.ar[f]||o[f],side=(e,o,f)=>{if(ar()&&!(o.ar&&o.ar[f])){e.dir='ltr';e.lang='en'}return e};
+const nameOf=n=>{n=String(n);if(!ar())return n;const m=(issue&&issue.ar&&issue.ar.names)||{},[a,...z]=n.split(', ');return m[n]||(m[a]?[m[a],...z.map(x=>m[x]||x)].join('، '):n)},first=n=>nameOf(n).split(/[,،]/)[0];
+const day=t=>{const m=/(\d{1,2} \w+ \d{4})$/.exec(t);if(!ar()||!m)return t;try{return new Date(m[1]+' 12:00 UTC').toLocaleDateString('ar-SA-u-ca-gregory-nu-latn',{timeZone:'UTC',weekday:'long',day:'numeric',month:'long',year:'numeric'})}catch(e){return t}};
+const hour=t=>{const m=/(\d{1,2}:\d\d) ?(am|pm)/i.exec(t);return ar()&&m?'الساعة '+m[1]+(m[2].toLowerCase()==='am'?' صباحًا':' مساءً')+' بتوقيت الرياض':t};
+const face=()=>{const h=document.documentElement;h.lang=lang;h.dir=ar()?'rtl':'ltr'};face();
 const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.append(...rich(x));return e};
 const raw=(c,h)=>{const e=document.createElement('span');if(c)e.className=c;e.innerHTML=h;return e.firstElementChild&&!c?e.firstElementChild:e};
 /* Arabic inside English keeps its own direction and font */
 const AR=/[\u0600-\u06FF\u0750-\u077F\uFB50-\uFEFF][\u0600-\u06FF\u0750-\u077F\uFB50-\uFEFF\s\u060C،_#]*[\u0600-\u06FF\u0750-\u077F\uFB50-\uFEFF]|[\u0600-\u06FF]/g;
-function rich(t){t=String(t);const o=[];let p=0;for(const m of t.matchAll(AR)){if(m.index>p)o.push(document.createTextNode(t.slice(p,m.index)));const b=document.createElement('bdi');b.lang='ar';b.textContent=m[0];o.push(b);p=m.index+m[0].length}if(p<t.length)o.push(document.createTextNode(t.slice(p)));return o}
+const LAT=/[@#]?[A-Za-z][\w.&'’+-]*(?:[ ][A-Za-z][\w.&'’+-]*)*/g,mostly=t=>(t.match(/[\u0600-\u06FF]/g)||[]).length*2>(t.match(/[A-Za-z]/g)||[]).length;
+function rich(t){t=String(t);if(ar()&&mostly(t)){const o=[];let p=0;for(const m of t.matchAll(LAT)){if(m.index>p)o.push(document.createTextNode(t.slice(p,m.index)));const b=document.createElement('bdi');b.className='en';b.dir='ltr';b.textContent=m[0];o.push(b);p=m.index+m[0].length}if(p<t.length)o.push(document.createTextNode(t.slice(p)));return o}const o=[];let p=0;for(const m of t.matchAll(AR)){if(m.index>p)o.push(document.createTextNode(t.slice(p,m.index)));const b=document.createElement('bdi');b.lang='ar';b.textContent=m[0];o.push(b);p=m.index+m[0].length}if(p<t.length)o.push(document.createTextNode(t.slice(p)));return o}
 const btn=(c,f,...k)=>{const b=document.createElement('button');b.type='button';if(c)b.className=c;b.append(...k.flatMap(x=>typeof x==='string'?rich(x):[x]));b.onclick=f;return b};
-const link=(n,u)=>{const a=document.createElement('a');if(/^https:\/\//.test(u||'')){a.href=u;a.target='_blank';a.rel='noopener'}a.append(...rich(/x\.com\/search/.test(u||'')?'Search on X':String(n).replace(/^On X:\s*/,'On X ')),raw('',I.out));return a};
+const link=(n,u)=>{const a=document.createElement('a');if(/^https:\/\//.test(u||'')){a.href=u;a.target='_blank';a.rel='noopener'}a.append(...rich(/x\.com\/search/.test(u||'')?_('Search on X'):nameOf(n).replace(/^On X:\s*/,ar()?'على X ':'On X ')),raw('',I.out));return a};
 const SECTIONS=[['top','Top'],['saudi','Saudi'],['talk','السالفة'],['world','World'],['money','Money'],['football','Football'],['motor','Motorsport'],['shows','Shows'],['sport','More sport']];
-const NAME=Object.fromEntries(SECTIONS),OLD={'Motorsport':'motor','Football':'football','Saudi business':'money'},RANK=['Confirmed','Reported','Disputed','Rumour'];
-const box=(k,v)=>{try{if(v===undefined)return JSON.parse(localStorage.getItem(k));localStorage.setItem(k,JSON.stringify(v))}catch(e){return null}};
+const NAME_EN=Object.fromEntries(SECTIONS),NAME_AR={top:'الأهم',saudi:'السعودية',talk:'السالفة',world:'العالم',money:'المال',football:'كرة القدم',motor:'المحركات',shows:'الفن',sport:'رياضة'},NAME=new Proxy({},{get:(_x,k)=>(ar()?NAME_AR:NAME_EN)[k]}),OLD={'Motorsport':'motor','Football':'football','Saudi business':'money'},RANK=['Confirmed','Reported','Disputed','Rumour'];
 const key=t=>{let h=5381;for(const c of String(t).toLowerCase().replace(/\s+/g,' ').trim())h=(h*33^c.codePointAt(0))>>>0;return h.toString(36)};
 /* what he has read: seen = {key:[time,pressed]}. Pressed, or seen before this opening, is gone. Same memory as the version before. */
 let seen=box('majlis_seen')||{},gate=box('majlis_gate')||0,issue=null,all=[],digest=[],view='home',shown=[],spot={};
@@ -155,63 +189,72 @@ const match=(t,L)=>{const n={},W=L.map(i=>new Set(words((i.o.h||i.o.t||'')+' '+(
   while(out.length<4&&rest.length){let b=-1,s=0;W.forEach((w,i)=>{if(out.includes(i))return;let v=0,c=0;rest.forEach(x=>{if(w.has(x)){v+=Math.log(1+L.length/n[x]);c++}});if(c<2)v=0;if(L[i].type==='story')v*=1.15;if(v>s){s=v;b=i}});
     if(b<0||s<5.5)break;out.push(b);rest=rest.filter(x=>!W[b].has(x))}
   const at=i=>Math.min(...words(t).map((w,p)=>W[i].has(w)&&n[w]<L.length/6?p:99));return out.sort((a,b)=>at(a)-at(b)).map(i=>L[i])};
+/* the issue names the stories behind each line by their exact headline. One name that doesn't fit: fall back to the guess. */
+const about=(d,n)=>{const A=(d.about||[])[n];if(!Array.isArray(A)||!A.length)return null;const M=[...new Set(A.map(key))].map(k=>all.find(i=>i.k===k));return M.every(Boolean)?M:null};
 const of=s=>all.filter(i=>i.s===s),left=s=>of(s).filter(i=>!gone(i)),names=()=>SECTIONS.map(q=>q[0]).filter(s=>of(s).length),total=()=>all.filter(i=>!gone(i)).length;
 const nextOf=s=>{const n=names(),i=n.indexOf(s);return [...n.slice(i+1),...n.slice(0,Math.max(i,0))].find(x=>left(x).length)};
-const state=(tag,st,strong)=>{const e=el('div','st'),d=document.createElement('i');if(tag==='Update')d.className='Update';if(tag){const b=el('b','',tag);e.append(d,b)}if(st)e.append((tag?' · ':'')+st);if(tag&&st)e.lastChild.textContent='\u00a0· '+st;return e};
-const links=o=>{const r=el('div','src'),L=[...(o.sources||[]),...(o.u?[{n:o.n||'Source',u:o.u}]:[])].filter(s=>!o.x||s.u!==o.x.u);L.forEach(s=>r.append(link(s.n,s.u)));if(o.x)r.append(link(o.x.n,o.x.u));return r};
+const state=(tag,st,strong)=>{const e=el('div','st'),d=document.createElement('i');if(tag==='Update')d.className='Update';tag=tag&&_(tag);if(tag){const b=el('b','',tag);e.append(d,b)}if(st){const w=el('span','',(tag?'\u00a0· ':'')+st);if(tag){w.prepend(e.lastChild)}e.append(w)}return e};
+/* the status of a story in words. A story the issue lists as not confirmed can never read as confirmed, and a missing status is said out loud. */
+const NONE='',given=i=>String(i.o.status==null?'':i.o.status).trim(),status=i=>i.type==='unsure'?'Not confirmed':RANK.includes(given(i))?given(i):NONE,clash=i=>i.type==='unsure'&&given(i)==='Confirmed';
+const links=o=>{const r=el('div','src'),L=[...(o.sources||[]),...(o.u?[{n:o.n||_('Source'),u:o.u}]:[])].filter(s=>!o.x||s.u!==o.x.u);L.forEach(s=>r.append(link(s.n,s.u)));if(o.x)r.append(link(o.x.n,o.x.u));return r};
 const put=(i,e)=>{e.dataset.k=i.k;shown.push([i,e]);return e};
-const text=(c,t)=>{const p=el('p',c);const m=/^(The talk:)\s*(.*)$/s.exec(t);if(m){p.append(el('strong','',m[1]),' ',...rich(m[2]))}else p.append(...rich(t));return p};
+const text=(c,t)=>{const p=el('p',c);const m=/^(The talk:|السالفة:)\s*(.*)$/s.exec(t);if(m){p.append(el('strong','',m[1]),' ',...rich(m[2]))}else p.append(...rich(t));return p};
 
 /* ---------- the daily brief ---------- */
-const brief=(d,n)=>{const e=put(d,el('section','dig'+(n?'':' lead'))),M=d.m,t=btn('t',()=>M[0]&&go(M[0].s,M[0].k));t.append(...text('',d.o.t).childNodes);e.append(t);
+const brief=(d,n)=>{const e=put(d,el('section','dig'+(n?'':' lead'))),M=d.m,t=btn('t',()=>M[0]&&go(M[0].s,M[0].k));t.append(...text('',say(d.o,'t')).childNodes);side(t,d.o,'t');e.append(t);
   if(!M.length){e.append(el('div','row'));return e}
-  const tag=M.every(i=>i.o.tag==='Update')?'Update':'New',st=RANK[Math.max(...M.map(i=>RANK.indexOf(i.o.status||'Confirmed')))]||'',r=el('div','row'),s=el('div','src'),src=M.flatMap(i=>[...(i.o.sources||[]),...(i.o.u?[{n:i.o.n,u:i.o.u}]:[])]),x=(M.find(i=>i.o.x&&/status\//.test(i.o.x.u))||M.find(i=>i.o.x)||{o:{}}).o.x;
-  if(M.length>1){const more=el('div','all');more.hidden=true;M.forEach(i=>{const c=btn('claim',()=>go(i.s,i.k),i.o.h||i.o.t);more.append(state(i.o.tag||'New',i.o.status||''),c,links(i.o))});
-    const b=btn('',()=>{more.hidden=!more.hidden;b.setAttribute('aria-expanded',!more.hidden)},'Sources and X posts',raw('',I.down));b.setAttribute('aria-expanded',false);s.append(b);r.append(state(tag,M.length+' stories'),s);e.append(r,more);return e}
-  if(src.length===1)s.append(link(String(src[0].n).split(',')[0],src[0].u));
-  else if(src.length){const more=el('div','all');more.hidden=true;M.forEach(i=>more.append(el('p','',(i.o.status?i.o.status+': ':'')+(i.o.h||i.o.t)),links(i.o)));
-    const b=btn('',()=>{more.hidden=!more.hidden;b.setAttribute('aria-expanded',!more.hidden)},String(src[0].n).split(',')[0]+' +'+(src.length-1),raw('',I.down));b.setAttribute('aria-expanded',false);b.setAttribute('aria-label','All '+src.length+' sources');s.append(b);e.more=more}
+  const tag=M.every(i=>i.o.tag==='Update')?'Update':'New',st=status(M[0]),r=el('div','row'),s=el('div','src'),src=M.flatMap(i=>[...(i.o.sources||[]),...(i.o.u?[{n:i.o.n,u:i.o.u}]:[])]),x=(M.find(i=>i.o.x&&/status\//.test(i.o.x.u))||M.find(i=>i.o.x)||{o:{}}).o.x;
+  if(M.length>1){const more=el('div','all');more.hidden=true;M.forEach(i=>{const c=side(btn('claim',()=>go(i.s,i.k),say(i.o,'h')||say(i.o,'t')),i.o,i.o.h?'h':'t');more.append(state(i.o.tag||'New',_(status(i))),c,links(i.o))});
+    const b=btn('',()=>{more.hidden=!more.hidden;b.setAttribute('aria-expanded',!more.hidden)},_('Sources and X posts'),raw('',I.down));b.setAttribute('aria-expanded',false);s.append(b);r.append(state(tag,stories(M.length)),s);e.append(r,more);return e}
+  if(src.length===1)s.append(link(first(src[0].n),src[0].u));
+  else if(src.length){const more=el('div','all');more.hidden=true;M.forEach(i=>more.append(side(el('p','',(status(i)?_(status(i))+': ':'')+(say(i.o,'h')||say(i.o,'t'))),i.o,i.o.h?'h':'t'),links(i.o)));
+    const b=btn('',()=>{more.hidden=!more.hidden;b.setAttribute('aria-expanded',!more.hidden)},first(src[0].n)+(ar()?' و'+(src.length-1)+' غيره':' +'+(src.length-1)),raw('',I.down));b.setAttribute('aria-expanded',false);b.setAttribute('aria-label',ar()?'كل المصادر: '+src.length:'All '+src.length+' sources');s.append(b);e.more=more}
   if(x)s.append(link(x.n,x.u));
-  r.append(state(tag,st),s);e.append(r);if(e.more)e.append(e.more);return e};
-const home=()=>{const f=document.createDocumentFragment(),m=el('header','mast'),l=document.createElement('div'),b=el('h1','brand');b.innerHTML=MARK+'Dayline';l.append(b,el('p','date',issue.date));const tools=el('div','tools'),g0=btn('ring title',()=>menu(m,g0),raw('',I.grid));g0.setAttribute('aria-label','Sections');g0.setAttribute('aria-expanded',false);tools.append(g0,clock('all'));m.append(l,tools);f.append(m);
-  if(issue.late)f.append(el('p','late',issue.late));
+  r.append(state(tag,_(st)),s);e.append(r);if(e.more)e.append(e.more);return e};
+const home=()=>{const f=document.createDocumentFragment(),m=el('header','mast'),l=document.createElement('div'),b=el('h1','brand');b.innerHTML=MARK+'Dayline';l.append(b);const tools=el('div','tools'),g0=btn('ring title',()=>menu(m,g0),raw('',I.grid));g0.setAttribute('aria-label',_('Sections'));g0.setAttribute('aria-expanded',false);tools.append(g0,clock('all'));m.append(l,tools);const u=el('div','under');u.append(el('p','date',day(issue.date)),tongue());f.append(m,u);
+  if(issue.late)f.append(el('p','late',late()));if(ar()&&!issue.ar)f.append(el('p','late','هذا العدد بالإنجليزية فقط. العربية تبدأ من العدد القادم.'));
   const D=digest.filter(i=>!gone(i));D.forEach((d,n)=>f.append(brief(d,n)));
   const n=total(),first=names().find(s=>left(s).length);
-  if(!D.length&&first){const e=el('div','end');e.append(btn('big',()=>go(first),'Carry on with '+NAME[first],raw('',I.next)));f.append(e)}
-  const g=el('div','fig');issue.figures.forEach(v=>{const [a,...z]=v.label.split(', '),wide=v.label.length>34,q=el('div',wide?'wide':'');if(wide)q.append(el('b','',v.value),el('span','',v.label));else{q.append(el('span','',a),el('b','',v.value));if(z.length)q.append(el('span','',z.join(', ')))}g.append(q)});f.append(g);
-  const h=el('div','sh');h.append(el('h2','','Sections'),el('span','',n+' unread'));f.append(h);
-  const s=el('div','secs');names().forEach(k=>{const c=left(k).length,q=btn(c?'':'done',()=>go(k),NAME[k]);q.append(c?el('span','pill',c):raw('',I.ok));q.setAttribute('aria-label',NAME[k]+', '+(c?c+' unread':'all read'));s.append(q)});f.append(s);
+  if(!D.length&&first){const e=el('div','end');e.append(btn('big',()=>go(first),(ar()?'تابع: ':'Carry on with ')+NAME[first],raw('',I.next)));f.append(e)}
+  const g=el('div','fig');(ar()&&issue.ar&&issue.ar.figures||issue.figures).forEach(v=>{const [a,...z]=v.label.split(/[,،] /),wide=v.label.length>34,q=el('div',wide?'wide':'');if(wide)q.append(el('b','',v.value),el('span','',v.label));else{q.append(el('span','',a),el('b','',v.value));if(z.length)q.append(el('span','',z.join(ar()?'، ':', ')))}g.append(q)});f.append(g);
+  const h=el('div','sh');h.append(el('h2','',_('Sections')),el('span','',unreadT(n)));f.append(h);
+  const s=el('div','secs');names().forEach(k=>{const c=left(k).length,q=btn(c?'':'done',()=>go(k),NAME[k]);q.append(c?el('span','pill',c):raw('',I.ok));q.setAttribute('aria-label',NAME[k]+(ar()?'، ':', ')+(c?unreadT(c):ar()?'مقروء كله':'all read'));s.append(q)});f.append(s);
   f.append(made());return f};
-const made=()=>{const d=document.createElement('details'),s=document.createElement('summary');s.textContent='How this issue was made';d.append(s,el('p','','Issue '+issue.issue+', put together '+issue.built+'. '+issue.coverage));return d};
-const clock=s=>{const b=btn('ring',()=>go('read:'+s),raw('',I.clock));b.setAttribute('aria-label','Reading history');return b};
+const made=()=>{const d=document.createElement('details'),s=document.createElement('summary');s.textContent=_('How this issue was made');const c=ar()&&issue.ar&&issue.ar.coverage;d.append(s,ar()?el('p','','العدد '+issue.issue+'، أُعدّ '+hour(issue.built)+'. '+(c||'')):el('p','','Issue '+issue.issue+', put together '+issue.built+'. '+issue.coverage));return d};
+/* the language button. The story on the screen stays on the screen. */
+const flip=()=>{const h=app.querySelector('.head'),y0=h?h.getBoundingClientRect().bottom:0,x=shown.find(q=>q[1].getBoundingClientRect().bottom>y0+40),k=x&&scrollY>120&&x[0].k,at=x&&x[1].getBoundingClientRect().top;lang=ar()?'en':'ar';box('majlis_lang',lang);face();$('toast').hidden=true;const y=scrollY;draw();const n=k&&shown.find(q=>q[0].k===k);scrollTo(0,n?n[1].getBoundingClientRect().top+scrollY-Math.max(at,y0):y)};
+const tongue=small=>{const b=btn(small?'ring short':'lang',flip);const w=document.createElement('span');w.textContent=ar()?(small?'EN':'English'):(small?'ع':'العربية');w.lang=ar()?'en':'ar';w.style.fontFamily=ar()?'"DM Sans",sans-serif':'"Noto Sans Arabic",sans-serif';b.append(w);b.setAttribute('aria-label',ar()?'Read in English':'اقرأ بالعربية');return b};
+const late=()=>!ar()?issue.late:U[issue.late]||'عدد اليوم لم يصدر بعد. هذا عدد '+day(issue.date)+'.';
+const clock=s=>{const b=btn('ring',()=>go('read:'+s),raw('',I.clock));b.setAttribute('aria-label',_('Reading history'));return b};
 
 /* ---------- one section, one list ---------- */
-const headline=t=>{const h=el('h3'),m=/^([\u0600-\u06FF][\u0600-\u06FF\s\u060C،]*):\s*(.+)$/s.exec(t);if(m){const a=document.createElement('span');a.className='ar';a.lang='ar';a.textContent=m[1].trim()+':';h.append(a,...rich(m[2]))}else h.append(...rich(t));return h};
+const headline=t=>{const h=el('h3'),m=ar()?null:/^([\u0600-\u06FF][\u0600-\u06FF\s\u060C،]*):\s*(.+)$/s.exec(t);if(m){const a=document.createElement('span');a.className='ar';a.lang='ar';a.textContent=m[1].trim()+':';h.append(a,...rich(m[2]))}else h.append(...rich(t));return h};
 const sub=(b,t,icon)=>{const e=el('div','sub'),h=el('b');if(icon)h.append(raw('',icon));h.append(b);e.append(h,el('p','',t));return e};
-const item=(i,old)=>{const o=i.o,talk=i.type==='story'&&i.s==='talk'&&!old,e=put(i,el('article','it'+(talk?' talk':''))),m=el('div','meta'),kind=i.type==='unsure'?['', 'Not confirmed']:i.type==='trend'?['','Trending on X']:[o.tag||'New',o.status||''];
-  m.append(state(kind[0],kind[1]));
-  const act=old?btn('mk',()=>bring(i),'Bring back'):btn('mk',()=>mark([i]),'Mark as read');
-  if(talk){if(o.heat){const h=el('span','heat');h.append(raw('',I.talk),o.heat);m.append(h)}}else m.append(act);
+const item=(i,old)=>{const o=i.o,talk=i.type==='story'&&i.s==='talk'&&!old,e=put(i,el('article','it'+(talk?' talk':''))),m=el('div','meta'),kind=i.type==='unsure'?['',status(i)]:i.type==='trend'?['',_('Trending on X')+(status(i)?' · '+_(status(i)):'')]:[o.tag||'New',status(i)];if(clash(i))e.dataset.clash='1';
+  m.append(state(kind[0],_(kind[1])));
+  const act=old?btn('mk',()=>bring(i),_('Bring back')):btn('mk',()=>mark([i]),_('Mark as read'));
+  if(talk){if(o.heat){const h=el('span','heat');h.append(raw('',I.talk),say(o,'heat'));m.append(h)}}else m.append(act);
   e.append(m);
-  if(i.type==='story'){e.append(headline(o.h),el('p','',o.what));if(!talk&&o.heat&&!old)e.append(el('p','small',o.heat));if(o.say)e.append(sub('What people say',o.say,I.two));if(o.why)e.append(sub('Why it matters',o.why));if(o.next)e.append(sub('What comes next',o.next))}
-  else if(i.type==='trend'){const a=/[\u0600-\u06FF]/.test(o.name);const n=el(a?'span':'h3',a?'ar':'');if(a){n.lang='ar';n.textContent=o.name}else n.append(o.name);e.append(n,el('p','short',o.t))}
-  else e.append(el('p','short',o.t));
-  e.append(links(o));if(talk)e.append(btn('big',()=>mark([i]),raw('',I.ok),'Mark as read'));return e};
-const menu=(h,t,s)=>{const o=h.querySelector('.menu');if(o){o.remove();t.setAttribute('aria-expanded',false);return}const w=el('div','menu');names().forEach(k=>{const c=left(k).length,q=btn('',()=>go(k,null,s?1:0),NAME[k],c?el('span','pill',c):raw('',I.ok));q.setAttribute('aria-current',k===s);w.append(q)});h.append(w);t.setAttribute('aria-expanded',true)};
-const bar=(title,small,s,many)=>{const h=el('header','head'),b=btn('ring',back,raw('',I.back));b.setAttribute('aria-label','Back');h.append(b);
+  if(i.type==='story'){e.append(side(headline(say(o,'h')),o,'h'),side(el('p','',say(o,'what')),o,'what'));if(!talk&&o.heat&&!old)e.append(el('p','small',say(o,'heat')));if(o.say)e.append(sub(_('What people say'),say(o,'say'),I.two));if(o.why)e.append(sub(_('Why it matters'),say(o,'why')));if(o.next)e.append(sub(_('What comes next'),say(o,'next')))}
+  else if(i.type==='trend'){const w=say(o,'name'),a=/[\u0600-\u06FF]/.test(w);const n=el(a?'span':'h3',a?'ar':'');if(a){n.lang='ar';n.textContent=w}else n.append(w);e.append(n,side(el('p','short',say(o,'t')),o,'t'))}
+  else e.append(side(el('p','short',say(o,'t')),o,'t'));
+  e.append(links(o));if(talk)e.append(btn('big',()=>mark([i]),raw('',I.ok),_('Mark as read')));return e};
+const shut=focus=>{const m=app.querySelector('.menu');if(!m)return false;const t=m.by;m.remove();t.setAttribute('aria-expanded',false);if(focus)t.focus();return true};
+const menu=(h,t,s)=>{if(shut())return;const w=el('div','menu');w.by=t;names().forEach(k=>{const c=left(k).length,q=btn('',()=>go(k,null,s?1:0),NAME[k],c?el('span','pill',c):raw('',I.ok));q.setAttribute('aria-current',k===s);w.append(q)});h.append(w);t.setAttribute('aria-expanded',true)};
+const bar=(title,small,s,many)=>{const h=el('header','head'),b=btn('ring',back,raw('',I.back));b.setAttribute('aria-label',_('Back'));h.append(b);
   if(many){const t=btn('title',()=>menu(h,t,s));
-    const n=el('b','',title);n.append(raw('',I.down));t.append(n,el('span','cnt',small));t.setAttribute('aria-expanded',false);t.setAttribute('aria-label',title+', '+small+'. Choose a section');h.append(t)}
+    const n=el('b','',title);n.append(raw('',I.down));t.append(n,el('span','cnt',small));t.setAttribute('aria-expanded',false);t.setAttribute('aria-label',title+(ar()?'، '+small+'. اختر قسمًا':', '+small+'. Choose a section'));h.append(t)}
   else{const t=el('div','title');t.append(el('b','',title),el('span','',small));h.append(t)}
-  h.append(many?clock(s):el('span'));return h};
-const section=s=>{const f=document.createDocumentFragment(),V=left(s),n=nextOf(s);f.append(bar(NAME[s],V.length+' unread',s,1));
+  const w=el('span','two');w.append(tongue(1));if(many)w.append(clock(s));h.append(w);return h};
+const section=s=>{const f=document.createDocumentFragment(),V=left(s),n=nextOf(s);f.append(bar(NAME[s],unreadT(V.length),s,1));
   if(!V.length){f.append(finish(s));return f}
   const part=(type,h)=>{const P=V.filter(i=>i.type===type);if(P.length&&h)f.append(el('h2','part',h));P.forEach(i=>f.append(item(i)))};
-  part('story');part('line',V.some(i=>i.type==='story')?'In one line':'');part('trend','Also trending, explained');part('unsure','Heard, not confirmed');
-  if(s==='talk'){const q=issue.sections[1]||{};if(q.skip)f.append(el('p','small',q.skip));if(q.note)f.append(el('p','small',q.note))}
-  const e=el('div','end');e.append(btn('big'+(s==='talk'?' quiet':''),()=>mark(left(s)),raw('',I.ok),'Mark all as read'));if(n)e.append(btn('big quiet',()=>go(n,null,1),'Next: '+NAME[n],el('span','pill',left(n).length),raw('',I.next)));f.append(e);return f};
-const finish=s=>{const n=nextOf(s),e=el('div','night fin');e.innerHTML=SCENE;const w=el('div','say');w.append(el('h2','',NAME[s]+' is done.'),el('p','','New stories show up here when they come.'));if(n)w.append(btn('big',()=>go(n,null,1),'Next: '+NAME[n],raw('',I.next)));e.append(w);return e};
-const caught=()=>{const e=el('div','night full'),t=el('div','top');t.innerHTML=MARK+'Dayline';e.append(t);e.insertAdjacentHTML('beforeend',SCENE);const w=el('div','say');w.append(el('h2','','All caught up.'),el('p','',"You've read all "+names().length+' sections. New stories and updates will appear here.'),btn('big quiet',()=>go('read:all'),raw('',I.clock),'Reading history'));if(issue.late)w.append(el('p','',issue.late));e.append(w);return e};
-const history_=s=>{const f=document.createDocumentFragment(),R=all.filter(i=>gone(i)&&(s==='all'||i.s===s)).sort((a,b)=>seen[b.k][0]-seen[a.k][0]);f.append(bar('Reading history',(s==='all'?'':NAME[s]+' · ')+R.length+' read'));if(!R.length)f.append(el('p','empty','Nothing here yet. What you read moves here.'));let last;R.forEach(i=>{if(s==='all'&&i.s!==last){last=i.s;f.append(el('h2','part',NAME[i.s]))}f.append(item(i,1))});return f};
+  part('story');part('line',V.some(i=>i.type==='story')?_('In one line'):'');part('trend',_('Also trending, explained'));part('unsure',_('Heard, not confirmed'));
+  if(s==='talk'){const q=ar()&&issue.ar||issue.sections[1]||{};if(q.skip)f.append(el('p','small',q.skip));if(q.note)f.append(el('p','small',q.note))}
+  const e=el('div','end');e.append(btn('big'+(s==='talk'?' quiet':''),()=>mark(left(s)),raw('',I.ok),_('Mark all as read')));if(n)e.append(btn('big quiet',()=>go(n,null,1),(ar()?'التالي: ':'Next: ')+NAME[n],el('span','pill',left(n).length),raw('',I.next)));f.append(e);return f};
+const finish=s=>{const n=nextOf(s),e=el('div','night fin');e.innerHTML=SCENE();const w=el('div','say');w.append(el('h2','',ar()?'انتهى قسم '+NAME[s]+'.':NAME[s]+' is done.'),el('p','',_('New stories show up here when they come.')));if(n)w.append(btn('big',()=>go(n,null,1),(ar()?'التالي: ':'Next: ')+NAME[n],raw('',I.next)));e.append(w);return e};
+const caught=()=>{const e=el('div','night full'),t=el('div','top');t.innerHTML=MARK+'Dayline';t.append(tongue(1));e.append(t);e.insertAdjacentHTML('beforeend',SCENE());const w=el('div','say');w.append(el('h2','',_('All caught up.')),el('p','',ar()?'قرأت كل الأقسام، وعددها '+names().length+'. الأخبار الجديدة تظهر هنا.':"You've read all "+names().length+' sections. New stories and updates will appear here.'),btn('big quiet',()=>go('read:all'),raw('',I.clock),_('Reading history')));if(issue.late)w.append(el('p','',late()));e.append(w);return e};
+const history_=s=>{const f=document.createDocumentFragment(),R=all.filter(i=>gone(i)&&(s==='all'||i.s===s)).sort((a,b)=>seen[b.k][0]-seen[a.k][0]);f.append(bar(_('Reading history'),(s==='all'?'':NAME[s]+' · ')+(ar()?stories(R.length):R.length+' read')));if(!R.length)f.append(el('p','empty',_('Nothing here yet. What you read moves here.')));let last;R.forEach(i=>{if(s==='all'&&i.s!==last){last=i.s;f.append(el('h2','part',NAME[i.s]))}f.append(item(i,1))});return f};
 
 /* ---------- moving around ---------- */
 const draw=()=>{shown=[];const [v,s]=view.split(':');const done=v==='home'&&!total();app.replaceChildren(done?caught():v==='home'?home():v==='read'?history_(s):section(v));watch()};
@@ -220,14 +263,15 @@ const go=(v,k,swap)=>{spot[view]=scrollY;const d=(history.state&&history.state.d
 const back=()=>{if(history.state&&history.state.d>0)history.back();else{view='home';box('majlis_view',view);draw();scrollTo(0,spot.home||0)}};
 addEventListener('popstate',e=>{if(!issue)return;view=(e.state&&e.state.v)||'home';if(view!=='home'&&!view.startsWith('read:')&&!of(view).length)view='home';box('majlis_view',view);draw();scrollTo(0,spot[view]||0)});
 try{history.scrollRestoration='manual'}catch(e){}
-document.addEventListener('click',e=>{const m=app.querySelector('.menu');if(m&&!m.contains(e.target)&&!e.target.closest('.title'))m.remove()});
+document.addEventListener('click',e=>{const m=app.querySelector('.menu');if(m&&!m.contains(e.target)&&!m.by.contains(e.target))shut()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&shut(true))e.preventDefault()});
 let timer;const toast=(t,f)=>{const q=$('toast'),b=q.lastElementChild;clearTimeout(timer);q.firstElementChild.textContent=t;b.replaceChildren(raw('',I.undo),f.n);b.onclick=()=>{q.hidden=true;f.f()};q.hidden=false;timer=setTimeout(()=>q.hidden=true,7000)};
 const mark=L=>{const before=L.map(i=>[i.k,seen[i.k]]),one=L.length===1&&shown.find(x=>x[0]===L[0]),at=scrollY;L.forEach(i=>seen[i.k]=[Date.now(),1]);save();
   const after=()=>{if(!left(view).length||!one){draw();if(!total()){view='home';box('majlis_view',view);try{history.replaceState({v:'home',d:0},'')}catch(e){}draw()}scrollTo(0,0);return}
-    const n=shown.indexOf(one),nx=shown[n+1];one[1].remove();shown.splice(n,1);const c=app.querySelector('.cnt');if(c)c.textContent=left(view).length+' unread';app.querySelectorAll('h2.part').forEach(h=>{const x=h.nextElementSibling;if(!x||!x.classList.contains('it'))h.remove()});
+    const n=shown.indexOf(one),nx=shown[n+1];one[1].remove();shown.splice(n,1);const c=app.querySelector('.cnt');if(c)c.textContent=unreadT(left(view).length);app.querySelectorAll('h2.part').forEach(h=>{const x=h.nextElementSibling;if(!x||!x.classList.contains('it'))h.remove()});
     const h=app.querySelector('.head').getBoundingClientRect().bottom;if(nx){const y=nx[1].getBoundingClientRect().top;if(y<h)scrollBy(0,y-h)}};
   if(one&&!matchMedia('(prefers-reduced-motion:reduce)').matches){const e=one[1];e.style.height=e.offsetHeight+'px';e.offsetHeight;e.classList.add('leave');e.style.height='0';e.style.paddingBlock='0';setTimeout(after,250)}else after();
-  const v=view;toast(L.length>1?L.length+' stories marked as read':'1 story marked as read',{n:L.length>1?'Undo all '+L.length:'Undo last story',f:()=>{before.forEach(([k,x])=>x?seen[k]=x:delete seen[k]);save();if(view!==v){view=v;box('majlis_view',v);try{history.pushState({v,d:1},'')}catch(e){}}draw();const b=shown.find(x=>x[0].k===before[0][0]);scrollTo(0,L.length>1?0:b?Math.max(0,b[1].getBoundingClientRect().top+scrollY-120):at)}})};
+  const v=view;toast(ar()?'قرأت '+num(L.length,'خبرًا واحدًا','خبرين','أخبار','خبرًا'):L.length>1?L.length+' stories marked as read':'1 story marked as read',{n:ar()?(L.length>1?'تراجع عن الكل':'تراجع'):L.length>1?'Undo all '+L.length:'Undo last story',f:()=>{before.forEach(([k,x])=>x?seen[k]=x:delete seen[k]);save();if(view!==v){view=v;box('majlis_view',v);try{history.pushState({v,d:1},'')}catch(e){}}draw();const b=shown.find(x=>x[0].k===before[0][0]);scrollTo(0,L.length>1?0:b?Math.max(0,b[1].getBoundingClientRect().top+scrollY-120):at)}})};
 const bring=i=>{delete seen[i.k];save();const y=scrollY;draw();scrollTo(0,y)};
 /* a story counts as seen when its headline stays on the screen for 3 seconds. It stays until he opens the app again. */
 const time={};let pulse;
@@ -237,11 +281,11 @@ const watch=()=>{clearInterval(pulse);pulse=setInterval(()=>{if(document.hidden)
 const today=()=>new Date().toLocaleDateString('en-GB',{timeZone:'Asia/Riyadh',day:'numeric',month:'long',year:'numeric'});
 let last='';
 const show=(d,off,isNew)=>{const k=JSON.stringify(d),late=off?'No connection. This is the last issue you opened.':d.date.endsWith(today())?'':"Today's issue isn't out yet. This is the one from "+d.date+'.';
-  if(k===last&&!isNew&&issue.late===late)return;last=k;issue={...d,late};all=sort(d);digest=d.summary.map(t=>({s:'home',type:'sum',o:{t},k:key(t),m:match(t,all)}));
+  if(k===last&&!isNew&&issue.late===late)return;last=k;issue={...d,late};all=sort(d);digest=d.summary.map((t,n)=>({s:'home',type:'sum',o:{t,ar:d.ar&&d.ar.summary&&{t:d.ar.summary[n]}},k:key(t),m:about(d,n)||match(t,all)}));
   const v=box('majlis_view')||'home';view=!isNew&&(v.startsWith('read:')||of(v).length)?v:'home';try{history.replaceState({v:view,d:0},'')}catch(e){}draw();if(isNew)scrollTo(0,0)};
 const load=()=>{const isNew=opened();beat();return fetch('issue.json?t='+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw r.status;return r.json()}).then(d=>{show(d,false,isNew);box('majlis_last',d)})
-  .catch(()=>{const d=box('majlis_last');if(d)show(d,true,isNew);else app.replaceChildren(el('p','empty',"The issue didn't load. Check your connection and open it again."))})};
-load();document.addEventListener('visibilitychange',()=>{if(!document.hidden)load()});
+  .catch(()=>{const d=box('majlis_last');if(d)show(d,true,isNew);else app.replaceChildren(el('p','empty',_("The issue didn't load. Check your connection and open it again.")))})};
+if(ar())app.firstElementChild.textContent=_("Loading today's issue.");load();document.addEventListener('visibilitychange',()=>{if(!document.hidden)load()});
 }
 </script>
 </body>
