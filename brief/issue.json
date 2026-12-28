@@ -1,24 +1,39 @@
 {
  "issue": 4,
  "date": "Monday 28 December 2026",
- "built": "at 11:10 am Riyadh time",
+ "built": "at 3:35 pm Riyadh time",
  "summary": [
   "Air defences shot down three more Houthi drones in the night, one of them on its way to Riyadh, and the Houthis now say that the attack in Jeddah was theirs.",
-  "The US has struck Cuba, and it has written to Iran asking for direct talks within days.",
-  "The talk: a dream interpreter who threw a widow off his live stream for saying “الله يسعدك”, camels with a family tree, and Al-Nassr’s defeat by Al-Wasl."
+  "Cuba says that one person was hurt in the American strike, and Iran won’t talk to Washington before its demands are met.",
+  "The talk: a dream interpreter who threw a widow off his live stream for saying “الله يسعدك”, a new car for a شيلة, and an Italian mini car that would never stay this cheap here."
+ ],
+ "about": [
+  [
+   "Three more Houthi drones shot down in the night, one of them on its way to Riyadh",
+   "The Houthis say the attack on the Jeddah power station was theirs, and claim more"
+  ],
+  [
+   "Cuba says one person was hurt in the American strike, and Trump says no more are planned",
+   "Iran answers Washington: no talks until our demands are met"
+  ],
+  [
+   "“الله يسعدك” got a widow thrown off a live stream",
+   "A new car for a شيلة: غازي الذيابي’s gift makes readers angry",
+   "An Italian mini car for SAR 5,500? “Here it would cost 25,000”"
+  ]
  ],
  "figures": [
   {
-   "value": "$90.25",
-   "label": "Brent oil, early this morning"
+   "value": "$90.59",
+   "label": "Brent oil, at about 10:30 this morning"
   },
   {
-   "value": "9,765",
-   "label": "Tadawul index, Sunday’s close"
+   "value": "9,749",
+   "label": "Tadawul index, today’s close"
   },
   {
-   "value": "SAR 55.5 bn",
-   "label": "The Kingdom’s trade surplus in October, up 160% in a year"
+   "value": "SAR 5.8 m",
+   "label": "Fines on 24 car dealers, January to September"
   }
  ],
  "sections": [
@@ -52,36 +67,72 @@
        "x": {
         "n": "On X: @aawsat_News",
         "u": "https://x.com/aawsat_News/status/2137316875511996664"
+       },
+       "ar": {
+        "h": "إسقاط ثلاث مسيّرات حوثية جديدة ليلًا، إحداها كانت في طريقها إلى الرياض",
+        "what": "أعلن التحالف ذلك نحو الساعة 1:45 فجرًا. كانت مسيّرتان متجهتين إلى غرب المملكة، والثالثة إلى منطقة الرياض. ولم يرد في التقارير التي قرأتها ذكر لإصابات أو أضرار."
        }
       },
       {
        "status": "Confirmed",
-       "tag": "New",
-       "h": "The US strikes Cuba: Trump says a drone plant and a navy shipyard in Havana are destroyed",
-       "what": "He announced it this morning and threatens a much stronger attack if Cuba answers. AFP heard six explosions at about that time. In the reports I read, Cuba had given no official answer and nobody had given a number of dead or injured.",
-       "why": "Only yesterday the Caribbean countries offered to mediate between the two.",
+       "tag": "Update",
+       "s": "top",
+       "h": "Cuba says one person was hurt in the American strike, and Trump says no more are planned",
+       "what": "Trump says that 32 bombs destroyed a drone plant and a navy shipyard in the port of Havana this morning. President Díaz-Canel calls the reason false: Cuba, he says, has no weapons to attack America with. Trump threatens a far stronger attack if Cuba hits back. Russia, Iran and Brazil have condemned the strike.",
+       "why": "It comes after months of threats and an ever tighter economic squeeze on the island.",
+       "x": {
+        "n": "On X: @FoxNews",
+        "u": "https://x.com/FoxNews/status/2137510644609941856"
+       },
        "sources": [
+        {
+         "n": "Asharq Al-Awsat, from Reuters",
+         "u": "https://aawsat.com/node/5357663"
+        },
+        {
+         "n": "Asharq Al-Awsat, on the 32 bombs",
+         "u": "https://aawsat.com/node/5357658"
+        },
+        {
+         "n": "Al Jazeera English, on the reactions",
+         "u": "https://www.aljazeera.com/news/2026/12/28/world-reacts-to-us-military-attack-on-cuba"
+        },
         {
          "n": "White House on X",
          "u": "https://x.com/WhiteHouse/status/2137449081597247667"
-        },
-        {
-         "n": "Asharq Al-Awsat, from Reuters and AFP",
-         "u": "https://aawsat.com/node/5357605"
-        },
-        {
-         "n": "Al-Eqtisadiah",
-         "u": "https://www.aleqt.com/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%AA%D8%B5%D8%B9%D9%8A%D8%AF-%D8%A8%D9%8A%D9%86-%D9%88%D8%A7%D8%B4%D9%86%D8%B7%D9%86-%D9%88%D9%87%D8%A7%D9%81%D8%A7%D9%86%D8%A7-%D8%A8%D8%B9%D8%AF-%D8%A5%D8%B9%D9%84%D8%A7%D9%86-%D8%AA%D8%B1%D9%85%D8%A8-%D8%B9%D9%86-%D8%B6%D8%B1%D8%A8%D8%A9-%D8%AF%D9%82%D9%8A%D9%82%D8%A9-%D9%84%D9%83%D9%88%D8%A8%D8%A7-3000184"
-        },
-        {
-         "n": "Asharq Al-Awsat, on the offer to mediate",
-         "u": "https://aawsat.com/node/5357548"
         }
        ],
+       "ar": {
+        "h": "كوبا: مصاب واحد في الضربة الأميركية، وترمب يستبعد ضربات أخرى",
+        "what": "يقول ترمب إن 32 قنبلة دمرت صباح اليوم مصنعًا للمسيّرات وحوضًا لسفن البحرية في ميناء هافانا. ويرد الرئيس الكوبي دياز كانل بأن الذريعة كاذبة، وأن بلاده لا تملك أسلحة لمهاجمة أميركا. ويهدد ترمب بهجوم أقوى بكثير إذا ردّت كوبا. وأدانت روسيا وإيران والبرازيل الضربة.",
+        "why": "تأتي الضربة بعد شهور من التهديد ومن تشديد الخناق الاقتصادي على الجزيرة."
+       }
+      },
+      {
+       "status": "Confirmed",
+       "tag": "Update",
        "s": "top",
+       "h": "Iran answers Washington: no talks until our demands are met",
+       "what": "Foreign ministry spokesman Esmaeil Baghaei says that Tehran sent its own written proposal as soon as the American message came on 5 December, and that it is still on the table. By his account, Washington won’t discuss the naval blockade and wants to leave the sanctions out at first. He calls the leak of the message psychological warfare.",
+       "why": "Yesterday the foreign ministers of the Kingdom, Pakistan, Egypt and Turkey met in Islamabad about reopening the Strait of Hormuz.",
        "x": {
-        "n": "On X: @WhiteHouse",
-        "u": "https://x.com/WhiteHouse/status/2137449081597247667"
+        "n": "On X: @AlArabiya_Eng",
+        "u": "https://x.com/AlArabiya_Eng/status/2137460728688775355"
+       },
+       "sources": [
+        {
+         "n": "Asharq Al-Awsat",
+         "u": "https://aawsat.com/node/5357638"
+        },
+        {
+         "n": "Ajel",
+         "u": "https://ajel.sa/international/4l9akw79g"
+        }
+       ],
+       "ar": {
+        "h": "إيران ترد على واشنطن: لا مفاوضات قبل تلبية مطالبنا",
+        "what": "يقول المتحدث باسم الخارجية إسماعيل بقائي إن طهران قدمت مقترحها المكتوب فور وصول الرسالة الأميركية في 5 ديسمبر، وإنه لا يزال مطروحًا. وبحسب روايته، ترفض واشنطن بحث الحصار البحري وتريد تأجيل الكلام عن العقوبات. ويعدّ تسريب الرسالة حربًا نفسية.",
+        "why": "أمس اجتمع وزراء خارجية المملكة وباكستان ومصر وتركيا في إسلام آباد لبحث إعادة فتح مضيق هرمز."
        }
       },
       {
@@ -104,84 +155,70 @@
        "x": {
         "n": "On X: @Reuters",
         "u": "https://x.com/Reuters/status/2137272338529898625"
+       },
+       "ar": {
+        "h": "الحوثيون يتبنون الهجوم على محطة كهرباء جدة ويزعمون هجمات أخرى",
+        "what": "زعموا مساء الأحد أيضًا أنهم ضربوا محطة كهرباء و«هدفًا حساسًا» في الرياض، وميناء جدة، ومقر قيادة عسكريًا في جازان. وفيما قرأته، أكدت المملكة تضرر المحول في جدة وإسقاط المسيّرات، ولم تؤكد أيًا من المزاعم الأخرى."
        }
       },
       {
        "status": "Confirmed",
        "tag": "New",
-       "h": "Washington has written to Tehran: talk to us directly, within days",
-       "what": "Axios has seen the letter from JD Vance and Scott Bessent. An Iranian official told Reuters that it came about three weeks ago and hasn’t been answered. It promises a plan, but no quick end to the blockade or the sanctions. Last night another tanker was hit near the Strait of Hormuz, off Khasab. The crew is safe.",
-       "why": "Oil fell early this morning on the hope of talks.",
-       "sources": [
-        {
-         "n": "Barak Ravid of Axios on X",
-         "u": "https://x.com/BarakRavid/status/2137249129260777600"
-        },
-        {
-         "n": "Ajel, from Reuters and Axios",
-         "u": "https://ajel.sa/international/iodhbwzji"
-        },
-        {
-         "n": "Slaati, on the tanker",
-         "u": "https://slaati.com/2026/12/28/p2889282.html/"
-        },
-        {
-         "n": "Ajel, on oil",
-         "u": "https://ajel.sa/economy/fh0826udr"
-        }
-       ],
-       "s": "top",
-       "x": {
-        "n": "On X: @BarakRavid",
-        "u": "https://x.com/BarakRavid/status/2137249129260777600"
-       }
-      },
-      {
-       "status": "Disputed",
-       "tag": "Update",
-       "h": "The coalition denies that it hit the Republican Palace in Sanaa",
-       "what": "Its spokesman, Turki Al-Maliki, calls the Houthi claim misleading and says that the coalition goes on striking only legitimate military targets. On Sunday, sources quoted by Al Arabiya had said that a Houthi command centre inside the palace was one of the targets.",
-       "ksa": true,
-       "sources": [
-        {
-         "n": "Asharq Al-Awsat, coalition statement",
-         "u": "https://aawsat.com/node/5357615"
-        },
-        {
-         "n": "Al-Mashhad Al-Yemeni, with Sunday’s Al Arabiya account",
-         "u": "https://www.almashhad.news/news/514877"
-        }
-       ],
        "s": "saudi",
-       "x": {
-        "n": "On X: @Kuna_int",
-        "u": "https://x.com/Kuna_int/status/2137384799291523206"
-       }
-      },
-      {
-       "status": "Confirmed",
-       "tag": "New",
-       "h": "Two lawyers are struck off, one of them for what he said on social media",
-       "what": "The justice ministry says that he kept giving wrong legal information and talking about private cases, even after he was questioned. The other lost his licence after a conviction for verbal harassment at work. In December the ministry sent 56 lawyers for investigation.",
        "ksa": true,
+       "h": "24 car dealers are fined SAR 5.8 million for letting their customers down",
+       "what": "The commerce ministry found it in its checks from January to September. The most common: no replacement car and no money while yours is being repaired, dates that weren’t kept, and no spare parts. Some didn’t honour the warranty or wouldn’t take back a car with a fault that kept coming back. The reports I read don’t name the dealers.",
+       "x": {
+        "n": "Top posts on X",
+        "u": "https://x.com/search?q=%D9%88%D8%B2%D8%A7%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9%2024%20%D9%88%D9%83%D8%A7%D9%84%D8%A9%20%D8%B3%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA%20since%3A2026-12-26&f=top"
+       },
        "sources": [
+        {
+         "n": "Ajel, ministry statement",
+         "u": "https://ajel.sa/local/vxkyvu9rh"
+        },
         {
          "n": "Okaz",
-         "u": "https://www.okaz.com.sa/local/na/2283002"
+         "u": "https://www.okaz.com.sa/economy/na/2283082"
         },
         {
-         "n": "Ajel",
-         "u": "https://ajel.sa/local/9rt5gkvt9"
-        },
-        {
-         "n": "Ajel’s morning brief, on the 56",
-         "u": "https://ajel.sa/audio/ajel-brief/ajel-brief-2026-12-28-morning"
+         "n": "Argaam",
+         "u": "https://www.argaam.com/ar/article/articledetail/id/1964055"
         }
        ],
+       "ar": {
+        "h": "غرامات بـ5.8 مليون ريال على 24 وكالة سيارات أخلّت بحقوق عملائها",
+        "what": "رصدت وزارة التجارة المخالفات في جولاتها من يناير إلى سبتمبر. أكثرها تكرارًا: عدم توفير سيارة بديلة أو تعويض مالي، وعدم الالتزام بالمواعيد، ونقص قطع الغيار. وبعض الوكالات لم يلتزم بالضمان، أو لم يستبدل سيارة يتكرر عيبها ولم يُعد قيمتها. ولم تذكر التقارير التي قرأتها أسماء الوكالات."
+       }
+      },
+      {
+       "status": "Confirmed",
+       "tag": "New",
        "s": "saudi",
+       "ksa": true,
+       "h": "Westfield Riyadh lets its first visitors in this evening",
+       "what": "It is the biggest mall that Cenomi Centers has ever built, on King Khalid Road in الرائد. For now it opens every day from 5 pm to 11 pm, with art, pop-up shops and kiosks. The more than 300 shops follow step by step, and the company gives no date for all of them.",
        "x": {
-        "n": "On X: @ajlnews",
-        "u": "https://x.com/ajlnews/status/2137289067024810082"
+        "n": "Top posts on X",
+        "u": "https://x.com/search?q=%D9%88%D8%B3%D8%AA%D9%81%D9%8A%D9%84%D8%AF%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%20since%3A2026-12-26&f=top"
+       },
+       "sources": [
+        {
+         "n": "Cenomi Centers, press release",
+         "u": "https://centers.cenomi.com/wp-content/uploads/sites/2/2026/12/Westfield-Riyadh-EN-PRL-27122026.pdf"
+        },
+        {
+         "n": "Argaam",
+         "u": "https://www.argaam.com/ar/article/articledetail/id/1963729"
+        },
+        {
+         "n": "Beth Press, on the opening hours",
+         "u": "https://bethpress.com/News/Details/27791"
+        }
+       ],
+       "ar": {
+        "h": "وستفيلد الرياض يستقبل أول زواره مساء اليوم",
+        "what": "هو أكبر مجمع بنته سينومي سنترز، ويقع على طريق الملك خالد في حي الرائد. يفتح في المرحلة التجريبية يوميًا من 5 مساءً إلى 11 مساءً، بأعمال فنية ومتاجر مؤقتة وأكشاك. أما المتاجر، وهي أكثر من 300، فتفتح تدريجيًا، ولم تحدد الشركة موعدًا لاكتمالها."
        }
       },
       {
@@ -209,6 +246,11 @@
        "x": {
         "n": "On X: @sabqorg",
         "u": "https://x.com/sabqorg/status/2137172612669124990"
+       },
+       "ar": {
+        "h": "الضمان الاجتماعي: زيادة 500 ريال شهريًا تُحسب من الجمعة، وأول صرف لها في 1 فبراير",
+        "what": "تضاف تلقائيًا للأسر المسجلة في البرنامج، فلا حاجة إلى تقديم طلب. وتأخرت نتائج الأهلية هذا الشهر: وعد بها حساب الوزارة بعد ظهر الأحد، وذكر عنوان في «المواطن» تلك الليلة أنها صدرت.",
+        "next": "أمام من رُفض طلبه 30 يومًا للاعتراض."
        }
       }
      ]
@@ -217,7 +259,7 @@
   },
   {
    "title": "السالفة",
-   "note": "What people are arguing about, and what they say. The counts are readers’ comments on Al-Marsd, a Saudi news site, counted at 10:47 am. The X trends were read at 10:59 am. What people in the clips say about themselves has not been checked by anybody.",
+   "note": "What people are arguing about, and what they say. The counts are readers’ comments on Al-Marsd, a Saudi news site, counted at 2:57 pm. The X trends were read at 2:56 pm. What people in the clips say about themselves has not been checked by anybody.",
    "groups": [
     {
      "name": "The arguments",
@@ -228,7 +270,7 @@
        "h": "“الله يسعدك” got a widow thrown off a live stream",
        "what": "أبو إلياس, who explains dreams live online, shouted at a woman who began with that wish, and cut her off before she could ask about Hajj. Later he said that he was wrong and promised her a gold set and SAR 10,000.",
        "say": "The gift doesn’t win them over. She prayed for him, readers say, so what was there to be angry about? They ask where the media regulator is, and why anybody takes a question about Hajj to a dream interpreter instead of a scholar. One defends him: get to the point and keep it short.",
-       "heat": "43 comments on the apology, 33 on the first clip",
+       "heat": "81 comments on the apology, 56 on the first clip",
        "sources": [
         {
          "n": "Al-Marsd, on the apology",
@@ -241,8 +283,14 @@
        ],
        "s": "talk",
        "x": {
-        "n": "Top posts on X",
-        "u": "https://x.com/search?q=%D8%A3%D8%A8%D9%88%20%D8%A5%D9%84%D9%8A%D8%A7%D8%B3%20%D9%85%D9%81%D8%B3%D8%B1%20%D8%A7%D9%84%D8%A3%D8%AD%D9%84%D8%A7%D9%85%20%D8%A7%D9%84%D9%84%D9%87%20%D9%8A%D8%B3%D8%B9%D8%AF%D9%83%20since%3A2026-12-26&f=top"
+        "n": "On X: @marsdnews24",
+        "u": "https://x.com/marsdnews24/status/2137425048499593703"
+       },
+       "ar": {
+        "h": "«الله يسعدك» تُخرج أرملة من بث مباشر",
+        "what": "صرخ مفسر الأحلام أبو إلياس في وجه متابعة بدأت كلامها بهذا الدعاء، وقطع عليها قبل أن تسأل عن الحج. ثم قال إنه أخطأ في حقها، ووعدها بطقم ذهب و10,000 ريال.",
+        "say": "الهدية لم تُرضِ القراء. يقولون: دعت له، فما الذي أغضبه؟ ويسألون أين الجهة المنظمة للإعلام، ولماذا يُسأل مفسر أحلام عن الحج بدل أهل العلم. ويدافع عنه واحد: ادخل في الموضوع واختصر.",
+        "heat": "81 تعليقًا على الاعتذار، و56 على المقطع الأول"
        }
       },
       {
@@ -251,7 +299,7 @@
        "h": "مشاري المخلفي compares camel bloodlines to the branches of a tribe",
        "what": "He explains in a video why some camel lines have fixed names. Good breeding camels, he says, branch out like a tribe and still go back to one origin.",
        "say": "Many don’t like it: you can’t compare families with animals that are bought and sold. Others make jokes: soon every camel will need its own ID card, and a check that the two families match before a wedding.",
-       "heat": "63 comments since 6:20 this morning",
+       "heat": "72 comments since 6:20 this morning",
        "sources": [
         {
          "n": "Al-Marsd, with the video",
@@ -262,6 +310,87 @@
        "x": {
         "n": "Top posts on X",
         "u": "https://x.com/search?q=%D9%85%D8%B4%D8%A7%D8%B1%D9%8A%20%D8%A7%D9%84%D9%85%D8%AE%D9%84%D9%81%D9%8A%20%D8%B3%D9%84%D8%A7%D9%84%D8%A9%20%D8%A7%D9%84%D8%A5%D8%A8%D9%84%20%D8%A7%D9%84%D9%82%D8%A8%D8%A7%D8%A6%D9%84%20since%3A2026-12-26&f=top"
+       },
+       "ar": {
+        "h": "مشاري المخلفي يشبّه سلالات الإبل بفخوذ القبائل",
+        "what": "يشرح في مقطع لماذا صار لبعض سلالات الإبل أسماء ثابتة. فالإبل المنتجة، كما يقول، تتفرع مثل القبيلة وترجع في النهاية إلى أصل واحد.",
+        "say": "كثيرون لم يعجبهم التشبيه: لا تُقارن الأسر ببهائم تُباع وتُشترى. وآخرون أخذوها بالضحك: بكرة يصير لكل بعير هوية، وفحص تكافؤ نسب قبل الزواج.",
+        "heat": "72 تعليقًا منذ 6:20 صباحًا"
+       }
+      },
+      {
+       "status": "Reported",
+       "tag": "New",
+       "s": "talk",
+       "h": "A new car for a شيلة: غازي الذيابي’s gift makes readers angry",
+       "what": "The social media star announces in a video that the singer جابر الجفراني gets a car of the latest model. The song is about taking part in this year’s King Abdulaziz camel festival.",
+       "say": "Showing off, readers call it. If somebody in need had come to him, one says, he would have got nothing. More than one wants a guardian put over the money of people like this. Others don’t believe a word: agreed beforehand, for the camera.",
+       "heat": "48 comments",
+       "x": {
+        "n": "Top posts on X",
+        "u": "https://x.com/search?q=%D8%BA%D8%A7%D8%B2%D9%8A%20%D8%A7%D9%84%D8%B0%D9%8A%D8%A7%D8%A8%D9%8A%20%D8%B3%D9%8A%D8%A7%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AC%D9%81%D8%B1%D8%A7%D9%86%D9%8A%20since%3A2026-12-26&f=top"
+       },
+       "sources": [
+        {
+         "n": "Al-Marsd, with the video",
+         "u": "https://al-marsd.com/article/273698"
+        }
+       ],
+       "ar": {
+        "h": "سيارة جديدة مقابل شيلة: هدية غازي الذيابي تُغضب القراء",
+        "what": "أعلن مشهور مواقع التواصل في مقطع أنه يهدي المنشد جابر الجفراني سيارة من أحدث موديل، بعد شيلة عن المشاركة في مهرجان الملك عبدالعزيز للإبل هذا العام.",
+        "say": "«هياط»، هكذا يصفها القراء. يقول أحدهم: لو جاءه محتاج ما أعطاه شيئًا. ويطالب أكثر من واحد بالحجر على من يبذّر ماله بهذه الطريقة. وآخرون لا يصدقون القصة أصلًا: تمثيل متفق عليه من أجل التصوير.",
+        "heat": "48 تعليقًا"
+       }
+      },
+      {
+       "status": "Reported",
+       "tag": "New",
+       "s": "talk",
+       "h": "Thousands shout and film while a reciter reads the Quran in Dhaka",
+       "what": "The clip shows the Egyptian reciter محمود الشحات أنور at an international meeting of reciters in the Baitul Mukarram mosque in Bangladesh. The crowd raises its hands and calls out “الله أكبر”.",
+       "say": "Most readers quote the verse that tells you to listen in silence, and one says that it looks like a football match. One sees something good in it: they came to hear the Quran, and they only need somebody to teach them the manners.",
+       "heat": "47 comments",
+       "x": {
+        "n": "Top posts on X",
+        "u": "https://x.com/search?q=%D9%85%D8%AD%D9%85%D9%88%D8%AF%20%D8%A7%D9%84%D8%B4%D8%AD%D8%A7%D8%AA%20%D8%A3%D9%86%D9%88%D8%B1%20%D8%A8%D9%86%D8%BA%D9%84%D8%A7%D8%AF%D9%8A%D8%B4%20since%3A2026-12-26&f=top"
+       },
+       "sources": [
+        {
+         "n": "Al-Marsd, with the video",
+         "u": "https://al-marsd.com/article/273591"
+        }
+       ],
+       "ar": {
+        "h": "آلاف يهتفون ويصورون أثناء تلاوة للقرآن في دكا",
+        "what": "يظهر في المقطع القارئ المصري محمود الشحات أنور في ملتقى دولي للقراء بمسجد بيت المكرم في بنغلاديش، والحضور يرفعون أيديهم ويكبّرون بصوت عالٍ.",
+        "say": "أكثر القراء يذكّرون بالآية التي تأمر بالاستماع والإنصات، ويقول أحدهم: كأنهم في مباراة كرة قدم. وواحد يرى في الجمع خيرًا: جاؤوا ليسمعوا القرآن، ويحتاجون فقط إلى من ينصحهم بالأدب والخشوع.",
+        "heat": "47 تعليقًا"
+       }
+      },
+      {
+       "status": "Reported",
+       "tag": "New",
+       "s": "talk",
+       "h": "An Italian mini car for SAR 5,500? “Here it would cost 25,000”",
+       "what": "A video shows the tiny two-seater ماكرو لاين. The man filming says that it is made in Germany and costs about SAR 5,500. Nobody has checked the price.",
+       "say": "Readers do the maths: once a dealer here has it, it costs 25,000, 50,000 or 75,000. One wouldn’t get in even if you paid him the price: somebody passes you at 200 and you fly away with your car. Another has found a job for it: carrying tomatoes around the farms of Qassim.",
+       "heat": "40 comments",
+       "x": {
+        "n": "Top posts on X",
+        "u": "https://x.com/search?q=%D9%85%D8%A7%D9%83%D8%B1%D9%88%20%D9%84%D8%A7%D9%8A%D9%86%20%D8%B3%D9%8A%D8%A7%D8%B1%D8%A9%20%D8%A5%D9%8A%D8%B7%D8%A7%D9%84%D9%8A%D8%A9%20since%3A2026-12-26&f=top"
+       },
+       "sources": [
+        {
+         "n": "Al-Marsd, with the video",
+         "u": "https://al-marsd.com/article/273593"
+        }
+       ],
+       "ar": {
+        "h": "سيارة إيطالية صغيرة بـ5,500 ريال؟ «عندنا تصير بـ25 ألفًا»",
+        "what": "يعرض مقطع السيارة الصغيرة «ماكرو لاين» ذات المقعدين. ويقول من صوّرها إنها تُصنع في ألمانيا وسعرها نحو 5,500 ريال. ولم يتحقق أحد من السعر.",
+        "say": "القراء يحسبونها: إذا وصلت إلى تاجر هنا صارت بـ25 ألفًا أو 50 ألفًا أو 75 ألفًا. وواحد لا يركبها ولو أعطوه ثمنها: يمر أحدهم بسرعة 200 فيطيّرك أنت وسيارتك. وآخر وجد لها عملًا: نقل الطماطم داخل مزارع القصيم.",
+        "heat": "40 تعليقًا"
        }
       },
       {
@@ -270,7 +399,7 @@
        "h": "Three in 1,000 Saudi pupils reach the top level in maths. In Singapore it is 300",
        "what": "The head of the maths department at King Fahd University, Dr Munther Al-Furaidan, calls it a red alert. He says that 70% of fourth graders don’t even reach the basic level.",
        "say": "Nobody is surprised. Readers blame classes of 40 and 50, a book that the teacher has to race through, and lessons lost to ticking names on the platform. One says that they should first learn to read and write. Another: the pupil already sees himself without a job.",
-       "heat": "42 comments",
+       "heat": "43 comments",
        "sources": [
         {
          "n": "Al-Marsd, with the video",
@@ -281,6 +410,12 @@
        "x": {
         "n": "Top posts on X",
         "u": "https://x.com/search?q=%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA%20%D8%B7%D9%84%D8%A7%D8%A8%20%D8%A7%D9%84%D9%85%D9%85%D9%84%D9%83%D8%A9%20%D8%B3%D9%86%D8%BA%D8%A7%D9%81%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D9%81%D8%B1%D9%8A%D8%AF%D8%A7%D9%86%20since%3A2026-12-26&f=top"
+       },
+       "ar": {
+        "h": "3 من كل 1,000 طالب سعودي يبلغون أعلى مستوى في الرياضيات، وفي سنغافورة 300",
+        "what": "يصف الدكتور منذر الفريدان، رئيس قسم الرياضيات في جامعة الملك فهد، الوضع بالإنذار الأحمر. ويقول إن 70% من طلاب الصف الرابع لا يبلغون حتى المستوى الأساسي.",
+        "say": "لا أحد متفاجئ. يلوم القراء الفصول التي فيها 40 و50 طالبًا، ومنهجًا يركض المعلم لإنهائه، وحصصًا تضيع في التحضير على المنصة. يقول أحدهم: ليتعلموا القراءة والكتابة أولًا. ويقول آخر: الطالب يرى نفسه عاطلًا من الآن.",
+        "heat": "43 تعليقًا"
        }
       },
       {
@@ -289,7 +424,7 @@
        "h": "$20 million for Egypt’s small businesses, and readers say: our own young people first",
        "what": "The Saudi Fund for Development signed five agreements with Egypt, worth 1.1 billion Egyptian pounds. They are part of a grant from the Kingdom.",
        "say": "One proverb sums it up: what the house needs is forbidden to the mosque. Readers would rather see jobs for graduates and fewer fines first.",
-       "heat": "42 comments",
+       "heat": "43 comments",
        "sources": [
         {
          "n": "Al-Marsd, quoting SPA",
@@ -300,6 +435,12 @@
        "x": {
         "n": "Top posts on X",
         "u": "https://x.com/search?q=%D8%A7%D9%84%D8%B5%D9%86%D8%AF%D9%88%D9%82%20%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%20%D9%84%D9%84%D8%AA%D9%86%D9%85%D9%8A%D8%A9%20%D9%85%D8%B5%D8%B1%205%20%D8%A7%D8%AA%D9%81%D8%A7%D9%82%D9%8A%D8%A7%D8%AA%20since%3A2026-12-26&f=top"
+       },
+       "ar": {
+        "h": "20 مليون دولار لمنشآت مصر الصغيرة، والقراء: شبابنا أولى",
+        "what": "وقّع الصندوق السعودي للتنمية خمس اتفاقيات مع مصر بقيمة 1.1 مليار جنيه مصري، وهي جزء من منحة من المملكة.",
+        "say": "مثل واحد يلخص التعليقات: ما يحتاجه البيت يحرم على المسجد. والقراء يريدون أولًا وظائف للخريجين ومخالفات أقل.",
+        "heat": "43 تعليقًا"
        }
       },
       {
@@ -308,7 +449,7 @@
        "h": "A captured Houthi cries: I’m only a baker",
        "what": "In a clip from Taiz he says that he was taken from his bakery and forced to fight. Nobody can check it, and he is speaking as a prisoner.",
        "say": "Hardly anybody believes him: they all cry like that once they are caught, readers say. One asks who bakes their leader’s bread now. A few find the scene so overdone that it looks staged.",
-       "heat": "41 comments",
+       "heat": "44 comments",
        "sources": [
         {
          "n": "Al-Marsd, with the video",
@@ -319,44 +460,12 @@
        "x": {
         "n": "Top posts on X",
         "u": "https://x.com/search?q=%D8%A3%D8%B3%D9%8A%D8%B1%20%D8%AD%D9%88%D8%AB%D9%8A%20%D8%AE%D8%A8%D8%A7%D8%B2%20%D8%AA%D8%B9%D8%B2%20since%3A2026-12-26&f=top"
-       }
-      },
-      {
-       "status": "Confirmed",
-       "tag": "New",
-       "h": "SAR 500 a camel for grazing in a royal reserve",
-       "what": "The environment police caught a man with 15 camels in the Imam Abdulaziz bin Mohammed reserve. SAR 500 is the highest fine for each animal.",
-       "say": "One side says that everything is forbidden now, and that buying fodder will finish off the herds. The other side wants more reserves, because there is no clean place left to camp, and would take the camels instead of the money.",
-       "heat": "31 comments",
-       "sources": [
-        {
-         "n": "Al-Marsd, environment police statement",
-         "u": "https://al-marsd.com/article/273578"
-        }
-       ],
-       "s": "talk",
-       "x": {
-        "n": "Top posts on X",
-        "u": "https://x.com/search?q=%D8%B1%D8%B9%D9%8A%20%D8%A5%D8%A8%D9%84%20%D9%85%D8%AD%D9%85%D9%8A%D8%A9%20%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D9%85%20%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D8%B9%D8%B2%D9%8A%D8%B2%20%D8%A8%D9%86%20%D9%85%D8%AD%D9%85%D8%AF%20since%3A2026-12-26&f=top"
-       }
-      },
-      {
-       "status": "Reported",
-       "tag": "New",
-       "h": "A Saudi butcher says that his shop bought him a house and several buildings",
-       "what": "He tells it in a video: the work rests him, and what counts is a happy customer. Nobody has checked the buildings.",
-       "say": "“Honest and a butcher? Never together,” answers one. Another asks how it became buildings all at once. Others are proud of him: a Saudi in a trade fears God in his work.",
-       "heat": "29 comments",
-       "sources": [
-        {
-         "n": "Al-Marsd, with the video",
-         "u": "https://al-marsd.com/article/273684"
-        }
-       ],
-       "s": "talk",
-       "x": {
-        "n": "Top posts on X",
-        "u": "https://x.com/search?q=%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%20%D8%A8%D9%8A%D8%B9%20%D8%A7%D9%84%D9%84%D8%AD%D9%88%D9%85%20%D9%85%D9%86%D8%B2%D9%84%20%D8%B9%D9%85%D8%A7%D8%A6%D8%B1%20%D9%85%D8%AD%D9%84%20since%3A2026-12-26&f=top"
+       },
+       "ar": {
+        "h": "أسير حوثي يبكي: أنا مجرد خباز",
+        "what": "يقول في مقطع من تعز إنهم أخذوه من مخبزه وأجبروه على القتال. ولا يمكن لأحد التحقق من كلامه، وهو يتحدث أسيرًا.",
+        "say": "لا يكاد أحد يصدقه: كلهم يبكون هكذا إذا وقعوا، يقول القراء. ويسأل أحدهم: ومن يخبز لزعيمهم الآن؟ وقلة ترى المشهد مبالغًا فيه حتى كأنه تمثيل.",
+        "heat": "44 تعليقًا"
        }
       }
      ]
@@ -369,8 +478,8 @@
        "tag": "Update",
        "h": "النجار: the shot went through his legs, and Al-Nassr lose to Al-Wasl",
        "what": "It ended 2-1 in Riyadh. Keeper Raghed Al-Najjar let in the first goal, Taremi headed the second, and Mohammed Marran scored for Al-Nassr only in added time, with ten men on the pitch. A win would have put them top in Asia’s western half. Now they are fifth.",
-       "say": "On television, pundit Youssef Khamis says that nobody expected this, but he calls the coach brave for trusting the young players.",
-       "heat": "No. 1 and No. 3 on X",
+       "say": "محمد الدعيع, once the national team’s keeper, stands by النجار: one mistake won’t shake your confidence. On television, pundit Youssef Khamis says that nobody expected this, but he calls the coach brave for trusting the young players.",
+       "heat": "#النصر_الوصل: 26 hours on the X list",
        "sources": [
         {
          "n": "Asharq Al-Awsat",
@@ -383,12 +492,49 @@
         {
          "n": "Slaati, on the pundit",
          "u": "https://slaati.com/2026/12/28/p2889288.html/"
+        },
+        {
+         "n": "Akhbaar24, on الدعيع",
+         "u": "https://www.akhbaar24.com/%D8%B3%D8%A8%D9%88%D8%B1%D8%AA-24/%D8%A7%D9%84%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9/%D8%AE%D8%B7%D8%A3-%D9%88%D8%A7%D8%AD%D8%AF-%D9%84%D9%86-%D9%8A%D9%87%D8%B2-%D8%AB%D9%82%D8%AA%D9%83-%D8%B1%D8%B3%D8%A7%D9%84%D8%A9-%D8%A7%D9%84%D8%AF%D8%B9%D9%8A%D8%B9-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D9%86%D8%AC%D8%A7%D8%B1-780393"
         }
        ],
        "s": "football",
        "x": {
+        "n": "On X: @beINSPORTS",
+        "u": "https://x.com/beINSPORTS/status/2137217736510214481"
+       },
+       "ar": {
+        "h": "النجار: الكرة مرت بين قدميه، والنصر يخسر من الوصل",
+        "what": "انتهت المباراة 2-1 في الرياض. الهدف الأول مر من الحارس راغد النجار، والثاني برأسية طارمي، ولم يسجل محمد مران للنصر إلا في الوقت بدل الضائع والفريق بعشرة لاعبين. كان الفوز سيضع النصر في صدارة غرب آسيا، وهو الآن خامس.",
+        "say": "محمد الدعيع، حارس المنتخب السابق، يساند النجار: خطأ واحد لن يهز ثقتك. ويقول الناقد يوسف خميس على التلفزيون إن الخسارة لم يتوقعها أحد، لكنه يصف المدرب بالشجاع لأنه وثق بالشباب.",
+        "heat": "#النصر_الوصل: 26 ساعة في قائمة إكس"
+       }
+      },
+      {
+       "status": "Reported",
+       "tag": "New",
+       "s": "football",
+       "h": "الاتحاد الآسيوي: did its date cost Al-Nassr the match?",
+       "what": "Pundit تركي الغامدي says on الإخبارية that Al-Nassr paid for an unfair decision: the match fell in the middle of a crowded run of games. It should have been played on 26 October, but Al-Wasl’s party didn’t reach Riyadh in time, and the federation moved it to yesterday.",
+       "heat": "الاتحاد الآسيوي: 20 hours on the X list",
+       "x": {
         "n": "Top posts on X",
-        "u": "https://x.com/search?q=%D8%A7%D9%84%D9%86%D8%B5%D8%B1%20%D8%A7%D9%84%D9%88%D8%B5%D9%84%20%D8%A7%D9%84%D9%86%D8%AC%D8%A7%D8%B1%20since%3A2026-12-26&f=top"
+        "u": "https://x.com/search?q=%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF%20%D8%A7%D9%84%D8%A2%D8%B3%D9%8A%D9%88%D9%8A%20%D8%A7%D9%84%D9%86%D8%B5%D8%B1%20%D8%A7%D9%84%D9%88%D8%B5%D9%84%20since%3A2026-12-26&f=top"
+       },
+       "sources": [
+        {
+         "n": "Slaati",
+         "u": "https://slaati.com/2026/12/28/p2889292.html/"
+        },
+        {
+         "n": "Sabq, on the new date",
+         "u": "https://sabq.org/article/izopvu0"
+        }
+       ],
+       "ar": {
+        "h": "الاتحاد الآسيوي: هل كلّف موعده النصر المباراة؟",
+        "what": "يقول الناقد تركي الغامدي على «الإخبارية» إن النصر دفع ثمن قرار مجحف: جاءت المباراة وسط ضغط المباريات. كانت مقررة في 26 أكتوبر، لكن بعثة الوصل لم تصل إلى الرياض في الوقت المحدد، فنقلها الاتحاد إلى أمس.",
+        "heat": "الاتحاد الآسيوي: 20 ساعة في قائمة إكس"
        }
       },
       {
@@ -408,6 +554,12 @@
        "x": {
         "n": "Top posts on X",
         "u": "https://x.com/search?q=%D8%B3%D8%A7%D9%84%D9%85%20%D8%A7%D9%84%D8%AF%D9%88%D8%B3%D8%B1%D9%8A%20%D8%A7%D9%84%D9%87%D9%84%D8%A7%D9%84%20%D8%AA%D8%AC%D8%AF%D9%8A%D8%AF%20%D8%A7%D9%84%D8%B9%D9%82%D8%AF%20since%3A2026-12-26&f=top"
+       },
+       "ar": {
+        "h": "سالم الدوسري: الجماهير منقسمة على رحيله عن الهلال",
+        "what": "لا يزال الأمر عند تقرير الأحد بأن النادي لن يجدد عقده. ولم أجد كلمة من النادي نفسه.",
+        "say": "«متأخرة أربع سنين»، يقول أحدهم. ومشجع هلالي يتمنى ألا يكون الخبر صحيحًا، فكل لاعب يمر بهبوط. ويرى آخر أن الأفضل له أن يعتزل الآن، حتى لا يلقى مصير سلمان الفرج على دكة فريق آخر. ومشجع أهلاوي يريده من الآن.",
+        "heat": "34 تعليقًا"
        }
       },
       {
@@ -416,7 +568,7 @@
        "h": "أسامة المولد: I asked the club to stop my pay for the year I was banned",
        "what": "The former Al-Ittihad and national team defender talks about his doping ban on the Thmanyah show المحور. He says that it came from a weight-loss treatment under a doctor, and that the club paid him in full anyway.",
        "say": "Split again. A reader who says that he is a chemist calls the story impossible. Another jokes that the team drank a lot of tea before the big matches. Al-Ittihad fans answer that he was a rock in defence.",
-       "heat": "33 comments",
+       "heat": "34 comments",
        "sources": [
         {
          "n": "Al-Marsd, with the video",
@@ -427,6 +579,12 @@
        "x": {
         "n": "Top posts on X",
         "u": "https://x.com/search?q=%D8%A3%D8%B3%D8%A7%D9%85%D8%A9%20%D8%A7%D9%84%D9%85%D9%88%D9%84%D8%AF%20%D8%A7%D9%84%D9%85%D9%86%D8%B4%D8%B7%D8%A7%D8%AA%20%D8%A7%D9%84%D9%85%D8%AD%D9%88%D8%B1%20since%3A2026-12-26&f=top"
+       },
+       "ar": {
+        "h": "أسامة المولد: طلبت من النادي وقف راتبي سنة إيقافي",
+        "what": "يتحدث مدافع الاتحاد والمنتخب السابق في برنامج «المحور» على ثمانية عن إيقافه بسبب المنشطات. ويقول إن السبب علاج لإنقاص الوزن بإشراف طبيب، وإن النادي دفع له راتبه كاملًا رغم ذلك.",
+        "say": "انقسام أيضًا. قارئ يقول إنه كيميائي يصف القصة بأنها مستحيلة. ويمزح آخر بأن الفريق كان يكثر من الشاي قبل المباريات الكبيرة. ويرد الاتحاديون: كان صخرة في الدفاع.",
+        "heat": "34 تعليقًا"
        }
       }
      ]
@@ -435,25 +593,30 @@
      "name": "Songs, shows and stories",
      "stories": [
       {
-       "status": "Confirmed",
+       "status": "Reported",
        "tag": "New",
-       "h": "Frank Ocean has a new song, and that is why he was all over X",
-       "what": "On Sunday he put a sad six-minute Christmas song on Instagram, his first new music in at least five years. It begins with a voicemail from the actress Taylor Russell. Yesterday this page couldn’t explain the trend.",
-       "heat": "14 hours on the X list",
+       "s": "shows",
+       "h": "كاظم الساهر stops his Beirut concert for a fan who stormed the stage",
+       "what": "The man got past the barriers at Congress Arena, and security jumped in. The singer asked them not to be rough, let him come closer and took a selfie with him. The night was sold out, and a second one was added. Al Hadath reports that he had left Beirut airport on foot, with his face covered.",
+       "heat": "On Google’s list of top searches in the Kingdom",
+       "x": {
+        "n": "Top posts on X",
+        "u": "https://x.com/search?q=%D9%83%D8%A7%D8%B8%D9%85%20%D8%A7%D9%84%D8%B3%D8%A7%D9%87%D8%B1%20%D8%A8%D9%8A%D8%B1%D9%88%D8%AA%20since%3A2026-12-26&f=top"
+       },
        "sources": [
         {
-         "n": "Pitchfork",
-         "u": "https://pitchfork.com/story/frank-ocean-debuts-new-song"
+         "n": "Okaz",
+         "u": "https://www.okaz.com.sa/culture/art/2283081"
         },
         {
-         "n": "The Fader",
-         "u": "https://www.thefader.com/2026/12/27/frank-ocean-releases-new-song-instagram"
+         "n": "Al Hadath on Telegram, on the airport",
+         "u": "https://t.me/alhadath/55228"
         }
        ],
-       "s": "shows",
-       "x": {
-        "n": "On X: @RollingStone",
-        "u": "https://x.com/RollingStone/status/2137167836736893164"
+       "ar": {
+        "h": "كاظم الساهر يوقف حفله في بيروت من أجل معجب اقتحم المسرح",
+        "what": "تجاوز الشاب الحواجز في كونغرس أرينا، فتدخل رجال الأمن. طلب منهم القيصر ألا يعنفوه، وسمح له بالاقتراب والتقط معه سيلفي. نفدت تذاكر الليلة وأضيفت ليلة ثانية. وذكرت «الحدث» أنه خرج من مطار بيروت سيرًا على الأقدام وملثمًا.",
+        "heat": "ضمن الأكثر بحثًا في جوجل بالمملكة"
        }
       },
       {
@@ -471,45 +634,37 @@
        "x": {
         "n": "Top posts on X",
         "u": "https://x.com/search?q=%D9%85%D8%AD%D9%85%D8%AF%20%D8%B9%D8%A8%D8%AF%D9%87%20%D9%8A%D8%A8%D9%83%D9%8A%20%D8%A3%D9%85%D8%B3%D9%8A%D8%A9%20%D8%AC%D8%AF%D8%A9%20%D8%A3%D8%B4%D9%88%D9%81%D9%83%20%D9%83%D9%84%20%D9%8A%D9%88%D9%85%20since%3A2026-12-26&f=top"
+       },
+       "ar": {
+        "h": "محمد عبده يبكي حين تغني طفلة إحدى أولى أغنياته",
+        "what": "حدث ذلك في جدة، في أمسية عن تاريخ الأغنية السعودية. غنت الطفلة «أشوفك كل يوم وأروح»، من بدايات مسيرة عمرها نحو 60 عامًا."
        }
       },
       {
-       "status": "Confirmed",
+       "status": "Reported",
        "tag": "Update",
-       "h": "جنات calls off her New Year’s Eve concert and answers to the musicians’ union today",
-       "what": "The Egyptian union wants to hear her about the old clip with أصالة that people read as an insult to محمد منير. She says that she never named anybody. Until the union decides, neither of them may sing in Egypt.",
+       "s": "shows",
+       "h": "أصالة deletes her apology, now that she can’t sing in Egypt",
+       "what": "The video in which she said sorry to the Egyptians is gone, and so is her written statement. The musicians’ union has stopped her and جنات over an old clip that people read as an insult to the late محمد منير. جنات has called off her New Year’s Eve concerts.",
+       "heat": "First on Google’s list of top searches in the Kingdom",
+       "x": {
+        "n": "Top posts on X",
+        "u": "https://x.com/search?q=%D8%A3%D8%B5%D8%A7%D9%84%D8%A9%20%D8%AA%D8%AD%D8%B0%D9%81%20%D8%A7%D8%B9%D8%AA%D8%B0%D8%A7%D8%B1%D9%87%D8%A7%20%D9%85%D8%AD%D9%85%D8%AF%20%D9%85%D9%86%D9%8A%D8%B1%20since%3A2026-12-26&f=top"
+       },
        "sources": [
         {
-         "n": "Asharq Al-Awsat, from جنات herself",
+         "n": "RT Arabic",
+         "u": "https://rtarabic.com/society/1868580-%D8%A3%D8%B5%D8%A7%D9%84%D8%A9-%D8%AA%D8%AD%D8%B0%D9%81-%D9%81%D9%8A%D8%AF%D9%8A%D9%88-%D8%A7%D8%B9%D8%AA%D8%B0%D8%A7%D8%B1%D9%87%D8%A7-%D9%84%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D9%8A%D9%86/"
+        },
+        {
+         "n": "Asharq Al-Awsat, on جنات",
          "u": "https://aawsat.com/node/5357457"
         }
        ],
-       "s": "shows",
-       "x": {
-        "n": "Top posts on X",
-        "u": "https://x.com/search?q=%D8%AC%D9%86%D8%A7%D8%AA%20%D9%86%D9%82%D8%A7%D8%A8%D8%A9%20%D8%A7%D9%84%D9%85%D9%87%D9%86%20%D8%A7%D9%84%D9%85%D9%88%D8%B3%D9%8A%D9%82%D9%8A%D8%A9%20%D8%AA%D8%AD%D9%82%D9%8A%D9%82%20since%3A2026-12-26&f=top"
-       }
-      },
-      {
-       "status": "Confirmed",
-       "tag": "New",
-       "h": "بن سمار wins the King Abdulaziz camel festival’s الشعل banner again",
-       "what": "His herd سمارات came first on Sunday, as in the past years. Sabq says that he has put tens of millions into keeping the title.",
-       "heat": "5 hours on the X list",
-       "sources": [
-        {
-         "n": "Sabq",
-         "u": "https://sabq.org/article/ex93g3e"
-        },
-        {
-         "n": "SPA, the list of winners",
-         "u": "https://www.spa.gov.sa/N2766097"
-        }
-       ],
-       "s": "talk",
-       "x": {
-        "n": "Top posts on X",
-        "u": "https://x.com/search?q=%D8%A7%D8%A8%D9%86%20%D8%B3%D9%85%D8%A7%D8%B1%20%D8%B3%D9%85%D8%A7%D8%B1%D8%A7%D8%AA%20%D8%A8%D9%8A%D8%B1%D9%82%20%D8%A7%D9%84%D9%85%D9%88%D8%AD%D8%AF%20%D8%A7%D9%84%D8%B4%D8%B9%D9%84%20since%3A2026-12-26&f=top"
+       "ar": {
+        "h": "أصالة تحذف اعتذارها بعد منعها من الغناء في مصر",
+        "what": "اختفى الفيديو الذي اعتذرت فيه للمصريين، ومعه بيانها المكتوب. وكانت نقابة الموسيقيين قد أوقفتها هي وجنات بسبب مقطع قديم رآه الناس إساءة إلى الراحل محمد منير. وألغت جنات حفليها ليلة رأس السنة.",
+        "heat": "الأولى في قائمة الأكثر بحثًا في جوجل بالمملكة"
        }
       }
      ]
@@ -517,36 +672,73 @@
    ],
    "trends": [
     {
-     "name": "محمد مران، سالم النجدي، شباب النصر",
-     "t": "Al-Nassr’s young and second-string players in the defeat by Al-Wasl: مران scored in added time, and النجدي was sent off after a second yellow card.",
-     "n": "AFC",
-     "u": "https://www.the-afc.com/ar/club/afc_champions_league_elite.html/news/md3-al-nassr-club-ksa-1-2-al-wasl-fc-uae-1",
-     "s": "football",
-     "x": {
-      "n": "Top posts on X",
-      "u": "https://x.com/search?q=%D9%85%D8%AD%D9%85%D8%AF%20%D9%85%D8%B1%D8%A7%D9%86%20%D8%B3%D8%A7%D9%84%D9%85%20%D8%A7%D9%84%D9%86%D8%AC%D8%AF%D9%8A%20%D8%A7%D9%84%D9%86%D8%B5%D8%B1%20since%3A2026-12-26&f=top"
-     }
-    },
-    {
-     "name": "كومان",
-     "t": "Kingsley Coman went off early in the same match, but the coach says that he isn’t injured.",
-     "n": "Okaz",
-     "u": "https://www.okaz.com.sa/sport/na/2283001",
-     "s": "football",
-     "x": {
-      "n": "Top posts on X",
-      "u": "https://x.com/search?q=%D9%83%D9%88%D9%85%D8%A7%D9%86%20%D8%A7%D9%84%D9%86%D8%B5%D8%B1%20%D8%A5%D8%B5%D8%A7%D8%A8%D8%A9%20%D8%A7%D9%84%D9%87%D9%84%D8%A7%D9%84%20since%3A2026-12-26&f=top"
-     }
-    },
-    {
      "name": "حمدي شكري",
-     "t": "The Yemeni army commander again: some Yemeni sites now mourn him, and an Aden paper says that the news of his death is false. I read only the headlines.",
-     "n": "GetDayTrends",
-     "u": "https://getdaytrends.com/saudi-arabia/",
+     "t": "A Yemeni army commander whose car was hit by a Houthi missile at the front. His office said last night that he is alive, but a Yemeni site now writes that he has died of his wounds. Nothing official settles it.",
      "s": "world",
      "x": {
       "n": "Top posts on X",
-      "u": "https://x.com/search?q=%D8%AD%D9%85%D8%AF%D9%8A%20%D8%B4%D9%83%D8%B1%D9%8A%20since%3A2026-12-26&f=top"
+      "u": "https://x.com/search?q=%D8%AD%D9%85%D8%AF%D9%8A%20%D8%B4%D9%83%D8%B1%D9%8A%20%D8%A7%D9%84%D8%B5%D8%A8%D9%8A%D8%AD%D9%8A%20since%3A2026-12-26&f=top"
+     },
+     "n": "Al-Mashhad Al-Yemeni",
+     "u": "https://www.almashhad.news/news/514969",
+     "ar": {
+      "t": "قائد في الجيش اليمني أصاب صاروخ حوثي سيارته في الجبهة. نفى مكتبه مقتله الليلة الماضية، لكن موقعًا يمنيًا يكتب الآن أنه توفي متأثرًا بجراحه. ولا يوجد ما يحسم الأمر رسميًا."
+     }
+    },
+    {
+     "name": "ياسين",
+     "t": "ياسين سلام, a young Tunisian, came on in the last minutes for Al-Nassr and made their only goal against Al-Wasl with a cross.",
+     "s": "football",
+     "x": {
+      "n": "Top posts on X",
+      "u": "https://x.com/search?q=%D9%8A%D8%A7%D8%B3%D9%8A%D9%86%20%D8%B3%D9%84%D8%A7%D9%85%20%D8%A7%D9%84%D9%86%D8%B5%D8%B1%20since%3A2026-12-26&f=top"
+     },
+     "n": "Erem News",
+     "u": "https://www.eremnews.com/sports/vzium5l",
+     "ar": {
+      "t": "ياسين سلام، تونسي شاب نزل في الدقائق الأخيرة مع النصر وصنع بعرضية هدفه الوحيد أمام الوصل."
+     }
+    },
+    {
+     "name": "سعد الناصر",
+     "t": "He has an ankle ligament injury, by a headline of Asharq Al-Awsat. I read only the headline.",
+     "s": "football",
+     "x": {
+      "n": "Top posts on X",
+      "u": "https://x.com/search?q=%D8%B3%D8%B9%D8%AF%20%D8%A7%D9%84%D9%86%D8%A7%D8%B5%D8%B1%20%D8%A7%D9%84%D9%86%D8%B5%D8%B1%20%D8%A5%D8%B5%D8%A7%D8%A8%D8%A9%20since%3A2026-12-26&f=top"
+     },
+     "n": "GetDayTrends",
+     "u": "https://getdaytrends.com/saudi-arabia/",
+     "ar": {
+      "t": "مصاب في أربطة الكاحل، بحسب عنوان في «الشرق الأوسط». لم أقرأ إلا العنوان."
+     }
+    },
+    {
+     "name": "دوناروما",
+     "t": "Manchester City’s keeper gave away another goal on Saturday, against Newcastle, and coach Maresca hints that he may drop him.",
+     "s": "football",
+     "x": {
+      "n": "On X: @Reuters",
+      "u": "https://x.com/Reuters/status/2136955248077873221"
+     },
+     "n": "Asharq Al-Awsat",
+     "u": "https://aawsat.com/node/5357285",
+     "ar": {
+      "t": "حارس مانشستر سيتي أهدى هدفًا جديدًا يوم السبت أمام نيوكاسل، ومدربه ماريسكا يلوّح باستبعاده."
+     }
+    },
+    {
+     "name": "السودان",
+     "t": "Sudan has declared Ethiopia an aggressor and called its ambassador home, and the UN Security Council holds an emergency meeting on their border today.",
+     "s": "world",
+     "x": {
+      "n": "On X: @aljazeera_now",
+      "u": "https://x.com/aljazeera_now/status/2137217289124745687"
+     },
+     "n": "Sky News Arabia",
+     "u": "https://www.skynewsarabia.com/middle-east/1914079-%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86-%D9%88%D8%A5%D8%AB%D9%8A%D9%88%D8%A8%D9%8A%D8%A7-%D8%A3%D9%85%D8%A7%D9%85-%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%A3%D9%85%D9%86-%D8%A7%D8%AA%D9%87%D8%A7%D9%85%D8%A7%D8%AA-%D9%88%D9%85%D8%AE%D8%A7%D9%88%D9%81-%D8%AA%D9%85%D8%AF%D8%AF-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8",
+     "ar": {
+      "t": "السودان أعلن إثيوبيا دولة معتدية واستدعى سفيره منها، ومجلس الأمن يعقد اليوم جلسة طارئة بشأن الحدود بينهما."
      }
     },
     {
@@ -558,6 +750,9 @@
      "x": {
       "n": "Top posts on X",
       "u": "https://x.com/search?q=%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82%20%D8%A7%D9%84%D8%B2%D9%8A%D8%AF%D9%8A%20%D9%83%D8%AA%D8%A7%D8%A6%D8%A8%20%D8%AD%D8%B2%D8%A8%20%D8%A7%D9%84%D9%84%D9%87%20since%3A2026-12-26&f=top"
+     },
+     "ar": {
+      "t": "أحزاب شيعية تهدئ الأجواء بين رئيس الوزراء وكتائب حزب الله، بعد يومين من التوتر والاشتباكات في بغداد."
      }
     },
     {
@@ -569,28 +764,9 @@
      "x": {
       "n": "Top posts on X",
       "u": "https://x.com/search?q=%D8%BA%D8%A7%D8%B2%D9%8A%20%D8%AD%D9%85%D8%AF%20%D9%86%D8%A7%D9%8A%D9%81%20%D8%A7%D9%84%D8%A3%D8%AD%D9%85%D8%B1%D9%8A%20%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9%20since%3A2026-12-26&f=top"
-     }
-    },
-    {
-     "name": "هندرسون، كريستال بالاس",
-     "t": "Crystal Palace keeper Dean Henderson made six saves in the 1-1 draw with Arsenal. Yesterday this page couldn’t explain his name.",
-     "n": "Asharq Al-Awsat",
-     "u": "https://aawsat.com/node/5357532",
-     "s": "football",
-     "x": {
-      "n": "Top posts on X",
-      "u": "https://x.com/search?q=%D9%87%D9%86%D8%AF%D8%B1%D8%B3%D9%88%D9%86%20%D9%83%D8%B1%D9%8A%D8%B3%D8%AA%D8%A7%D9%84%20%D8%A8%D8%A7%D9%84%D8%A7%D8%B3%20%D8%A3%D8%B1%D8%B3%D9%86%D8%A7%D9%84%20since%3A2026-12-26&f=top"
-     }
-    },
-    {
-     "name": "جواو بيدرو",
-     "t": "He scored all three goals in Chelsea’s 3-1 win at Coventry.",
-     "n": "Asharq Al-Awsat",
-     "u": "https://aawsat.com/node/5357461",
-     "s": "football",
-     "x": {
-      "n": "On X: @MobilePunch",
-      "u": "https://x.com/MobilePunch/status/2137222696106659874"
+     },
+     "ar": {
+      "t": "لا يزال الحديث عن مقابلة «العربية»: سُئل قيادي حماس عن هجمات الحوثيين فقال للمذيع إنه يبدو كأنه يتكلم العبرية، بحسب عنوان لـ«آي 24 نيوز». لم أقرأ إلا العنوان."
      }
     },
     {
@@ -602,17 +778,9 @@
      "x": {
       "n": "Top posts on X",
       "u": "https://x.com/search?q=%D8%A7%D9%84%D8%B2%D9%85%D8%A7%D9%84%D9%83%20%D8%A8%D9%8A%D8%B1%D8%A7%D9%85%D9%8A%D8%AF%D8%B2%20%D9%86%D8%A7%D8%B5%D8%B1%20%D9%85%D8%A7%D9%87%D8%B1%20since%3A2026-12-26&f=top"
-     }
-    },
-    {
-     "name": "السودان",
-     "t": "After the fighting near the border on Friday, Sudan’s security council has declared Ethiopia an aggressor.",
-     "n": "Akhbaar24",
-     "u": "https://www.akhbaar24.com/%D8%AF%D9%88%D9%84%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86-%D9%8A%D8%B5%D9%86%D9%81-%D8%A5%D8%AB%D9%8A%D9%88%D8%A8%D9%8A%D8%A7-%D8%AF%D9%88%D9%84%D8%A9-%D9%85%D8%B9%D8%AA%D8%AF%D9%8A%D8%A9-780345",
-     "s": "world",
-     "x": {
-      "n": "On X: @aljazeera_now",
-      "u": "https://x.com/aljazeera_now/status/2137217289124745687"
+     },
+     "ar": {
+      "t": "خسر 1-0 من بيراميدز الذي يتصدر الدوري المصري الآن بفارق عشر نقاط. وأضاع الزمالك ركلة جزاء أيضًا."
      }
     },
     {
@@ -624,17 +792,9 @@
      "x": {
       "n": "Top posts on X",
       "u": "https://x.com/search?q=%D9%85%D8%AD%D9%85%D8%AF%20%D8%A8%D9%86%20%D8%AE%D9%84%D9%81%20%D8%A7%D9%84%D8%BA%D8%A7%D9%85%D8%AF%D9%8A%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%B7%D9%8A%D8%A8%D8%A9%20since%3A2026-12-26&f=top"
-     }
-    },
-    {
-     "name": "رابح صقر",
-     "t": "His concert in Riyadh sold out and a second night was added, says an Al-Weeam headline.",
-     "n": "GetDayTrends",
-     "u": "https://getdaytrends.com/saudi-arabia/",
-     "s": "shows",
-     "x": {
-      "n": "Top posts on X",
-      "u": "https://x.com/search?q=%D8%B1%D8%A7%D8%A8%D8%AD%20%D8%B5%D9%82%D8%B1%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%20%D9%84%D9%8A%D9%84%D8%A9%20%D8%A5%D8%B6%D8%A7%D9%81%D9%8A%D8%A9%20since%3A2026-12-26&f=top"
+     },
+     "ar": {
+      "t": "الرئيس الجديد لجامعة طيبة في المدينة المنورة، بحسب عناوين «عكاظ» و«المدينة» و«مال»."
      }
     },
     {
@@ -646,10 +806,13 @@
      "x": {
       "n": "Top posts on X",
       "u": "https://x.com/search?q=%23%D9%A2%D9%A0%D9%A3%D9%A0_%D8%A8%D9%84%D8%A7_%D9%86%D9%82%D8%A7%D8%A889&f=top"
+     },
+     "ar": {
+      "t": "حملة منظمة ضد النقاب. يعود الوسم كل مرة برقم أعلى: كان 88 أمس، وهو الآن 89."
      }
     }
    ],
-   "skip": "Trending, but I couldn’t find out why: كرتون تمر، الشبكات العصبية، نعيم البكر، سعد حقوي، سارة إبراهيم، كرت الأنوثة، #ات_المنا. For سعد الناصر I found only an old story about his ankle. Left out: adverts, loan spam, greetings, and get-well tags for private people."
+   "skip": "Trending, but I couldn’t find out why: كرتون تمر، مشبب القحطاني، عوض القحطاني، نعيم البكر، الشبكات العصبية، هوم فايبر، #ات_المنا. Left out: adverts, greetings, and get-well tags for private people."
   },
   {
    "title": "Yours",
@@ -658,6 +821,79 @@
     {
      "name": "Motorsport",
      "stories": [
+      {
+       "status": "Confirmed",
+       "tag": "New",
+       "s": "motor",
+       "h": "The Dakar Rally starts on 9 January, and this time it isn’t in the Kingdom",
+       "what": "The organisers gave the details today: a start in Portugal, then 11 of the 12 stages in Morocco, and the finish in Marrakech on 23 January. The rally was meant to be here again, but in October it was moved because of the conflict in the region. 120 motorbike riders from 31 countries are entered.",
+       "next": "It is due back in the Kingdom in 2028, Asian Motorsport writes.",
+       "x": {
+        "n": "Top posts on X",
+        "u": "https://x.com/search?q=%D8%B1%D8%A7%D9%84%D9%8A%20%D8%AF%D8%A7%D9%83%D8%A7%D8%B1%202027%20%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8%20since%3A2026-12-26&f=top"
+       },
+       "sources": [
+        {
+         "n": "Asharq Al-Awsat",
+         "u": "https://aawsat.com/node/5357695"
+        },
+        {
+         "n": "Asian Motorsport",
+         "u": "https://asianmotorsport.com/dakar-2027-route-stages-portugal-morocco-asian-crews/"
+        }
+       ],
+       "ar": {
+        "h": "رالي داكار ينطلق في 9 يناير، وهذه المرة خارج المملكة",
+        "what": "أعلن المنظمون التفاصيل اليوم: الانطلاق من البرتغال، ثم 11 مرحلة من أصل 12 في المغرب، والختام في مراكش يوم 23 يناير. كان مقررًا أن يقام الرالي هنا مجددًا، لكنه نُقل في أكتوبر بسبب الصراع في المنطقة. ويشارك 120 دراجًا من 31 دولة.",
+        "next": "من المقرر أن يعود إلى المملكة في 2028، بحسب «آسيان موتورسبورت»."
+       }
+      },
+      {
+       "status": "Reported",
+       "tag": "New",
+       "s": "motor",
+       "h": "Toyota’s rally boss Latvala could go to prison over his taxes",
+       "what": "He risks three years and eight months, by the Spanish paper Marca. Finnish prosecutors say that he lived in Monaco on paper but spent long periods at home between 2014 and 2017, and owed about €3.7 million. He has already paid €4.5 million in tax and interest, and he denies that he meant to break the law.",
+       "x": {
+        "n": "Top posts on X",
+        "u": "https://x.com/search?q=Latvala%20Toyota%20tax%20prison%20since%3A2026-12-26&f=top"
+       },
+       "sources": [
+        {
+         "n": "Asharq Al-Awsat, quoting Marca",
+         "u": "https://aawsat.com/node/5357683"
+        }
+       ],
+       "ar": {
+        "h": "لاتفالا، مدير تويوتا في الراليات، مهدد بالسجن بسبب الضرائب",
+        "what": "مهدد بالسجن 3 سنوات و8 أشهر، بحسب صحيفة «ماركا» الإسبانية. ويقول الادعاء الفنلندي إن إقامته الرسمية كانت في موناكو، لكنه أمضى فترات طويلة في بلاده بين 2014 و2017، وعليه نحو 3.7 مليون يورو. وقد دفع بالفعل 4.5 مليون يورو ضرائبَ وفوائد، وينفي أنه تعمد مخالفة القانون."
+       }
+      },
+      {
+       "status": "Confirmed",
+       "tag": "New",
+       "s": "motor",
+       "h": "McLaren’s 2026 in numbers: three wins for Norris, and third place just missed",
+       "what": "Formula 1 published its look back today. Norris won in Hungary, at Zandvoort and in São Paulo, and he was faster than Piastri in 15 qualifyings. In China neither car could start. Autosport writes that getting the most out of the new engines mattered more than anything else, above all early in the season.",
+       "x": {
+        "n": "Top posts on X",
+        "u": "https://x.com/search?q=McLaren%20Norris%20Piastri%202026%20season%20since%3A2026-12-26&f=top"
+       },
+       "sources": [
+        {
+         "n": "Formula 1",
+         "u": "https://www.formula1.com/en/latest/article/end-of-year-report-mclarens-best-and-worst-moments-from-2026-and-driver-head-to-heads.5rZjxzWlMuLv4OW2GVcEtP"
+        },
+        {
+         "n": "Autosport",
+         "u": "https://www.autosport.com/f1/news/mclarens-roller-coaster-ride-in-f1-2026/10884086/"
+        }
+       ],
+       "ar": {
+        "h": "موسم ماكلارين 2026 بالأرقام: ثلاثة انتصارات لنوريس، والمركز الثالث ضاع بفارق ضئيل",
+        "what": "نشرت فورمولا 1 مراجعتها للموسم اليوم. فاز نوريس في المجر وزاندفورت وساو باولو، وتفوق على بياستري 15 مرة في التجارب التأهيلية. وفي الصين لم تستطع أي من السيارتين الانطلاق. وكتب «أوتوسبورت» أن حسن استغلال المحركات الجديدة كان أهم من أي شيء آخر، خصوصًا في بداية الموسم."
+       }
+      },
       {
        "status": "Reported",
        "tag": "New",
@@ -673,44 +909,10 @@
        "x": {
         "n": "Top posts on X",
         "u": "https://x.com/search?q=Aston%20Martin%20WEC%20budget%20cap%20Hypercar%20since%3A2026-12-26&f=top"
-       }
-      },
-      {
-       "status": "Reported",
-       "tag": "New",
-       "h": "Honda’s new MotoGP rider crashes on Christmas Eve and tests positive for alcohol",
-       "what": "Diogo Moreira damaged about six cars in Lleida in Spain, and nobody else was hurt, a local paper says. The level usually means a fine of €500. The Race hears that Honda is still gathering the facts.",
-       "sources": [
-        {
-         "n": "The Race",
-         "u": "https://www.the-race.com/motogp/moreira-charged-over-christmas-eve-drink-driving-incident/"
-        },
-        {
-         "n": "COPE on X",
-         "u": "https://x.com/COPE/status/2137183286627557528"
-        }
-       ],
-       "s": "motor",
-       "x": {
-        "n": "On X: @COPE",
-        "u": "https://x.com/COPE/status/2137183286627557528"
-       }
-      },
-      {
-       "status": "Reported",
-       "tag": "New",
-       "h": "Why Haas couldn’t trust its own two F1 cars this year",
-       "what": "The parts on the two cars didn’t behave the same, and finding out why meant going through production, checks and garage work, The Race explains. The team boss compares the cost to millions of development money. Haas still finished seventh.",
-       "sources": [
-        {
-         "n": "The Race",
-         "u": "https://www.the-race.com/formula-1/whats-really-behind-haass-multi-million-dollar-f1-problem/"
-        }
-       ],
-       "s": "motor",
-       "x": {
-        "n": "Top posts on X",
-        "u": "https://x.com/search?q=Haas%20F1%202026%20parts%20inconsistency%20Komatsu%20since%3A2026-12-26&f=top"
+       },
+       "ar": {
+        "h": "أستون مارتن: سقف الميزانية في بطولة التحمل قد يكلف أكثر مما يوفر",
+        "what": "قال مدير الفريق إيان جيمس لـ«أوتوسبورت» إن تطبيقه صعب مع هذا العدد من المصنّعين المختلفين. ويفضّل قواعد تجعل الإنفاق الكبير بلا فائدة. ولدى تويوتا وبورشه الشكوك نفسها في الخطة الخاصة بسيارات 2030."
        }
       }
      ]
@@ -741,27 +943,64 @@
        "x": {
         "n": "On X: @433",
         "u": "https://x.com/433/status/2137252021044658437"
+       },
+       "ar": {
+        "h": "راشفورد يسجل ليونايتد بعد 756 يومًا، ومدربه لا يريد التفريط به لبايرن",
+        "what": "فاز مانشستر يونايتد على نوتنغهام فورست 2-0 وخرج من منطقة الهبوط. ويصفه بوتشيتينو بأنه عنصر أساسي في الفريق. ويبحث بايرن عن بديل لهاري كين المصاب."
        }
       },
       {
-       "status": "Confirmed",
+       "status": "Reported",
        "tag": "New",
-       "h": "Arsenal drop two points at Crystal Palace, and City are only four behind",
-       "what": "Kai Havertz scored after 71 minutes, and Axel Disasi headed the equaliser nine minutes later. Arteta says that the team has to look at itself in the mirror.",
-       "sources": [
-        {
-         "n": "Asharq Al-Awsat",
-         "u": "https://aawsat.com/node/5357532"
-        },
-        {
-         "n": "Ajel, on Arteta",
-         "u": "https://ajel.sa/sports/cgjfo25rl"
-        }
-       ],
        "s": "football",
+       "h": "Inzaghi asks for Sassuolo’s Daryl Bakola, and Al-Hilal are still after Hakimi",
+       "what": "Al-Hilal are ready to pay €25 million plus extras for the young French midfielder, by press reports. Akhbaar24 writes that a new offer for PSG’s Achraf Hakimi is being prepared as well, after the huge one last summer. Hakimi himself has just performed umrah in his winter break.",
        "x": {
         "n": "Top posts on X",
-        "u": "https://x.com/search?q=Arsenal%20Crystal%20Palace%201-1%20since%3A2026-12-26&f=top"
+        "u": "https://x.com/search?q=%D8%A7%D9%84%D9%87%D9%84%D8%A7%D9%84%20%D8%A8%D8%A7%D9%83%D9%88%D9%84%D8%A7%20%D8%B3%D8%A7%D8%B3%D9%88%D9%84%D9%88%20%D8%AD%D9%83%D9%8A%D9%85%D9%8A%20since%3A2026-12-26&f=top"
+       },
+       "sources": [
+        {
+         "n": "Slaati",
+         "u": "https://slaati.com/2026/12/28/p2889322.html/"
+        },
+        {
+         "n": "Akhbaar24, on Hakimi",
+         "u": "https://www.akhbaar24.com/%D8%B3%D8%A8%D9%88%D8%B1%D8%AA-24/%D8%A7%D9%84%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9/%D8%A7%D9%84%D9%87%D9%84%D8%A7%D9%84-%D9%8A%D8%AC%D9%87%D8%B2-%D8%B9%D8%B1%D8%B6%D8%A7-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A7-%D9%84%D8%B6%D9%85-%D8%AD%D9%83%D9%8A%D9%85%D9%8A-%D9%85%D9%86-%D8%A8%D8%A7%D8%B1%D9%8A%D8%B3-%D8%B3%D8%A7%D9%86-%D8%AC%D9%8A%D8%B1%D9%85%D8%A7%D9%86-780391"
+        },
+        {
+         "n": "Akhbaar24, on the umrah",
+         "u": "https://www.akhbaar24.com/%D8%B3%D8%A8%D9%88%D8%B1%D8%AA-24/%D8%A7%D9%84%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D9%8A%D8%A9/%D8%A3%D8%B4%D8%B1%D9%81-%D8%AD%D9%83%D9%8A%D9%85%D9%8A-%D9%8A%D8%A4%D8%AF%D9%8A-%D9%85%D9%86%D8%A7%D8%B3%D9%83-%D8%A7%D9%84%D8%B9%D9%85%D8%B1%D8%A9-780402"
+        }
+       ],
+       "ar": {
+        "h": "إنزاغي يطلب باكولا لاعب ساسولو، والهلال لا يزال يلاحق حكيمي",
+        "what": "الهلال مستعد لدفع 25 مليون يورو مع المكافآت لضم لاعب الوسط الفرنسي الشاب داريل باكولا، بحسب تقارير صحفية. ويذكر «أخبار 24» أن عرضًا جديدًا يُجهَّز لأشرف حكيمي لاعب باريس سان جيرمان، بعد العرض الضخم في الصيف الماضي. أما حكيمي نفسه فأدى مناسك العمرة في إجازته الشتوية."
+       }
+      },
+      {
+       "status": "Reported",
+       "tag": "New",
+       "s": "football",
+       "h": "Al-Ittihad could lose Bergwijn for nothing, and Besiktas are close to Hadj Moussa",
+       "what": "From January the Dutch winger is free to talk to other clubs, and the two sides don’t agree on the money for a new contract. Anis Hadj Moussa, whom the fans have been asking for on X for days, has agreed his own terms with Besiktas, Akhbaar24 reports.",
+       "x": {
+        "n": "Top posts on X",
+        "u": "https://x.com/search?q=%23SignAnisToIttihad&f=top"
+       },
+       "sources": [
+        {
+         "n": "Akhbaar24, on Bergwijn",
+         "u": "https://www.akhbaar24.com/%D8%B3%D8%A8%D9%88%D8%B1%D8%AA-24/%D8%A7%D9%84%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9/%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF-%D9%8A%D9%88%D8%A7%D8%AC%D9%87-%D8%AE%D8%B7%D8%B1-%D8%B1%D8%AD%D9%8A%D9%84-%D8%A8%D9%8A%D8%B1%D8%AC%D9%88%D9%8A%D9%86-%D9%85%D8%AC%D8%A7%D9%86%D8%A7-%D9%81%D9%8A-%D9%8A%D9%86%D8%A7%D9%8A%D8%B1-780392"
+        },
+        {
+         "n": "Akhbaar24, on Hadj Moussa",
+         "u": "https://www.akhbaar24.com/%D8%B3%D8%A8%D9%88%D8%B1%D8%AA-24/%D8%A7%D9%84%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9/%D8%A8%D8%B4%D9%83%D8%AA%D8%A7%D8%B4-%D9%8A%D9%82%D8%AA%D8%B1%D8%A8-%D9%85%D9%86-%D8%AD%D8%B3%D9%85-%D8%B5%D9%81%D9%82%D8%A9-%D8%A3%D9%86%D9%8A%D8%B3-%D8%AD%D8%A7%D8%AC-%D9%85%D9%88%D8%B3%D9%89-780401"
+        }
+       ],
+       "ar": {
+        "h": "الاتحاد مهدد بخسارة بيرجوين مجانًا، وبشكتاش يقترب من حاج موسى",
+        "what": "يدخل الجناح الهولندي الفترة الحرة في يناير، والطرفان مختلفان على المال في العقد الجديد. أما أنيس حاج موسى، الذي يطالب به الجمهور على إكس منذ أيام، فاتفق مع بشكتاش على بنوده الشخصية، بحسب «أخبار 24»."
        }
       },
       {
@@ -783,23 +1022,10 @@
        "x": {
         "n": "On X: @ariyadhiah",
         "u": "https://x.com/ariyadhiah/status/2137186597707624470"
-       }
-      },
-      {
-       "status": "Reported",
-       "tag": "New",
-       "h": "Al-Ettifaq want تمبكتي، العقيدي، بوشل and الهمامي, all of them for free",
-       "what": "Their contracts end in the summer, so in a few days they can sign elsewhere without asking their clubs. Arriyadiyah’s sources say that Al-Ettifaq is betting on one thing: with 16 foreigners allowed per club from 2028-29, Saudi players will look for minutes.",
-       "sources": [
-        {
-         "n": "Arriyadiyah",
-         "u": "https://arriyadiyah.com/908016"
-        }
-       ],
-       "s": "football",
-       "x": {
-        "n": "Top posts on X",
-        "u": "https://x.com/search?q=%D8%A7%D9%84%D8%A7%D8%AA%D9%81%D8%A7%D9%82%20%D8%AA%D9%85%D8%A8%D9%83%D8%AA%D9%8A%20%D8%A7%D9%84%D8%B9%D9%82%D9%8A%D8%AF%D9%8A%20%D8%A8%D9%88%D8%B4%D9%84%20%D8%A7%D9%84%D9%87%D9%85%D8%A7%D9%85%D9%8A%20since%3A2026-12-26&f=top"
+       },
+       "ar": {
+        "h": "«الدرة» قد يعود في مارس بمباراة الهلال والشباب",
+        "what": "ستكون أول مباراة على استاد الملك فهد في الرياض منذ ديسمبر 2023. والخطة أن يُسمح في البداية بحضور 30% فقط من الجمهور، بحسب مصدر «الرياضية»."
        }
       },
       {
@@ -821,6 +1047,10 @@
        "x": {
         "n": "Top posts on X",
         "u": "https://x.com/search?q=%D9%83%D9%88%D9%81%D8%A7%D9%83%D8%B3%20%D8%AD%D9%83%D9%85%20%D8%AF%D9%8A%D8%B1%D8%A8%D9%8A%20%D8%A7%D9%84%D9%86%D8%B5%D8%B1%20%D8%A7%D9%84%D9%87%D9%84%D8%A7%D9%84%20since%3A2026-12-26&f=top"
+       },
+       "ar": {
+        "h": "حكم مونديالي من رومانيا مرشح لديربي الرياض يوم الجمعة",
+        "what": "تسمي مصادر «الشرق الأوسط» إستفان كوفاكس لمباراة النصر والهلال. وعاد الهلال إلى التدريبات، ولا يزال بلا مدربه إنزاغي الذي استؤصلت زائدته الدودية يوم السبت."
        }
       }
      ]
@@ -832,7 +1062,7 @@
        "status": "Confirmed",
        "tag": "New",
        "h": "The Kingdom’s trade surplus jumps to SAR 55.5 billion in October",
-       "what": "That is 160% more than a year before and the best month in seven. Exports rose by 28.9% to SAR 134 billion, and imports were SAR 79 billion.",
+       "what": "That is 160% more than a year before and the best month in seven. Exports rose by 28.9% to SAR 134 billion, and imports were SAR 79 billion. Oman bought the most, for SAR 18.8 billion, ahead of the Emirates and China.",
        "sources": [
         {
          "n": "Argaam",
@@ -841,50 +1071,49 @@
         {
          "n": "Economist Abdulrahman Mira on X",
          "u": "https://x.com/Abodmira/status/2137113436249108936"
+        },
+        {
+         "n": "Al-Jazirah, statistics authority",
+         "u": "https://www.al-jazirahonline.com/2026/12/28/560973/"
         }
        ],
        "s": "money",
        "x": {
         "n": "On X: @Abodmira",
         "u": "https://x.com/Abodmira/status/2137113436249108936"
+       },
+       "ar": {
+        "h": "فائض المملكة التجاري يقفز إلى 55.5 مليار ريال في أكتوبر",
+        "what": "هذا أعلى بـ160% من العام السابق، وأفضل شهر منذ سبعة أشهر. ارتفعت الصادرات 28.9% إلى 134 مليار ريال، وبلغت الواردات 79 مليار ريال. وكانت عُمان أكبر المشترين بـ18.8 مليار ريال، قبل الإمارات والصين."
        }
       },
       {
        "status": "Confirmed",
        "tag": "New",
-       "h": "MBC and seven others on Tadawul touch their lowest price ever this morning",
-       "what": "MBC Group fell to SAR 14.46, 56% under its first close, by Argaam’s count at 10:49 am. Nayifat is down 73% since it was listed, and Saudi German Health 70%.",
-       "sources": [
-        {
-         "n": "Argaam",
-         "u": "https://www.argaam.com/ar/article/articledetail/id/1963982"
-        }
-       ],
        "s": "money",
+       "h": "Tadawul had its quietest day in 16 years on Sunday, and today it slips again to 9,749",
+       "what": "On Sunday shares worth only SAR 1.4 billion changed hands, the least since August 2010. Today it was SAR 1.9 billion, and the index closed 0.2% lower. Experts see weak buying behind it, not a rush to sell.",
        "x": {
         "n": "Top posts on X",
-        "u": "https://x.com/search?q=%D8%A5%D9%85%20%D8%A8%D9%8A%20%D8%B3%D9%8A%20%D8%A7%D9%84%D9%86%D8%A7%D9%8A%D9%81%D8%A7%D8%AA%20%D8%A3%D8%AF%D9%86%D9%89%20%D8%B3%D8%B9%D8%B1%20%D9%85%D9%86%D8%B0%20%D8%A7%D9%84%D8%A5%D8%AF%D8%B1%D8%A7%D8%AC%20since%3A2026-12-26&f=top"
-       }
-      },
-      {
-       "status": "Confirmed",
-       "tag": "New",
-       "h": "Riyadh and Damascus put 26 farm and food projects on the table",
-       "what": "Al-Eqtisadiah puts them at SAR 4 billion. The Saudi company SALIC will also look at investing in Syrian farming and supply chains.",
+        "u": "https://x.com/search?q=%D8%AA%D8%A7%D8%B3%D9%8A%20%D8%A3%D8%AF%D9%86%D9%89%20%D8%B3%D9%8A%D9%88%D9%84%D8%A9%20since%3A2026-12-26&f=top"
+       },
        "sources": [
         {
-         "n": "Okaz",
-         "u": "https://www.okaz.com.sa/economy/na/2282970"
+         "n": "Maaal",
+         "u": "https://maaal.com/news/details/%D8%A8%D8%B3%D9%8A%D9%88%D9%84%D8%A9-1-9-%D9%85%D9%84%D9%8A%D8%A7%D8%B1-%D8%AA%D8%A7%D8%B3%D9%8A-%D9%8A%D8%BA%D9%84%D9%82-%D8%B9%D9%84%D9%89-%D8%A7%D9%86%D8%AE%D9%81%D8%A7%D8%B6-0-2-%D9%88%D9%86%D9%85%D9%88-%D9%8A%D8%AA%D8%B1%D8%A7%D8%AC%D8%B9-0-8/"
         },
         {
-         "n": "Al-Eqtisadiah on X",
-         "u": "https://x.com/aleqtisadiah/status/2137308685307146260"
+         "n": "Argaam, on Sunday’s trading",
+         "u": "https://www.argaam.com/ar/article/articledetail/id/1963920"
+        },
+        {
+         "n": "Mubasher",
+         "u": "https://www.mubasher.info/news/21595127/%D9%85%D8%A4%D8%B4%D8%B1-%D8%AA%D8%A7%D8%B3%D9%8A-%D9%8A%D8%AA%D8%B1%D8%A7%D8%AC%D8%B9-0-66-%D9%88%D8%B3%D8%B7-%D8%B3%D9%8A%D9%88%D9%84%D8%A9-%D8%A8%D9%84%D8%BA%D8%AA-1-4-%D9%85%D9%84%D9%8A%D8%A7%D8%B1-%D8%B1%D9%8A%D8%A7%D9%84"
         }
        ],
-       "s": "money",
-       "x": {
-        "n": "On X: @aleqtisadiah",
-        "u": "https://x.com/aleqtisadiah/status/2137308685307146260"
+       "ar": {
+        "h": "السوق السعودية سجلت الأحد أهدأ يوم لها منذ 16 عامًا، وتتراجع اليوم مجددًا إلى 9,749 نقطة",
+        "what": "بلغت قيمة الأسهم المتداولة يوم الأحد 1.4 مليار ريال فقط، وهي الأدنى منذ أغسطس 2010. وبلغت اليوم 1.9 مليار ريال، وأغلق المؤشر منخفضًا 0.2%. ويرجع خبراء ذلك إلى ضعف الشراء، لا إلى موجة بيع واسعة."
        }
       }
      ]
@@ -894,25 +1123,101 @@
  ],
  "also": [
   {
-   "t": "Dust and poor visibility in Riyadh city and much of the region until 6 pm today, the weather centre warns.",
-   "n": "Ajel",
-   "u": "https://ajel.sa/local/0yhz611r0",
-   "ksa": true,
+   "t": "The coalition denies that it hit the Republican Palace in Sanaa",
    "s": "saudi",
+   "ksa": true,
    "x": {
-    "n": "Top posts on X",
-    "u": "https://x.com/search?q=%D8%A3%D8%AA%D8%B1%D8%A8%D8%A9%20%D9%85%D8%AB%D8%A7%D8%B1%D8%A9%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%20%D8%A7%D9%84%D8%A3%D8%B1%D8%B5%D8%A7%D8%AF%20since%3A2026-12-26&f=top"
+    "n": "On X: @Kuna_int",
+    "u": "https://x.com/Kuna_int/status/2137384799291523206"
+   },
+   "n": "Asharq Al-Awsat, coalition statement",
+   "u": "https://aawsat.com/node/5357615",
+   "ar": {
+    "t": "التحالف ينفي استهداف القصر الجمهوري في صنعاء."
    }
   },
   {
-   "t": "Thunderstorms with hail are forecast today for parts of Makkah, Madinah, Tabuk, Hail, Qassim, Al-Jouf, the Northern Borders and the north of the Riyadh and Eastern regions.",
-   "n": "Al-Jazirah",
-   "u": "https://www.al-jazirahonline.com/2026/12/28/560941/",
-   "ksa": true,
+   "t": "Two lawyers are struck off, one of them for what he said on social media",
    "s": "saudi",
+   "ksa": true,
+   "x": {
+    "n": "On X: @ajlnews",
+    "u": "https://x.com/ajlnews/status/2137289067024810082"
+   },
+   "n": "Okaz",
+   "u": "https://www.okaz.com.sa/local/na/2283002",
+   "ar": {
+    "t": "شطب محاميين من المهنة، أحدهما بسبب ما قاله على مواقع التواصل."
+   }
+  },
+  {
+   "t": "Visitors who stay on after their visa ends risk a fine of up to SAR 50,000, six months in prison and deportation, the interior ministry warns.",
+   "s": "saudi",
+   "ksa": true,
+   "x": {
+    "n": "On X: @MOISaudiArabia",
+    "u": "https://x.com/MOISaudiArabia/status/2137518939731034250"
+   },
+   "n": "Ajel",
+   "u": "https://ajel.sa/local/bxpy7dvaq",
+   "ar": {
+    "t": "الداخلية تحذر: من يتأخر عن المغادرة بعد انتهاء تأشيرته يواجه غرامة تصل إلى 50,000 ريال والسجن 6 أشهر والترحيل."
+   }
+  },
+  {
+   "t": "January should be wetter than normal in most of the Riyadh region, Asir and Al-Baha and in parts of the other regions, and warmer too, says the weather centre’s new outlook.",
+   "s": "saudi",
+   "ksa": true,
    "x": {
     "n": "Top posts on X",
-    "u": "https://x.com/search?q=%D8%A7%D9%84%D8%A3%D8%B1%D8%B5%D8%A7%D8%AF%20%D8%A3%D9%85%D8%B7%D8%A7%D8%B1%20%D8%B1%D8%B9%D8%AF%D9%8A%D8%A9%20%D8%A8%D8%B1%D8%AF%20%D8%A7%D9%84%D9%82%D8%B5%D9%8A%D9%85%20%D8%AD%D8%A7%D8%A6%D9%84%20since%3A2026-12-26&f=top"
+    "u": "https://x.com/search?q=%D8%A7%D9%84%D8%A3%D8%B1%D8%B5%D8%A7%D8%AF%20%D8%A3%D9%85%D8%B7%D8%A7%D8%B1%20%D8%A3%D8%B9%D9%84%D9%89%20%D9%85%D9%86%20%D8%A7%D9%84%D9%85%D8%B9%D8%AF%D9%84%20%D9%8A%D9%86%D8%A7%D9%8A%D8%B1%20since%3A2026-12-26&f=top"
+   },
+   "n": "Sabq",
+   "u": "https://sabq.org/article/nopj2n2",
+   "ar": {
+    "t": "توقعات الأرصاد الجديدة: أمطار يناير أعلى من المعدل على معظم منطقة الرياض وعسير والباحة وأجزاء من بقية المناطق، مع أجواء أدفأ من المعتاد."
+   }
+  },
+  {
+   "t": "The results of the land swaps in Riyadh’s التوازن العقاري programme came out this afternoon, for people in its second year. They can look them up on its platform.",
+   "s": "saudi",
+   "ksa": true,
+   "x": {
+    "n": "Top posts on X",
+    "u": "https://x.com/search?q=%D8%A7%D9%84%D8%AA%D9%88%D8%A7%D8%B2%D9%86%20%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1%D9%8A%20%D8%A7%D8%B3%D8%AA%D8%A8%D8%AF%D8%A7%D9%84%20%D8%A7%D9%84%D8%A3%D8%B1%D8%A7%D8%B6%D9%8A%20since%3A2026-12-26&f=top"
+   },
+   "n": "Akhbaar24",
+   "u": "https://www.akhbaar24.com/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A5%D8%B9%D9%84%D8%A7%D9%86-%D9%86%D8%AA%D8%A7%D8%A6%D8%AC-%D8%A7%D8%B3%D8%AA%D8%A8%D8%AF%D8%A7%D9%84-%D8%A3%D8%B1%D8%A7%D8%B6%D9%8A-%D8%A7%D9%84%D8%B3%D9%86%D8%A9-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A%D8%A9-%D9%85%D9%86-%D8%A7%D9%84%D8%AA%D9%88%D8%A7%D8%B2%D9%86-%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1%D9%8A-780382",
+   "ar": {
+    "t": "صدرت عصر اليوم نتائج استبدال الأراضي في برنامج التوازن العقاري بالرياض لمستفيدي السنة الثانية، ويمكن الاستعلام عنها عبر المنصة."
+   }
+  },
+  {
+   "t": "99,700 families got their first home in the Kingdom in 2026, says the housing ministry’s spokesman.",
+   "s": "saudi",
+   "ksa": true,
+   "x": {
+    "n": "On X: @AZK_SA",
+    "u": "https://x.com/AZK_SA/status/2137312158857728483"
+   },
+   "n": "@AZK_SA on X, with the CNBC Arabia interview",
+   "u": "https://x.com/AZK_SA/status/2137312158857728483",
+   "ar": {
+    "t": "المتحدث باسم وزارة الإسكان: 99,700 أسرة حصلت على مسكنها الأول في 2026."
+   }
+  },
+  {
+   "t": "Compulsory health insurance pays for four vaccines for adults: flu, pneumococcus, tetanus with diphtheria, and whooping cough.",
+   "s": "saudi",
+   "ksa": true,
+   "x": {
+    "n": "Top posts on X",
+    "u": "https://x.com/search?q=%D8%A7%D9%84%D8%B6%D9%85%D8%A7%D9%86%20%D8%A7%D9%84%D8%B5%D8%AD%D9%8A%20%D9%84%D9%82%D8%A7%D8%AD%D8%A7%D8%AA%20%D8%A7%D9%84%D8%A8%D8%A7%D9%84%D8%BA%D9%8A%D9%86%20since%3A2026-12-26&f=top"
+   },
+   "n": "Ajel",
+   "u": "https://ajel.sa/local/l3bjsexdf",
+   "ar": {
+    "t": "التأمين الصحي الإلزامي يغطي 4 لقاحات للبالغين: الإنفلونزا الموسمية، والمكورات الرئوية، والتيتانوس والدفتيريا، والسعال الديكي."
    }
   },
   {
@@ -924,6 +1229,9 @@
    "x": {
     "n": "Top posts on X",
     "u": "https://x.com/search?q=%D8%A3%D9%85%D8%B1%20%D9%85%D9%84%D9%83%D9%8A%20%D8%A7%D9%84%D9%85%D8%AD%D9%83%D9%85%D8%A9%20%D8%A7%D9%84%D8%A5%D8%AF%D8%A7%D8%B1%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%8A%D8%A7%20%D8%AE%D9%85%D8%B3%D8%A9%20%D8%A3%D8%B9%D8%B6%D8%A7%D8%A1%20since%3A2026-12-26&f=top"
+   },
+   "ar": {
+    "t": "أمر ملكي بتسمية 5 أعضاء في المحكمة الإدارية العليا."
    }
   },
   {
@@ -935,6 +1243,23 @@
    "x": {
     "n": "On X: @SaudiNews50",
     "u": "https://x.com/SaudiNews50/status/2137209637464125535"
+   },
+   "ar": {
+    "t": "نائب أمير الرياض يؤدي صلاة الميت على المصرية والسورية اللتين قُتلتا بشظايا الصاروخ يوم السبت."
+   }
+  },
+  {
+   "t": "Humain Chat gives the fastest answers of all AI services in the Kingdom, in 533 milliseconds, by the communications authority’s measurements.",
+   "s": "saudi",
+   "ksa": true,
+   "x": {
+    "n": "Top posts on X",
+    "u": "https://x.com/search?q=%D9%87%D9%8A%D9%88%D9%85%D8%A7%D9%8A%D9%86%20%D8%B4%D8%A7%D8%AA%20%D9%87%D9%8A%D8%A6%D8%A9%20%D8%A7%D9%84%D8%A7%D8%AA%D8%B5%D8%A7%D9%84%D8%A7%D8%AA%20since%3A2026-12-26&f=top"
+   },
+   "n": "Asharq Al-Awsat",
+   "u": "https://aawsat.com/node/5357671",
+   "ar": {
+    "t": "«هيوماين شات» الأسرع استجابة بين خدمات الذكاء الاصطناعي في المملكة، بزمن 533 مللي ثانية، وفق قياس هيئة الاتصالات."
    }
   },
   {
@@ -946,6 +1271,9 @@
    "x": {
     "n": "Top posts on X",
     "u": "https://x.com/search?q=%D9%86%D8%B8%D8%A7%D9%85%20%D8%A7%D9%84%D9%88%D8%B2%D9%86%20%D8%B9%D8%A7%D9%84%D9%8A%20%D8%A7%D9%84%D8%B3%D8%B1%D8%B9%D8%A9%20%D9%84%D9%84%D8%B4%D8%A7%D8%AD%D9%86%D8%A7%D8%AA%20%D8%A7%D9%84%D8%B7%D8%A7%D8%A6%D9%81%20since%3A2026-12-26&f=top"
+   },
+   "ar": {
+    "t": "الطائف تبدأ وزن الشاحنات وهي تسير على الطريق بسرعة تصل إلى 120 كم/س، فلا تحتاج إلى التوقف عند محطة الوزن."
    }
   },
   {
@@ -957,61 +1285,9 @@
    "x": {
     "n": "On X: @AsharqNewsKSA",
     "u": "https://x.com/AsharqNewsKSA/status/2137205690082951527"
-   }
-  },
-  {
-   "t": "Animals can be vaccinated against rabies at 36 clinics in all 13 regions, says the centre وقاء.",
-   "n": "Okaz",
-   "u": "https://www.okaz.com.sa/local/na/2282898",
-   "ksa": true,
-   "s": "saudi",
-   "x": {
-    "n": "Top posts on X",
-    "u": "https://x.com/search?q=%D9%88%D9%82%D8%A7%D8%A1%2036%20%D8%B9%D9%8A%D8%A7%D8%AF%D8%A9%20%D8%A7%D9%84%D8%B3%D8%B9%D8%A7%D8%B1%20%D8%AA%D8%AD%D8%B5%D9%8A%D9%86%20since%3A2026-12-26&f=top"
-   }
-  },
-  {
-   "t": "Small and medium-sized companies in the Kingdom took in SAR 1.85 trillion in 2025, 7.3% more than the year before.",
-   "n": "Al-Eqtisadiah",
-   "u": "https://www.aleqt.com/%D8%AA%D9%82%D8%A7%D8%B1%D9%8A%D8%B1-%D9%88%D8%AA%D8%AD%D9%84%D9%8A%D9%84%D8%A7%D8%AA/185-%D8%AA%D8%B1%D9%8A%D9%84%D9%8A%D9%88%D9%86-%D8%B1%D9%8A%D8%A7%D9%84-%D8%A5%D9%8A%D8%B1%D8%A7%D8%AF%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D9%86%D8%B4%D8%A2%D8%AA-%D8%A7%D9%84%D8%B5%D8%BA%D9%8A%D8%B1%D8%A9-%D9%88%D8%A7%D9%84%D9%85%D8%AA%D9%88%D8%B3%D8%B7%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D8%AE%D9%84%D8%A7%D9%84-2025-%D8%A8%D9%86%D9%85%D9%88-73-3000185",
-   "ksa": true,
-   "s": "money",
-   "x": {
-    "n": "Top posts on X",
-    "u": "https://x.com/search?q=1.85%20%D8%AA%D8%B1%D9%8A%D9%84%D9%8A%D9%88%D9%86%20%D8%A5%D9%8A%D8%B1%D8%A7%D8%AF%D8%A7%D8%AA%20%D8%A7%D9%84%D9%85%D9%86%D8%B4%D8%A2%D8%AA%20%D8%A7%D9%84%D8%B5%D8%BA%D9%8A%D8%B1%D8%A9%20%D9%88%D8%A7%D9%84%D9%85%D8%AA%D9%88%D8%B3%D8%B7%D8%A9%20since%3A2026-12-26&f=top"
-   }
-  },
-  {
-   "t": "Olayan moved 20% of Saudi Awwal Bank’s shares from one of its companies to another, and the owners stay the same.",
-   "n": "Argaam",
-   "u": "https://www.argaam.com/ar/article/articledetail/id/1963856",
-   "ksa": true,
-   "s": "money",
-   "x": {
-    "n": "Top posts on X",
-    "u": "https://x.com/search?q=%D8%A7%D9%84%D8%A8%D9%86%D9%83%20%D8%A7%D9%84%D8%A3%D9%88%D9%84%20%D8%A7%D9%84%D8%B9%D9%84%D9%8A%D8%A7%D9%86%20%D9%86%D9%82%D9%84%20%D8%A3%D8%B3%D9%87%D9%85%20since%3A2026-12-26&f=top"
-   }
-  },
-  {
-   "t": "The Kingdom’s man at the IMF, Mohammed Al-Rashed, now chairs the committee that checks the fund’s own work.",
-   "n": "Al-Eqtisadiah",
-   "u": "https://www.aleqt.com/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D8%AA%D8%AA%D8%B1%D8%A3%D8%B3-%D9%84%D8%AC%D9%86%D8%A9-%D8%A7%D9%84%D8%AA%D9%82%D9%8A%D9%8A%D9%85-%D9%81%D9%8A-%D8%B5%D9%86%D8%AF%D9%88%D9%82-%D8%A7%D9%84%D9%86%D9%82%D8%AF-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A-%D9%88%D8%AA%D9%88%D8%A7%D8%B5%D9%84-%D8%AA%D8%B9%D8%B2%D9%8A%D8%B2-%D8%AD%D8%B6%D9%88%D8%B1%D9%87%D8%A7-%D9%81%D9%8A-%D8%A7%D9%84%D9%85%D8%A4%D8%B3%D8%B3%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%8A%D8%A9-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A%D8%A9-3000162",
-   "ksa": true,
-   "s": "money",
-   "x": {
-    "n": "Top posts on X",
-    "u": "https://x.com/search?q=%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9%20%D8%AA%D8%AA%D8%B1%D8%A3%D8%B3%20%D9%84%D8%AC%D9%86%D8%A9%20%D8%A7%D9%84%D8%AA%D9%82%D9%8A%D9%8A%D9%85%20%D8%B5%D9%86%D8%AF%D9%88%D9%82%20%D8%A7%D9%84%D9%86%D9%82%D8%AF%20since%3A2026-12-26&f=top"
-   }
-  },
-  {
-   "t": "The communications ministry opens the Kingdom’s first programme to train working tech staff as AI engineers.",
-   "n": "Akhbaar24",
-   "u": "https://www.akhbaar24.com/%D8%AA%D9%82%D9%86%D9%8A%D8%A9/%D8%A5%D8%B7%D9%84%D8%A7%D9%82-%D8%A3%D9%88%D9%84-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D9%85%D9%86-%D9%86%D9%88%D8%B9%D9%87-%D8%A8%D8%A7%D9%84%D9%85%D9%85%D9%84%D9%83%D8%A9-%D9%84%D8%AA%D8%A3%D9%87%D9%8A%D9%84-%D9%85%D9%87%D9%86%D8%AF%D8%B3%D9%8A-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-780340",
-   "ksa": true,
-   "s": "saudi",
-   "x": {
-    "n": "Top posts on X",
-    "u": "https://x.com/search?q=%D9%85%D9%87%D9%86%D8%AF%D8%B3%D9%8A%20%D8%AA%D9%86%D9%81%D9%8A%D8%B0%20%D8%AD%D9%84%D9%88%D9%84%20%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1%20%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A%20%D8%A7%D9%84%D8%A3%D9%83%D8%A7%D8%AF%D9%8A%D9%85%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B1%D9%82%D9%85%D9%8A%D8%A9%20since%3A2026-12-26&f=top"
+   },
+   "ar": {
+    "t": "المملكة وعُمان تتفقان على إنشاء لجنة مشتركة للنقل والخدمات اللوجستية."
    }
   },
   {
@@ -1023,17 +1299,9 @@
    "x": {
     "n": "Top posts on X",
     "u": "https://x.com/search?q=%D9%85%D9%87%D8%B1%D8%AC%D8%A7%D9%86%20%D8%AA%D9%85%D9%88%D8%B1%20%D8%A7%D9%84%D8%A3%D8%AD%D8%B3%D8%A7%D8%A1%20%D8%AC%D8%B0%D9%88%D8%B1%D9%86%D8%A7%20%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9%20since%3A2026-12-26&f=top"
-   }
-  },
-  {
-   "t": "A Saudi-Italian study draws up 62 steps to bring درب زبيدة back to life, the old Hajj road from Kufa to Makkah.",
-   "n": "Okaz",
-   "u": "https://www.okaz.com.sa/local/na/2282987",
-   "ksa": true,
-   "s": "saudi",
-   "x": {
-    "n": "Top posts on X",
-    "u": "https://x.com/search?q=%D8%AF%D8%B1%D8%A8%20%D8%B2%D8%A8%D9%8A%D8%AF%D8%A9%20%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9%20%D8%A5%D9%8A%D8%B7%D8%A7%D9%84%D9%8A%D8%A9%20since%3A2026-12-26&f=top"
+   },
+   "ar": {
+    "t": "انطلاق النسخة 12 من مهرجان تمور الأحساء، بمطاعم ومقاهٍ وعروض في قرية النخيل."
    }
   },
   {
@@ -1045,6 +1313,49 @@
    "x": {
     "n": "Top posts on X",
     "u": "https://x.com/search?q=%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D9%84%D9%87%20%D8%A7%D9%84%D9%85%D8%B7%D9%84%D9%82%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%85%D8%A7%D8%B9%20%D9%84%D9%84%D9%82%D8%B1%D8%A2%D9%86%20%D8%A3%D8%AC%D8%B1%20since%3A2026-12-26&f=top"
+   },
+   "ar": {
+    "t": "الشيخ عبدالله المطلق: من ضعف بصره عن قراءة القرآن واستمع إليه يُرجى له أجر القارئ كاملًا."
+   }
+  },
+  {
+   "t": "Small and medium-sized companies in the Kingdom took in SAR 1.85 trillion in 2025, 7.3% more than the year before.",
+   "n": "Al-Eqtisadiah",
+   "u": "https://www.aleqt.com/%D8%AA%D9%82%D8%A7%D8%B1%D9%8A%D8%B1-%D9%88%D8%AA%D8%AD%D9%84%D9%8A%D9%84%D8%A7%D8%AA/185-%D8%AA%D8%B1%D9%8A%D9%84%D9%8A%D9%88%D9%86-%D8%B1%D9%8A%D8%A7%D9%84-%D8%A5%D9%8A%D8%B1%D8%A7%D8%AF%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D9%86%D8%B4%D8%A2%D8%AA-%D8%A7%D9%84%D8%B5%D8%BA%D9%8A%D8%B1%D8%A9-%D9%88%D8%A7%D9%84%D9%85%D8%AA%D9%88%D8%B3%D8%B7%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D8%AE%D9%84%D8%A7%D9%84-2025-%D8%A8%D9%86%D9%85%D9%88-73-3000185",
+   "ksa": true,
+   "s": "money",
+   "x": {
+    "n": "Top posts on X",
+    "u": "https://x.com/search?q=1.85%20%D8%AA%D8%B1%D9%8A%D9%84%D9%8A%D9%88%D9%86%20%D8%A5%D9%8A%D8%B1%D8%A7%D8%AF%D8%A7%D8%AA%20%D8%A7%D9%84%D9%85%D9%86%D8%B4%D8%A2%D8%AA%20%D8%A7%D9%84%D8%B5%D8%BA%D9%8A%D8%B1%D8%A9%20%D9%88%D8%A7%D9%84%D9%85%D8%AA%D9%88%D8%B3%D8%B7%D8%A9%20since%3A2026-12-26&f=top"
+   },
+   "ar": {
+    "t": "إيرادات المنشآت الصغيرة والمتوسطة في المملكة بلغت 1.85 تريليون ريال في 2025، بزيادة 7.3% عن العام السابق."
+   }
+  },
+  {
+   "t": "Riyadh and Damascus put 26 farm and food projects on the table",
+   "s": "money",
+   "x": {
+    "n": "On X: @aleqtisadiah",
+    "u": "https://x.com/aleqtisadiah/status/2137308685307146260"
+   },
+   "n": "Okaz",
+   "u": "https://www.okaz.com.sa/economy/na/2282970",
+   "ar": {
+    "t": "الرياض ودمشق تطرحان 26 مشروعًا في الزراعة والغذاء."
+   }
+  },
+  {
+   "t": "MBC and seven others on Tadawul touch their lowest price ever this morning",
+   "s": "money",
+   "x": {
+    "n": "Top posts on X",
+    "u": "https://x.com/search?q=%D8%A5%D9%85%20%D8%A8%D9%8A%20%D8%B3%D9%8A%20%D8%A7%D9%84%D9%86%D8%A7%D9%8A%D9%81%D8%A7%D8%AA%20%D8%A3%D8%AF%D9%86%D9%89%20%D8%B3%D8%B9%D8%B1%20%D9%85%D9%86%D8%B0%20%D8%A7%D9%84%D8%A5%D8%AF%D8%B1%D8%A7%D8%AC%20since%3A2026-12-26&f=top"
+   },
+   "n": "Argaam",
+   "u": "https://www.argaam.com/ar/article/articledetail/id/1963982",
+   "ar": {
+    "t": "«إم بي سي» وسبع أوراق أخرى في السوق السعودية تلامس صباح اليوم أدنى أسعارها على الإطلاق."
    }
   },
   {
@@ -1054,40 +1365,24 @@
    "ksa": true,
    "s": "sport",
    "x": {
-    "n": "Top posts on X",
-    "u": "https://x.com/search?q=Six%20Kings%20Slam%20Alcaraz%20Musetti%20Djokovic%20Zverev%20since%3A2026-12-26&f=top"
+    "n": "On X: @josemorgado",
+    "u": "https://x.com/josemorgado/status/2137294696317940142"
+   },
+   "ar": {
+    "t": "الليلة في بطولة الملوك الستة بالرياض: ألكاراس أمام موزيتي، وديوكوفيتش أمام زفيريف، وللفائز بالبطولة 6 ملايين دولار."
    }
   },
   {
-   "t": "The Saudi handball team beat North Macedonia’s B side 30-29 in a warm-up for the World Championship.",
-   "n": "Arriyadiyah",
-   "u": "https://arriyadiyah.com/908031",
-   "ksa": true,
-   "s": "sport",
-   "x": {
-    "n": "Top posts on X",
-    "u": "https://x.com/search?q=%D8%A3%D8%AE%D8%B6%D8%B1%20%D8%A7%D9%84%D9%8A%D8%AF%20%D9%85%D9%82%D8%AF%D9%88%D9%86%D9%8A%D8%A7%20since%3A2026-12-26&f=top"
-   }
-  },
-  {
-   "t": "João Félix has set up 10 goals in 16 rounds, the most in the Saudi league.",
-   "n": "Ajel",
-   "u": "https://ajel.sa/sports/bx20yfplq",
-   "ksa": true,
-   "s": "football",
-   "x": {
-    "n": "Top posts on X",
-    "u": "https://x.com/search?q=%D8%AC%D9%88%D8%A7%D9%88%20%D9%81%D9%8A%D9%84%D9%8A%D9%83%D8%B3%2010%20%D8%AA%D9%85%D8%B1%D9%8A%D8%B1%D8%A7%D8%AA%20%D8%AD%D8%A7%D8%B3%D9%85%D8%A9%20%D8%AF%D9%88%D8%B1%D9%8A%20%D8%B1%D9%88%D8%B4%D9%86%20since%3A2026-12-26&f=top"
-   }
-  },
-  {
-   "t": "The Kingdom and five other states are alarmed that Rapid Support Forces fighters cross into Sudan from Ethiopia, and Sudan has declared Ethiopia an aggressor.",
-   "n": "Asharq Al-Awsat",
-   "u": "https://aawsat.com/node/5357477",
+   "t": "The coalition’s jets have carried out 86 strikes on the Houthis around Taiz, while Yemeni government forces move forward north of Lahj.",
    "s": "world",
    "x": {
-    "n": "On X: @AJEnglish",
-    "u": "https://x.com/AJEnglish/status/2137269786778509313"
+    "n": "Top posts on X",
+    "u": "https://x.com/search?q=%D8%A7%D9%84%D8%AA%D8%AD%D8%A7%D9%84%D9%81%2086%20%D8%BA%D8%A7%D8%B1%D8%A9%20%D8%AA%D8%B9%D8%B2%20since%3A2026-12-26&f=top"
+   },
+   "n": "Asharq Al-Awsat",
+   "u": "https://aawsat.com/node/5357574",
+   "ar": {
+    "t": "طيران التحالف ينفذ 86 غارة على مواقع الحوثيين حول تعز، وقوات الحكومة اليمنية تتقدم شمال لحج."
    }
   },
   {
@@ -1098,6 +1393,35 @@
    "x": {
     "n": "On X: @Reuters",
     "u": "https://x.com/Reuters/status/2137403184385572951"
+   },
+   "ar": {
+    "t": "ثلاثة انفجارات تهز ضاحية بيروت الجنوبية قبل الفجر: حزب الله يتحدث عن حريق في معمل أحذية، وإسرائيل تنفي شن غارة، ومصادر أمنية لبنانية قالت لـ«رويترز» إنها إسرائيل."
+   }
+  },
+  {
+   "t": "About 100 people were arrested and 31 police officers hurt in Tel Aviv at a protest by Netanyahu’s supporters against Eisenkot’s new government.",
+   "s": "world",
+   "x": {
+    "n": "Top posts on X",
+    "u": "https://x.com/search?q=Tel%20Aviv%20protest%20Eisenkot%20police%20arrested%20since%3A2026-12-26&f=top"
+   },
+   "n": "The Guardian",
+   "u": "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent",
+   "ar": {
+    "t": "اعتقال نحو 100 شخص وإصابة 31 شرطيًا في تل أبيب خلال احتجاج لأنصار نتنياهو ضد حكومة آيزنكوت الجديدة."
+   }
+  },
+  {
+   "t": "One person is dead and about 10 are missing after an apartment block collapsed in the night in Leverkusen, Germany.",
+   "s": "world",
+   "x": {
+    "n": "Top posts on X",
+    "u": "https://x.com/search?q=Leverkusen%20building%20collapse%20since%3A2026-12-26&f=top"
+   },
+   "n": "Gulf News",
+   "u": "https://gulfnews.com/world/europe/germany-building-collapse-leaves-one-dead-about-10-missing-1.500798176",
+   "ar": {
+    "t": "قتيل ونحو 10 مفقودين بعد انهيار مبنى سكني ليلًا في ليفركوزن بألمانيا."
    }
   },
   {
@@ -1108,16 +1432,9 @@
    "x": {
     "n": "On X: @ReutersAfrica",
     "u": "https://x.com/ReutersAfrica/status/2137209473894592925"
-   }
-  },
-  {
-   "t": "An apartment block collapsed in Leverkusen, Germany, early today, and the fire service was looking for 11 people.",
-   "n": "Asharq Al-Awsat",
-   "u": "https://aawsat.com/node/5357593",
-   "s": "world",
-   "x": {
-    "n": "Top posts on X",
-    "u": "https://x.com/search?q=Leverkusen%20building%20collapse%20since%3A2026-12-26&f=top"
+   },
+   "ar": {
+    "t": "تدافع في حفل راب في ياوندي بالكاميرون يقتل 21 شخصًا ويصيب 31، وتوقيف المنظمين."
    }
   },
   {
@@ -1128,16 +1445,35 @@
    "x": {
     "n": "On X: @ANI",
     "u": "https://x.com/ANI/status/2137447455553896686"
+   },
+   "ar": {
+    "t": "الشيخة حسينة، زعيمة بنغلاديش المخلوعة، ذهبت إلى الحدود لتعود إلى بلادها، وتقول إن البوابة كانت مقفلة ومسدودة بالشاحنات."
    }
   },
   {
-   "t": "Russia won’t agree to a permanent ceasefire in Ukraine, Lavrov says, because Kyiv would use it to rebuild its army.",
-   "n": "Asharq Al-Awsat",
-   "u": "https://aawsat.com/node/5357581",
+   "t": "Trump lets a law that limits sales of AI chips to China pass without signing it, and calls Taiwan a part of China. Taiwan rejects that.",
    "s": "world",
    "x": {
-    "n": "Top posts on X",
-    "u": "https://x.com/search?q=Lavrov%20permanent%20ceasefire%20Ukraine%20since%3A2026-12-26&f=top"
+    "n": "On X: @moneycontrolcom",
+    "u": "https://x.com/moneycontrolcom/status/2137408860197622270"
+   },
+   "n": "Al Jazeera English",
+   "u": "https://www.aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-post-calls-it-part-of-china",
+   "ar": {
+    "t": "ترمب يترك قانونًا يقيّد بيع رقائق الذكاء الاصطناعي للصين يمر دون توقيعه، ويصف تايوان بأنها جزء من الصين، وتايوان ترفض ذلك."
+   }
+  },
+  {
+   "t": "Egypt’s foreign minister is in Damascus today, for the first time since Assad fell.",
+   "s": "world",
+   "x": {
+    "n": "On X: @arabnews",
+    "u": "https://x.com/arabnews/status/2137481305864774124"
+   },
+   "n": "Ajel",
+   "u": "https://ajel.sa/international/ndi4mjgaa",
+   "ar": {
+    "t": "وزير الخارجية المصري في دمشق اليوم، في أول زيارة منذ سقوط نظام الأسد."
    }
   },
   {
@@ -1148,6 +1484,9 @@
    "x": {
     "n": "On X: @RFERL",
     "u": "https://x.com/RFERL/status/2137299501467508833"
+   },
+   "ar": {
+    "t": "صربيا تنتخب أستاذ كيمياء رئيسًا: رادومير سايتشيتش، مرشح الطلاب، حصل على 83% بعد فرز 56% من مراكز الاقتراع."
    }
   },
   {
@@ -1158,26 +1497,22 @@
    "x": {
     "n": "Top posts on X",
     "u": "https://x.com/search?q=%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA%20%D8%A8%D8%B7%D8%A7%D9%82%D8%A9%20%D9%85%D8%B9%D9%8A%D9%84%20%D9%86%D9%81%D8%B3%D9%87%20since%3A2026-12-26&f=top"
+   },
+   "ar": {
+    "t": "الكويت تصدر لنساء سُحبت جنسياتهن بطاقة مدنية جديدة بصفة «معيل نفسه»."
    }
   },
   {
-   "t": "Six people died and 14 fell ill after drinking tainted alcohol at a wedding in Cairo, which reports say was mixed into the juice.",
-   "n": "Okaz",
-   "u": "https://www.okaz.com.sa/variety/na/2283023",
+   "t": "Vodafone in Britain says that somebody broke into parts of its systems and reached limited details of some customers.",
    "s": "world",
    "x": {
-    "n": "Top posts on X",
-    "u": "https://x.com/search?q=%D8%A7%D9%84%D9%85%D8%B1%D8%AC%20%D8%AD%D9%81%D9%84%20%D8%B2%D9%81%D8%A7%D9%81%20%D9%85%D8%B4%D8%B1%D9%88%D8%A8%D8%A7%D8%AA%20%D9%85%D8%BA%D8%B4%D9%88%D8%B4%D8%A9%20since%3A2026-12-26&f=top"
-   }
-  },
-  {
-   "t": "China flies a 19-seat electric airliner with a pilot on board for the first time.",
-   "n": "Okaz",
-   "u": "https://www.okaz.com.sa/variety/na/2283015",
-   "s": "world",
-   "x": {
-    "n": "Top posts on X",
-    "u": "https://x.com/search?q=CE-25A%20electric%20aircraft%20first%20flight%20since%3A2026-12-26&f=top"
+    "n": "On X: @TheCyberSecHub",
+    "u": "https://x.com/TheCyberSecHub/status/2137228127051121064"
+   },
+   "n": "Slaati",
+   "u": "https://slaati.com/2026/12/28/p2889342.html",
+   "ar": {
+    "t": "فودافون في بريطانيا تقول إن طرفًا اخترق أجزاء من أنظمتها ووصل إلى معلومات محدودة عن بعض العملاء."
    }
   },
   {
@@ -1186,48 +1521,61 @@
    "u": "https://www.okaz.com.sa/economy/na/2283032",
    "s": "money",
    "x": {
-    "n": "Top posts on X",
-    "u": "https://x.com/search?q=gold%20worst%20year%20since%202013%20since%3A2026-12-26&f=top"
+    "n": "On X: @SANAEnOfficial",
+    "u": "https://x.com/SANAEnOfficial/status/2137432696309563863"
+   },
+   "ar": {
+    "t": "الذهب يهبط إلى نحو 3,604 دولارات للأوقية صباح اليوم، ويتجه إلى أسوأ عام له منذ 2013."
    }
   },
   {
-   "t": "Hackers took an estimated $86 million of Coinbase’s own money on Christmas Day, and the company says that customers lost nothing.",
-   "n": "Al-Eqtisadiah",
-   "u": "https://www.aleqt.com/%D8%A7%D9%84%D8%A3%D8%B3%D9%88%D8%A7%D9%82/%D9%83%D9%88%D9%8A%D9%86-%D8%A8%D9%8A%D8%B3-%D8%AA%D8%AA%D8%B9%D8%B1%D8%B6-%D9%84%D8%A7%D8%AE%D8%AA%D8%B1%D8%A7%D9%82-%D9%88%D8%AA%D9%82%D8%AF%D9%8A%D8%B1%D8%A7%D8%AA-%D8%A8%D8%B3%D8%AD%D8%A8-86-%D9%85%D9%84%D9%8A%D9%88%D9%86-%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D9%85%D9%86-%D8%A3%D9%85%D9%88%D8%A7%D9%84%D9%87%D8%A7-3000134",
-   "s": "money",
+   "t": "Australia’s coach Tony Popovic quits to go back to club football, a year before the Asian Cup in the Kingdom, which was moved from January to December.",
+   "s": "football",
    "x": {
-    "n": "On X: @WuBlockchain",
-    "u": "https://x.com/WuBlockchain/status/2137185206398591130"
+    "n": "On X: @Socceroos",
+    "u": "https://x.com/Socceroos/status/2137322693611708763"
+   },
+   "n": "Asharq Al-Awsat",
+   "u": "https://aawsat.com/node/5357666",
+   "ar": {
+    "t": "توني بوبوفيتش مدرب أستراليا يستقيل ليعود إلى تدريب الأندية، قبل عام من كأس آسيا في المملكة التي أُجلت من يناير إلى ديسمبر."
    }
   },
   {
-   "t": "After محمد منير’s death, the family of his composer أحمد منيب warns singers not to use his tunes without written permission.",
-   "n": "Ajel",
-   "u": "https://ajel.sa/misc/mds829l14",
-   "s": "shows",
-   "x": {
-    "n": "Top posts on X",
-    "u": "https://x.com/search?q=%D8%A3%D8%B3%D8%B1%D8%A9%20%D8%A3%D8%AD%D9%85%D8%AF%20%D9%85%D9%86%D9%8A%D8%A8%20%D8%A3%D9%84%D8%AD%D8%A7%D9%86%20%D9%85%D8%AD%D9%85%D8%AF%20%D9%85%D9%86%D9%8A%D8%B1%20since%3A2026-12-26&f=top"
-   }
-  },
-  {
-   "t": "Bayern get a reported €5 million for a friendly against Ajax in Nairobi on 5 January, and Lothar Matthäus is against the trip.",
-   "n": "LiveScore, from Goal",
-   "u": "https://www.livescore.com/en/news/football/team/bayern-munich/daily/monday-bayern-munich-daily-news-20261228/",
+   "t": "Arsenal drop two points at Crystal Palace, and City are only four behind",
    "s": "football",
    "x": {
     "n": "Top posts on X",
-    "u": "https://x.com/search?q=Bayern%20Ajax%20Nairobi%20friendly%20since%3A2026-12-26&f=top"
+    "u": "https://x.com/search?q=Arsenal%20Crystal%20Palace%201-1%20since%3A2026-12-26&f=top"
+   },
+   "n": "Asharq Al-Awsat",
+   "u": "https://aawsat.com/node/5357532",
+   "ar": {
+    "t": "أرسنال يفقد نقطتين أمام كريستال بالاس، وسيتي على بُعد أربع نقاط فقط."
    }
   }
  ],
  "unsure": [
+  {
+   "t": "Correction: this morning I wrote that Iran hadn’t answered the American message. Iran says that it sent its proposal at once.",
+   "s": "world",
+   "x": {
+    "n": "On X: @IranIntl_En",
+    "u": "https://x.com/IranIntl_En/status/2137453476015743285"
+   },
+   "ar": {
+    "t": "تصحيح: كتبت صباح اليوم أن إيران لم ترد على الرسالة الأميركية. وتقول إيران إنها أرسلت مقترحها فورًا."
+   }
+  },
   {
    "t": "Correction: yesterday’s summary said as a fact that strikes hit the Republican Palace in Sanaa. The coalition denies it, and only Houthi media and unnamed sources had said so.",
    "s": "saudi",
    "x": {
     "n": "On X: @Alarabytv_BRK",
     "u": "https://x.com/Alarabytv_BRK/status/2137033033681191303"
+   },
+   "ar": {
+    "t": "تصحيح: ذكر ملخص الأمس كأمر مؤكد أن الضربات أصابت القصر الجمهوري في صنعاء. التحالف ينفي ذلك، ولم يقله إلا إعلام الحوثيين ومصادر لم تُسمَّ."
    }
   },
   {
@@ -1236,6 +1584,9 @@
    "x": {
     "n": "Top posts on X",
     "u": "https://x.com/search?q=Manchester%20United%20relegation%20zone%20Crystal%20Palace%20since%3A2026-12-26&f=top"
+   },
+   "ar": {
+    "t": "تصحيح: كتبت أمس أن مانشستر يونايتد في المركز الأخير في الدوري الإنجليزي. كان في منطقة الهبوط، وكان كريستال بالاس هو الأخير."
    }
   },
   {
@@ -1244,6 +1595,9 @@
    "x": {
     "n": "Top posts on X",
     "u": "https://x.com/search?q=%D8%B3%D9%88%D9%82%20%D8%AA%D8%B9%D8%B2%2011%20%D9%82%D8%AA%D9%8A%D9%84%D8%A7%20%D8%A7%D9%84%D9%85%D8%B3%D9%8A%D8%B1%D8%A9%20since%3A2026-12-26&f=top"
+   },
+   "ar": {
+    "t": "تلفزيون الحوثيين يزعم أن ضربة سعودية قتلت 11 شخصًا في سوق في تعز. لم يذكر وقتًا، ولم تكن المملكة قد ردت على سؤال «بي بي سي»."
    }
   },
   {
@@ -1252,6 +1606,9 @@
    "x": {
     "n": "Top posts on X",
     "u": "https://x.com/search?q=%D8%B5%D8%B1%D9%81%20%D8%A7%D9%84%D8%B6%D9%85%D8%A7%D9%86%20%D8%A7%D9%84%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9%D9%8A%20%D9%8A%D9%86%D8%A7%D9%8A%D8%B1%20since%3A2026-12-26&f=top"
+   },
+   "ar": {
+    "t": "لم أجد بعد ما يؤكد رسميًا هل يُصرف الضمان الاجتماعي يوم الخميس أم الجمعة 1 يناير. والجمعة هو اليوم المعتاد."
    }
   },
   {
@@ -1260,16 +1617,99 @@
    "x": {
     "n": "Top posts on X",
     "u": "https://x.com/search?q=%D9%8A%D9%88%D8%B3%D9%81%20%D8%A7%D9%84%D9%85%D8%AF%D8%A7%D9%86%D9%8A%20since%3A2026-12-26&f=top"
-   }
-  },
-  {
-   "t": "Old news is going round as if it were from today: Google News again shows the attack on King Fahd airport in Dammam, which was in October, and the death of the king of Norway, which was in August.",
-   "s": "talk",
-   "x": {
-    "n": "Top posts on X",
-    "u": "https://x.com/search?q=%D9%85%D8%B7%D8%A7%D8%B1%20%D8%A7%D9%84%D9%85%D9%84%D9%83%20%D9%81%D9%87%D8%AF%20%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A%20since%3A2026-12-26&f=top"
+   },
+   "ar": {
+    "t": "بعض المواقع اليمنية تقول إن رئيس أركان الحوثيين يوسف المداني قُتل، وأخرى تقول إن الخبر غير صحيح. لم أقرأ إلا العناوين."
    }
   }
  ],
- "coverage": "Made by Claude. What this issue could not see: what people say comes from the readers of one news site, Al-Marsd, and from one pundit on television, not from all Saudis. The cloud browser was missing in this run, so none of your X accounts could be opened. X was read only through the list of trends and through searches, which show an extract of a post. Two of the accounts, @azk_sa and @thesaudi_post, showed only old posts in search, and @433 is the only one used. No replies on X were read. WhatsApp, Snapchat, TikTok and Reddit were not read. Al-Watan’s pages didn’t open, so a few Saudi stories that only it had are missing. I found no McLaren news from the last two days. Seven of the twelve trends are explained from the text of a report, and the others from headlines or from the list itself. Insults, and anger at whole nationalities or tribes, are left out. That is why the 70 comments under the news of the Jeddah attack aren’t retold here. Every headline has a link to X: 24 of 81 open one exact post, and the others open X’s own top posts on that news, so the aim of half was missed. Brent is from about 4:40 this morning, and Tadawul is Sunday’s close. Status labels are Claude’s judgement. Against what you agreed: 63 items, 5 of 7 top stories Saudi, 17 of 31 one-liners Saudi, 1 of your 6 X accounts used, 10 stories with people’s views. Not kept today: using the X accounts you picked. The number of items is a little above the 45 to 60 it aims for. Waiting for you: X has @koorashow_ksa suspended, and you haven’t said if about five posts from each account is enough."
+ "coverage": "Made by Claude. This is the afternoon edition of this morning’s issue. Anything that hasn’t changed kept its headline, so it stays hidden if you have read it. What this issue could not see: what people say comes from the readers of one news site, Al-Marsd, and two pundits on television, not from all Saudis. WhatsApp, Snapchat, TikTok and Reddit were not read, and neither were the replies on X. X let me read only three accounts today, the interior ministry, the health ministry and Al Jazeera English, and the cloud browser was missing, so I couldn’t open your own accounts. Comments against whole nationalities or sects are left out. That is why the 70 comments under the attack in Jeddah and the 73 under the killing of a Hezbollah commander aren’t retold here. Four of the ten trends are explained from headlines or from the list itself. Brent is from about 10:30 this morning. Status labels are Claude’s judgement. Against what you agreed: 65 items, 5 of 7 top stories Saudi, 16 of 32 one-liners Saudi, 30 X accounts and 32 sites behind them, 11 stories with people’s views. Not kept: only 31 of 81 headlines open one exact post on X, and the others open X’s own top posts on that news. The issue is also a little longer than the 60 items it aims for.",
+ "ar": {
+  "summary": [
+   "أسقطت الدفاعات الجوية ثلاث مسيّرات حوثية جديدة ليلًا، إحداها كانت في طريقها إلى الرياض، والحوثيون يتبنون الآن الهجوم في جدة.",
+   "كوبا تقول إن شخصًا واحدًا أصيب في الضربة الأميركية، وإيران ترفض التفاوض مع واشنطن قبل تلبية مطالبها.",
+   "السالفة: مفسر أحلام أخرج أرملة من بثه لأنها قالت «الله يسعدك»، وسيارة جديدة مقابل شيلة، وسيارة إيطالية صغيرة لن تبقى رخيصة لو وصلت إلينا."
+  ],
+  "figures": [
+   {
+    "value": "90.59 دولارًا",
+    "label": "خام برنت، نحو الساعة 10:30 صباح اليوم"
+   },
+   {
+    "value": "9,749",
+    "label": "مؤشر السوق السعودية، إغلاق اليوم"
+   },
+   {
+    "value": "5.8 مليون ريال",
+    "label": "غرامات على 24 وكالة سيارات، من يناير إلى سبتمبر"
+   }
+  ],
+  "note": "ما يتجادل فيه الناس وما يقولونه. الأعداد هي تعليقات القراء في «المرصد»، وهو موقع إخباري سعودي، وأُحصيت الساعة 2:57 عصرًا. وقُرئت ترندات إكس الساعة 2:56 عصرًا. وما يقوله أصحاب المقاطع عن أنفسهم لم يتحقق منه أحد.",
+  "skip": "في الترند ولم أعرف السبب: كرتون تمر، مشبب القحطاني، عوض القحطاني، نعيم البكر، الشبكات العصبية، هوم فايبر، #ات_المنا. وتركت الإعلانات والتحيات ووسوم الدعاء بالشفاء لأشخاص غير معروفين.",
+  "coverage": "أعدّه Claude. هذه طبعة ما بعد الظهر من عدد الصباح. كل خبر لم يتغير احتفظ بعنوانه، فيبقى مخفيًا إذا كنت قد قرأته. ما لم يره هذا العدد: كلام الناس مأخوذ من قراء موقع إخباري واحد هو «المرصد» ومن ناقدين على التلفزيون، وليس من كل السعوديين. لم أقرأ واتساب ولا سناب شات ولا تيك توك ولا ريديت، ولا الردود على إكس. ولم يسمح إكس اليوم بقراءة أكثر من ثلاثة حسابات: وزارة الداخلية ووزارة الصحة والجزيرة الإنجليزية. ولم يكن المتصفح السحابي متاحًا، فلم أستطع فتح حساباتك. وتركت التعليقات التي تهاجم جنسيات أو طوائف بأكملها، ولذلك لا تجد هنا التعليقات الـ70 على هجوم جدة ولا الـ73 على مقتل قائد في حزب الله. وأربعة من الترندات العشرة شُرحت من عناوين أو من القائمة نفسها. وسعر برنت من نحو الساعة 10:30 صباحًا. ودرجات التأكيد من تقدير Claude. مقارنة بما اتفقنا عليه: 65 خبرًا، و5 من 7 أخبار رئيسية عن المملكة، و16 من 32 خبرًا قصيرًا عنها، ووراء العدد 30 حسابًا على إكس و32 موقعًا، و11 خبرًا فيه كلام الناس. وما لم يتحقق: 31 فقط من 81 عنوانًا يفتح منشورًا محددًا على إكس، والبقية تفتح أبرز المنشورات عن الخبر. والعدد أطول قليلًا من 60 خبرًا وهو الهدف.",
+  "names": {
+   "433 on X": "433 على إكس",
+   "@AZK_SA on X, with the CNBC Arabia interview": "حساب AZK_SA على إكس، مع مقابلة CNBC عربية",
+   "ANI on X": "وكالة ANI الهندية على إكس",
+   "Ajel": "عاجل",
+   "Ajel, ministry statement": "عاجل، بيان وزارة التجارة",
+   "Akhbaar24": "أخبار 24",
+   "Akhbaar24, on Bergwijn": "أخبار 24، عن بيرجوين",
+   "Akhbaar24, on Hadj Moussa": "أخبار 24، عن حاج موسى",
+   "Akhbaar24, on Hakimi": "أخبار 24، عن حكيمي",
+   "Akhbaar24, on the training": "أخبار 24، عن التدريبات",
+   "Akhbaar24, on the umrah": "أخبار 24، عن العمرة",
+   "Akhbaar24, on الدعيع": "أخبار 24، عن الدعيع",
+   "Al Hadath on Telegram, on the airport": "الحدث على تيليغرام، عن المطار",
+   "Al Jazeera English": "الجزيرة الإنجليزية",
+   "Al Jazeera English, on the reactions": "الجزيرة الإنجليزية، عن ردود الفعل",
+   "Al-Ain News, on the SAR 500": "العين الإخبارية، عن الـ500 ريال",
+   "Al-Eqtisadiah": "الاقتصادية",
+   "Al-Jazirah": "الجزيرة",
+   "Al-Jazirah, statistics authority": "الجزيرة، بيانات هيئة الإحصاء",
+   "Al-Marsd": "المرصد",
+   "Al-Marsd, on the apology": "المرصد، عن الاعتذار",
+   "Al-Marsd, on the first clip": "المرصد، عن المقطع الأول",
+   "Al-Marsd, quoting SPA": "المرصد، نقلًا عن واس",
+   "Al-Marsd, with the video": "المرصد، مع الفيديو",
+   "Al-Mashhad Al-Yemeni": "المشهد اليمني",
+   "Al-Mowaten, on the results": "المواطن، عن النتائج",
+   "Argaam": "أرقام",
+   "Argaam, on Sunday’s trading": "أرقام، عن تداولات الأحد",
+   "Arriyadiyah": "الرياضية",
+   "Asharq Al-Awsat": "الشرق الأوسط",
+   "Asharq Al-Awsat, coalition statement": "الشرق الأوسط، بيان التحالف",
+   "Asharq Al-Awsat, from Reuters": "الشرق الأوسط، نقلًا عن رويترز",
+   "Asharq Al-Awsat, on the 32 bombs": "الشرق الأوسط، عن القنابل الـ32",
+   "Asharq Al-Awsat, on the match": "الشرق الأوسط، عن المباراة",
+   "Asharq Al-Awsat, on جنات": "الشرق الأوسط، عن جنات",
+   "Asharq Al-Awsat, quoting Marca": "الشرق الأوسط، نقلًا عن ماركا",
+   "Asharq Sports": "الشرق رياضة",
+   "Asian Motorsport": "آسيان موتورسبورت",
+   "Autosport": "أوتوسبورت",
+   "BBC Arabic, carried by Al-Wasat": "بي بي سي عربي، نقلًا عن الوسط",
+   "Beth Press, on the opening hours": "بث، عن ساعات العمل",
+   "Cenomi Centers, press release": "سينومي سنترز، بيان صحفي",
+   "Economist Abdulrahman Mira on X": "الاقتصادي عبدالرحمن ميرا على إكس",
+   "Erem News": "إرم نيوز",
+   "Formula 1": "فورمولا 1",
+   "GetDayTrends": "موقع GetDayTrends للترند",
+   "Gulf News": "غلف نيوز",
+   "Maaal": "مال",
+   "Mubasher": "مباشر",
+   "Okaz": "عكاظ",
+   "RT Arabic": "آر تي عربي",
+   "Reuters on X": "رويترز على إكس",
+   "Sabq": "سبق",
+   "Sabq, on the late results": "سبق، عن تأخر النتائج",
+   "Sabq, on the new date": "سبق، عن الموعد الجديد",
+   "SaudiNews50 on X": "أخبار السعودية على إكس",
+   "Sky News Arabia": "سكاي نيوز عربية",
+   "Slaati": "صحيفة صدى",
+   "Slaati, on the pundit": "صحيفة صدى، عن الناقد",
+   "Sports Mole": "سبورتس مول",
+   "The Guardian": "الغارديان",
+   "White House on X": "البيت الأبيض على إكس"
+  }
+ }
 }
