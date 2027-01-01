@@ -128,11 +128,20 @@ summary{min-height:44px;display:flex;align-items:center;cursor:pointer;list-styl
 [lang=ar] [lang=en]{font-family:"DM Sans",system-ui,sans-serif;text-align:left}
 [dir=rtl] .flip{transform:scaleX(-1)}
 [dir=rtl] #toast{padding:0 16px 0 8px}[lang=ar] .meta .st{white-space:nowrap}
+/* listen: an option. Nothing plays and nothing loads until he presses it. */
+.hear{position:relative;overflow:hidden;display:flex;align-items:center;gap:12px;width:100%;min-height:56px;padding:0 20px;border-radius:28px;background:var(--tint);color:var(--go);font-weight:600;text-align:start}
+.hear .tm{margin-inline-start:auto;font-size:15px;font-weight:500;color:var(--soft);font-variant-numeric:tabular-nums;white-space:nowrap}
+.hear i{position:absolute;inset-inline-start:0;bottom:0;height:3px;width:0;background:var(--go)}
+.slot:not(:empty){margin-top:12px}.night .slot:not(:empty){max-width:300px;margin:16px auto 0}
+#now{position:fixed;inset-inline:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:29;max-width:608px;margin:0 auto;display:flex;align-items:center;border-radius:28px;background:var(--tint);color:var(--go);box-shadow:0 8px 28px rgb(8 38 42/.28)}
+#now[hidden]{display:none}#now .hear{flex:1;width:auto}#now .x{width:52px;min-height:56px;display:grid;place-items:center;flex:none}
+.hearing #toast{bottom:calc(84px + env(safe-area-inset-bottom))}.hearing #app{padding-bottom:calc(112px + env(safe-area-inset-bottom))}
 .leave{transition:height .24s ease,opacity .16s ease,padding .24s ease;opacity:0}
 @media(prefers-reduced-motion:reduce){.leave{transition:none}}
 </style>
 <div id="clock"></div>
 <div id="app"><p class="empty">Loading today's issue.</p></div>
+<div id="now" hidden></div><audio id="sound" preload="none"></audio>
 <div id="toast" role="status" hidden><span></span><button type="button"></button></div>
 <script>
 {
@@ -141,12 +150,13 @@ const svg=(w,h,d,o)=>`<svg width="${w}" height="${h}" viewBox="0 0 ${o&&o.v||w+'
 const I={out:svg(10,10,'<path d="M2 8l6-6M3.2 2H8v4.8"/>',{s:1.6,f:1}),back:svg(20,20,'<path d="M12.5 4L6.5 10l6 6"/>',{f:1}),down:svg(12,12,'<path d="M2.5 4.5L6 8l3.500-3.500"/>',{s:1.8}),next:svg(18,18,'<path d="M3 9h12M10.500 4.500L15 9l-4.500 4.500"/>',{f:1}),ok:svg(18,18,'<path d="M3 9.500l4 4L15 5"/>'),
 grid:svg(22,22,'<path d="M4 4h5v5H4zM13 4h5v5h-5zM4 13h5v5H4zM13 13h5v5h-5z"/>',{s:1.8}),
 clock:svg(22,22,'<path d="M3.600 8.300A8 8 0 1 1 3 11.500M3.200 4.200v4.300h4.300M11 7v4.300l3 1.800"/>',{s:1.8}),undo:svg(18,18,'<path d="M6.500 3.500L3 7l3.500 3.500M3.300 7H11a4 4 0 0 1 0 8H8"/>',{s:1.8}),talk:svg(16,16,'<path d="M8 2.500c3.300 0 6 2.200 6 5s-2.700 5-6 5c-.7 0-1.300-.1-1.900-.3L3 13.500l.7-2.600C2.600 10 2 8.800 2 7.500c0-2.800 2.700-5 6-5z"/>',{s:1.4}),two:svg(20,20,'<path d="M12.500 8.500V5a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v8l2.600-2.200H7.500M9.500 8.500H16a2 2 0 0 1 2 2V18l-2.600-2.200H9.500a2 2 0 0 1-2-2v-3.300a2 2 0 0 1 2-2z"/>',{s:1.6})};
+I.play=svg(18,18,'<path d="M5 2.800v12.400L15.500 9z" fill="currentColor"/>',{s:1.4});I.pause=svg(18,18,'<path d="M5.500 3.500v11M12.500 3.500v11"/>',{s:3.6});I.x=svg(16,16,'<path d="M3.500 3.500l9 9M12.500 3.500l-9 9"/>',{s:1.8});
 const MARK='<svg width="34" height="28" viewBox="0 0 34 28" aria-hidden="true"><circle cx="17" cy="11" r="9.500" fill="#F88323"/><path d="M1 15c6-3 11-2 16 0s10 2.500 16-1v6c-6 3-11 2.500-16 .5S7 18 1 20.500z" fill="#8FD0B4"/><path d="M1 20c6-3 11-1.500 16 .5s10 2 16-.5v5c-6 3-11 2.500-16 1.500S7 24 1 26z" fill="#006456"/></svg>';
 const SCENE=()=>'<picture><source media="(prefers-color-scheme:dark)" srcset="scene-dark.webp"><img class="pic" src="scene-light.webp" width="1179" height="1100" alt="'+_('The sun going down behind Riyadh and the dunes')+'"></picture>';
 /* two languages. The English text stays the memory of what is read, so changing language never brings read news back. */
 const box=(k,v)=>{try{if(v===undefined)return JSON.parse(localStorage.getItem(k));localStorage.setItem(k,JSON.stringify(v))}catch(e){return null}};
 let lang=box('majlis_lang')==='ar'?'ar':'en';const ar=()=>lang==='ar';
-const U={'New':'جديد','Update':'تحديث','Confirmed':'مؤكد','Reported':'بحسب مصدر','Disputed':'محل خلاف','Rumour':'إشاعة','Not confirmed':'غير مؤكد','Trending on X':'متداول في X',
+const U={'Listen':'استمع','Playing':'يُقرأ الآن','Loading':'جارٍ التحميل','Carry on listening':'أكمل الاستماع',"The sound didn't load. Press again.":'لم يُحمَّل الصوت. اضغط مرة أخرى.','Stop listening':'إيقاف الاستماع','New':'جديد','Update':'تحديث','Confirmed':'مؤكد','Reported':'بحسب مصدر','Disputed':'محل خلاف','Rumour':'إشاعة','Not confirmed':'غير مؤكد','Trending on X':'متداول في X',
 'Sources and X posts':'المصادر ومنشورات X','Search on X':'ابحث في X','Source':'المصدر','Sections':'الأقسام','Reading history':'ما قرأته','Mark as read':'قرأته','Mark all as read':'قرأتها كلها','Bring back':'أعِده','Back':'رجوع',
 'What people say':'ماذا يقول الناس','Why it matters':'لماذا يهم','What comes next':'ما القادم','In one line':'في سطر واحد','Also trending, explained':'متداول أيضًا، مع الشرح','Heard, not confirmed':'يُقال ولم يتأكد',
 'How this issue was made':'كيف أُعدّ هذا العدد','All caught up.':'قرأت كل شيء.','New stories show up here when they come.':'الأخبار الجديدة تظهر هنا عند وصولها.','Nothing here yet. What you read moves here.':'لا شيء هنا بعد. ما تقرأه ينتقل إلى هنا.',
@@ -211,7 +221,7 @@ const brief=(d,n)=>{const e=put(d,el('section','dig'+(n?'':' lead'))),M=d.m,t=bt
     const b=btn('',()=>{more.hidden=!more.hidden;b.setAttribute('aria-expanded',!more.hidden)},first(src[0].n)+(ar()?' و'+(src.length-1)+' غيره':' +'+(src.length-1)),raw('',I.down));b.setAttribute('aria-expanded',false);b.setAttribute('aria-label',ar()?'كل المصادر: '+src.length:'All '+src.length+' sources');s.append(b);e.more=more}
   if(x)s.append(link(x.n,x.u));
   r.append(state(tag,_(st)),s);e.append(r);if(e.more)e.append(e.more);return e};
-const home=()=>{const f=document.createDocumentFragment(),m=el('header','mast'),l=document.createElement('div'),b=el('h1','brand');b.innerHTML=MARK+'Dayline';l.append(b);const tools=el('div','tools'),g0=btn('ring title',()=>menu(m,g0),raw('',I.grid));g0.setAttribute('aria-label',_('Sections'));g0.setAttribute('aria-expanded',false);tools.append(g0,clock('all'));m.append(l,tools);const u=el('div','under');u.append(el('p','date',day(issue.date)),tongue());f.append(m,u);
+const home=()=>{const f=document.createDocumentFragment(),m=el('header','mast'),l=document.createElement('div'),b=el('h1','brand');b.innerHTML=MARK+'Dayline';l.append(b);const tools=el('div','tools'),g0=btn('ring title',()=>menu(m,g0),raw('',I.grid));g0.setAttribute('aria-label',_('Sections'));g0.setAttribute('aria-expanded',false);tools.append(g0,clock('all'));m.append(l,tools);const u=el('div','under');u.append(el('p','date',day(issue.date)),tongue());f.append(m,u,el('div','slot'));
   if(issue.late)f.append(el('p','late',late()));if(ar()&&!issue.ar)f.append(el('p','late','هذا العدد بالإنجليزية فقط. العربية تبدأ من العدد القادم.'));
   const D=digest.filter(i=>!gone(i));D.forEach((d,n)=>f.append(brief(d,n)));
   const n=total(),first=names().find(s=>left(s).length);
@@ -222,7 +232,7 @@ const home=()=>{const f=document.createDocumentFragment(),m=el('header','mast'),
   f.append(made());return f};
 const made=()=>{const d=document.createElement('details'),s=document.createElement('summary');s.textContent=_('How this issue was made');const c=ar()&&issue.ar&&issue.ar.coverage;d.append(s,ar()?el('p','','العدد '+issue.issue+'، أُعدّ '+hour(issue.built)+'. '+(c||'')):el('p','','Issue '+issue.issue+', put together '+issue.built+'. '+issue.coverage));return d};
 /* the language button. The story on the screen stays on the screen. */
-const flip=()=>{const h=app.querySelector('.head'),y0=h?h.getBoundingClientRect().bottom:0,x=shown.find(q=>q[1].getBoundingClientRect().bottom>y0+40),k=x&&scrollY>120&&x[0].k,at=x&&x[1].getBoundingClientRect().top;lang=ar()?'en':'ar';box('majlis_lang',lang);face();$('toast').hidden=true;const y=scrollY;draw();const n=k&&shown.find(q=>q[0].k===k);scrollTo(0,n?n[1].getBoundingClientRect().top+scrollY-Math.max(at,y0):y)};
+const flip=()=>{const h=app.querySelector('.head'),y0=h?h.getBoundingClientRect().bottom:0,x=shown.find(q=>q[1].getBoundingClientRect().bottom>y0+40),k=x&&scrollY>120&&x[0].k,at=x&&x[1].getBoundingClientRect().top;lang=ar()?'en':'ar';box('majlis_lang',lang);face();hush();$('toast').hidden=true;const y=scrollY;draw();const n=k&&shown.find(q=>q[0].k===k);scrollTo(0,n?n[1].getBoundingClientRect().top+scrollY-Math.max(at,y0):y)};
 const tongue=small=>{const b=btn(small?'ring short':'lang',flip);const w=document.createElement('span');w.textContent=ar()?(small?'EN':'English'):(small?'ع':'العربية');w.lang=ar()?'en':'ar';w.style.fontFamily=ar()?'"DM Sans",sans-serif':'"Noto Sans Arabic",sans-serif';b.append(w);b.setAttribute('aria-label',ar()?'Read in English':'اقرأ بالعربية');return b};
 const late=()=>!ar()?issue.late:U[issue.late]||'عدد اليوم لم يصدر بعد. هذا عدد '+day(issue.date)+'.';
 const clock=s=>{const b=btn('ring',()=>go('read:'+s),raw('',I.clock));b.setAttribute('aria-label',_('Reading history'));return b};
@@ -253,11 +263,11 @@ const section=s=>{const f=document.createDocumentFragment(),V=left(s),n=nextOf(s
   if(s==='talk'){const q=ar()&&issue.ar||issue.sections[1]||{};if(q.skip)f.append(el('p','small',q.skip));if(q.note)f.append(el('p','small',q.note))}
   const e=el('div','end');e.append(btn('big'+(s==='talk'?' quiet':''),()=>mark(left(s)),raw('',I.ok),_('Mark all as read')));if(n)e.append(btn('big quiet',()=>go(n,null,1),(ar()?'التالي: ':'Next: ')+NAME[n],el('span','pill',left(n).length),raw('',I.next)));f.append(e);return f};
 const finish=s=>{const n=nextOf(s),e=el('div','night fin');e.innerHTML=SCENE();const w=el('div','say');w.append(el('h2','',ar()?'انتهى قسم '+NAME[s]+'.':NAME[s]+' is done.'),el('p','',_('New stories show up here when they come.')));if(n)w.append(btn('big',()=>go(n,null,1),(ar()?'التالي: ':'Next: ')+NAME[n],raw('',I.next)));e.append(w);return e};
-const caught=()=>{const e=el('div','night full'),t=el('div','top');t.innerHTML=MARK+'Dayline';t.append(tongue(1));e.append(t);e.insertAdjacentHTML('beforeend',SCENE());const w=el('div','say');w.append(el('h2','',_('All caught up.')),el('p','',ar()?'قرأت كل الأقسام، وعددها '+names().length+'. الأخبار الجديدة تظهر هنا.':"You've read all "+names().length+' sections. New stories and updates will appear here.'),btn('big quiet',()=>go('read:all'),raw('',I.clock),_('Reading history')));if(issue.late)w.append(el('p','',late()));e.append(w);return e};
+const caught=()=>{const e=el('div','night full'),t=el('div','top');t.innerHTML=MARK+'Dayline';t.append(tongue(1));e.append(t);e.insertAdjacentHTML('beforeend',SCENE());const w=el('div','say');w.append(el('h2','',_('All caught up.')),el('p','',ar()?'قرأت كل الأقسام، وعددها '+names().length+'. الأخبار الجديدة تظهر هنا.':"You've read all "+names().length+' sections. New stories and updates will appear here.'),btn('big quiet',()=>go('read:all'),raw('',I.clock),_('Reading history')),el('div','slot'));if(issue.late)w.append(el('p','',late()));e.append(w);return e};
 const history_=s=>{const f=document.createDocumentFragment(),R=all.filter(i=>gone(i)&&(s==='all'||i.s===s)).sort((a,b)=>seen[b.k][0]-seen[a.k][0]);f.append(bar(_('Reading history'),(s==='all'?'':NAME[s]+' · ')+(ar()?stories(R.length):R.length+' read')));if(!R.length)f.append(el('p','empty',_('Nothing here yet. What you read moves here.')));let last;R.forEach(i=>{if(s==='all'&&i.s!==last){last=i.s;f.append(el('h2','part',NAME[i.s]))}f.append(item(i,1))});return f};
 
 /* ---------- moving around ---------- */
-const draw=()=>{shown=[];const [v,s]=view.split(':');const done=v==='home'&&!total();app.replaceChildren(done?caught():v==='home'?home():v==='read'?history_(s):section(v));watch()};
+const draw=()=>{shown=[];const [v,s]=view.split(':');const done=v==='home'&&!total();app.replaceChildren(done?caught():v==='home'?home():v==='read'?history_(s):section(v));watch();paint()};
 const go=(v,k,swap)=>{spot[view]=scrollY;const d=(history.state&&history.state.d)||0;view=v;box('majlis_view',v);try{history[swap?'replaceState':'pushState']({v,d:swap?d:d+1},'')}catch(e){}draw();
   const t=k&&shown.find(x=>x[0].k===k);scrollTo(0,t?t[1].getBoundingClientRect().top+scrollY-app.querySelector('.head').offsetHeight-$('clock').offsetHeight:0)};
 const back=()=>{if(history.state&&history.state.d>0)history.back();else{view='home';box('majlis_view',view);draw();scrollTo(0,spot.home||0)}};
@@ -275,15 +285,37 @@ const mark=L=>{const before=L.map(i=>[i.k,seen[i.k]]),one=L.length===1&&shown.fi
 const bring=i=>{delete seen[i.k];save();const y=scrollY;draw();scrollTo(0,y)};
 /* a story counts as seen when its headline stays on the screen for 3 seconds. It stays until he opens the app again. */
 const time={};let pulse;
-const watch=()=>{clearInterval(pulse);pulse=setInterval(()=>{if(document.hidden)return;beat();if(view.startsWith('read:'))return;const q=app.querySelector('.head'),t=q?q.getBoundingClientRect().bottom:$('clock').offsetHeight;let n=0;
-  for(const [i,e] of shown){if(seen[i.k])continue;const h=(e.querySelector('h3,.short,.t')||e).getBoundingClientRect();if(h.height&&h.top>=t-4&&h.bottom<=innerHeight){time[i.k]=(time[i.k]||0)+500;if(time[i.k]>=3000){seen[i.k]=[Date.now(),0];n++}}}
+const watch=()=>{clearInterval(pulse);pulse=setInterval(()=>{if(document.hidden)return;beat();if(view.startsWith('read:'))return;const q=app.querySelector('.head'),t=q?q.getBoundingClientRect().bottom:$('clock').offsetHeight;const low=$('now').hidden?innerHeight:$('now').getBoundingClientRect().top;let n=0;
+  for(const [i,e] of shown){if(seen[i.k])continue;const h=(e.querySelector('h3,.short,.t')||e).getBoundingClientRect();if(h.height&&h.top>=t-4&&h.bottom<=low){time[i.k]=(time[i.k]||0)+500;if(time[i.k]>=3000){seen[i.k]=[Date.now(),0];n++}}}
   if(n)save()},500)};
+/* ---------- listen ---------- */
+/* listen.json belongs to one issue. Without it, or from another issue, there is no button and everything else is as always. */
+const A=$('sound');let hear=null,on=false,bad=false;
+const tape=()=>!issue||issue.late==='No connection. This is the last issue you opened.'||!hear||hear.issue!==issue.issue||hear.date!==issue.date||hear.built!==issue.built||!hear[lang]||!/^listen-[a-z]+\.mp3$/.test(hear[lang].f)?null:hear[lang];
+const mmss=s=>Math.floor(s/60)+':'+String(Math.floor(s%60)).padStart(2,'0');
+const hush=x=>{on=false;bad=x===true;A.pause();if(A.hasAttribute('src')){A.removeAttribute('src');A.load()}paint()};
+const press=()=>{const t=tape();if(on&&!A.paused){A.pause();return}if(!on){if(!t)return;on=true;bad=false;A.src=t.f+'?v='+encodeURIComponent(hear.v||hear.issue);try{navigator.audioSession.type='playback'}catch(e){}
+    if('mediaSession'in navigator&&window.MediaMetadata){const M=navigator.mediaSession;M.metadata=new MediaMetadata({title:day(issue.date),artist:'Dayline',artwork:[{src:'icon-512.png',sizes:'512x512',type:'image/png'}]});for(const [k,n]of[['seekbackward',-15],['seekforward',15]])try{M.setActionHandler(k,()=>{A.currentTime=Math.max(0,Math.min(A.duration||0,A.currentTime+n))})}catch(e){}}}
+  A.play().catch(e=>{if(on&&e.name!=='AbortError')hush(true)});paint()};
+const player=()=>{const b=btn('hear',press),w=el('span','w'),t=el('span','tm');t.dir='ltr';b.append(raw('ic',''),w,t,document.createElement('i'));return b};
+const fill=b=>{const t=tape(),go=on&&!A.paused,len=A.duration>0&&isFinite(A.duration)?A.duration:t?t.s:0,w=bad?"The sound didn't load. Press again.":!on?'Listen':go?(A.readyState<3?'Loading':'Playing'):'Carry on listening',m=Math.max(1,Math.round(len/60));
+  const set=(c,x)=>{const e=b.querySelector(c);if(e.textContent!==x)e.textContent=x},ic=go?'pause':'play',q=b.querySelector('.ic');if(q.dataset.i!==ic){q.dataset.i=ic;q.innerHTML=I[ic]}
+  set('.w',_(w));const T=b.querySelector('.tm');T.dir=on?'ltr':ar()?'rtl':'ltr';set('.tm',on?'-'+mmss(Math.max(0,len-A.currentTime)):ar()?num(m,'دقيقة','دقيقتان','دقائق','دقيقة'):m+' min');b.lastElementChild.style.width=on&&len?100*A.currentTime/len+'%':'0';
+  b.setAttribute('aria-label',go?(ar()?'إيقاف مؤقت':'Pause'):_(w))};
+const paint=()=>{const slot=app.querySelector('.slot'),N=$('now');if(slot){const want=on||tape();if(!want)slot.replaceChildren();else{const late=!slot.firstChild,ref=late&&scrollY>0&&slot.nextElementSibling,y=ref&&ref.getBoundingClientRect().top;if(late)slot.append(player());fill(slot.firstChild);
+    /* most browsers keep the place by themselves. Where one doesn't, put back what moved. */
+    if(ref)requestAnimationFrame(()=>requestAnimationFrame(()=>{const d=ref.getBoundingClientRect().top-y;if(ref.isConnected&&d>40)scrollBy(0,d)}))}}
+  const mini=(on||bad)&&!slot;if(mini&&!N.firstChild){const x=btn('x',()=>hush(),raw('',I.x));N.append(player(),x)}if(mini){fill(N.firstChild);N.lastChild.setAttribute('aria-label',_('Stop listening'))}N.hidden=!mini;document.body.classList.toggle('hearing',mini)};
+for(const k of['play','pause','timeupdate','durationchange','waiting','playing','canplay','stalled'])A.addEventListener(k,()=>paint());
+A.addEventListener('ended',()=>hush());A.addEventListener('error',()=>{if(on)hush(true)});
+/* the small file about the sound may never hold up the news: after a third of a second the page goes on without it */
+const ask=()=>{const q=fetch('listen.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():null).catch(()=>null).then(j=>{hear=j&&typeof j==='object'?j:null;if(issue)paint()});return Promise.race([q,new Promise(r=>setTimeout(r,300))])};
 const today=()=>new Date().toLocaleDateString('en-GB',{timeZone:'Asia/Riyadh',day:'numeric',month:'long',year:'numeric'});
 let last='';
 const show=(d,off,isNew)=>{const k=JSON.stringify(d),late=off?'No connection. This is the last issue you opened.':d.date.endsWith(today())?'':"Today's issue isn't out yet. This is the one from "+d.date+'.';
-  if(k===last&&!isNew&&issue.late===late)return;last=k;issue={...d,late};all=sort(d);digest=d.summary.map((t,n)=>({s:'home',type:'sum',o:{t,ar:d.ar&&d.ar.summary&&{t:d.ar.summary[n]}},k:key(t),m:about(d,n)||match(t,all)}));
+  if(k===last&&!isNew&&issue.late===late)return;last=k;if(on&&issue&&(issue.issue!==d.issue||issue.date!==d.date))hush();issue={...d,late};all=sort(d);digest=d.summary.map((t,n)=>({s:'home',type:'sum',o:{t,ar:d.ar&&d.ar.summary&&{t:d.ar.summary[n]}},k:key(t),m:about(d,n)||match(t,all)}));
   const v=box('majlis_view')||'home';view=!isNew&&(v.startsWith('read:')||of(v).length)?v:'home';try{history.replaceState({v:view,d:0},'')}catch(e){}draw();if(isNew)scrollTo(0,0)};
-const load=()=>{const isNew=opened();beat();return fetch('issue.json?t='+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw r.status;return r.json()}).then(d=>{show(d,false,isNew);box('majlis_last',d)})
+const load=()=>{const isNew=opened(),sound=ask();beat();return fetch('issue.json?t='+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw r.status;return r.json()}).then(d=>sound.then(()=>d)).then(d=>{show(d,false,isNew);box('majlis_last',d)})
   .catch(()=>{const d=box('majlis_last');if(d)show(d,true,isNew);else app.replaceChildren(el('p','empty',_("The issue didn't load. Check your connection and open it again.")))})};
 if(ar())app.firstElementChild.textContent=_("Loading today's issue.");load();document.addEventListener('visibilitychange',()=>{if(!document.hidden)load()});
 }

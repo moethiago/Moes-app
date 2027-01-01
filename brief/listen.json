@@ -1,0 +1,16 @@
+{
+ "issue": 8,
+ "date": "Friday 1 January 2027",
+ "built": "at 11:32 am Riyadh time",
+ "en": {
+  "f": "listen-en.mp3",
+  "s": 226,
+  "bytes": 1129677
+ },
+ "ar": {
+  "f": "listen-ar.mp3",
+  "s": 274,
+  "bytes": 1370637
+ },
+ "v": "112dcf5514dc"
+}
