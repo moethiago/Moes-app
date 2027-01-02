@@ -1,16 +1,16 @@
 {
- "issue": 8,
- "date": "Friday 1 January 2027",
- "built": "at 11:32 am Riyadh time",
+ "issue": 9,
+ "date": "Saturday 2 January 2027",
+ "built": "at 11:08 am Riyadh time",
  "en": {
   "f": "listen-en.mp3",
-  "s": 226,
-  "bytes": 1129677
+  "s": 233,
+  "bytes": 1164837
  },
  "ar": {
   "f": "listen-ar.mp3",
-  "s": 274,
-  "bytes": 1370637
+  "s": 286,
+  "bytes": 1430637
  },
- "v": "112dcf5514dc"
+ "v": "cfd105ff3569"
 }
