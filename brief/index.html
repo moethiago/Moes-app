@@ -129,13 +129,31 @@ summary{min-height:44px;display:flex;align-items:center;cursor:pointer;list-styl
 [dir=rtl] .flip{transform:scaleX(-1)}
 [dir=rtl] #toast{padding:0 16px 0 8px}[lang=ar] .meta .st{white-space:nowrap}
 /* listen: an option. Nothing plays and nothing loads until he presses it. */
-.hear{position:relative;overflow:hidden;display:flex;align-items:center;gap:12px;width:100%;min-height:56px;padding:0 20px;border-radius:28px;background:var(--tint);color:var(--go);font-weight:600;text-align:start}
+.hear{position:relative;overflow:hidden;display:flex;align-items:center;width:100%;min-height:56px;border-radius:28px;background:var(--tint);color:var(--go);font-weight:600}
+.hear button{display:flex;align-items:center;min-height:56px;flex:none}.hear [hidden],.keys [hidden]{display:none}
+.hear .ic{width:54px;justify-content:center;padding-inline-start:6px}.hear .nx{width:50px;justify-content:center}
+.hear .open{flex:1;gap:12px;padding-inline-end:20px}.hear .open.cut{padding-inline-end:0}
+.hear .w{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .hear .tm{margin-inline-start:auto;font-size:15px;font-weight:500;color:var(--soft);font-variant-numeric:tabular-nums;white-space:nowrap}
 .hear i{position:absolute;inset-inline-start:0;bottom:0;height:3px;width:0;background:var(--go)}
 .slot:not(:empty){margin-top:12px}.night .slot:not(:empty){max-width:300px;margin:16px auto 0}
 #now{position:fixed;inset-inline:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:29;max-width:608px;margin:0 auto;display:flex;align-items:center;border-radius:28px;background:var(--tint);color:var(--go);box-shadow:0 8px 28px rgb(8 38 42/.28)}
-#now[hidden]{display:none}#now .hear{flex:1;width:auto}#now .x{width:52px;min-height:56px;display:grid;place-items:center;flex:none}
+#now[hidden]{display:none}#now .hear{flex:1;width:auto}#now .open{gap:8px}#now .x{width:52px;min-height:56px;display:grid;place-items:center;flex:none}
 .hearing #toast{bottom:calc(84px + env(safe-area-inset-bottom))}.hearing #app{padding-bottom:calc(112px + env(safe-area-inset-bottom))}
+/* the listening page: one big button, a bar to slide, and the parts to tap */
+.play{padding-top:24px;text-align:center}
+.play .in{font-size:15px;font-weight:600;color:var(--go);min-height:24px}
+.play h2{font:500 23px/1.25 var(--serif);letter-spacing:-.01em;text-wrap:balance;min-height:116px;margin-top:4px}
+.keys{display:flex;align-items:center;justify-content:center;gap:24px;margin-top:16px}
+.keys .ring{width:56px;height:56px;color:var(--go)}.keys .ring:disabled{opacity:.4;cursor:default}
+.keys .main{width:88px;height:88px;border-radius:50%;background:var(--go);color:var(--on);display:grid;place-items:center}
+.play input{display:block;width:100%;height:44px;margin:16px 0 0;accent-color:var(--go);cursor:pointer;touch-action:none}
+.play .times{display:flex;justify-content:space-between;font-size:15px;line-height:1.3;color:var(--soft);font-variant-numeric:tabular-nums}
+.parts{margin-top:24px;border-top:1px solid var(--line)}
+.parts button{display:flex;justify-content:space-between;align-items:center;gap:12px;width:100%;min-height:52px;border-bottom:1px solid var(--line);font-weight:600}
+.parts span+span{font-size:15px;font-weight:500;color:var(--soft);font-variant-numeric:tabular-nums}
+.parts [aria-current=true],.parts [aria-current=true] span{color:var(--go)}
+[lang=ar] .play h2{font-size:20px;line-height:1.6;min-height:128px;font-weight:600}
 .leave{transition:height .24s ease,opacity .16s ease,padding .24s ease;opacity:0}
 @media(prefers-reduced-motion:reduce){.leave{transition:none}}
 </style>
@@ -150,13 +168,13 @@ const svg=(w,h,d,o)=>`<svg width="${w}" height="${h}" viewBox="0 0 ${o&&o.v||w+'
 const I={out:svg(10,10,'<path d="M2 8l6-6M3.2 2H8v4.8"/>',{s:1.6,f:1}),back:svg(20,20,'<path d="M12.5 4L6.5 10l6 6"/>',{f:1}),down:svg(12,12,'<path d="M2.5 4.5L6 8l3.500-3.500"/>',{s:1.8}),next:svg(18,18,'<path d="M3 9h12M10.500 4.500L15 9l-4.500 4.500"/>',{f:1}),ok:svg(18,18,'<path d="M3 9.500l4 4L15 5"/>'),
 grid:svg(22,22,'<path d="M4 4h5v5H4zM13 4h5v5h-5zM4 13h5v5H4zM13 13h5v5h-5z"/>',{s:1.8}),
 clock:svg(22,22,'<path d="M3.600 8.300A8 8 0 1 1 3 11.500M3.200 4.200v4.300h4.300M11 7v4.300l3 1.800"/>',{s:1.8}),undo:svg(18,18,'<path d="M6.500 3.500L3 7l3.500 3.500M3.300 7H11a4 4 0 0 1 0 8H8"/>',{s:1.8}),talk:svg(16,16,'<path d="M8 2.500c3.300 0 6 2.200 6 5s-2.700 5-6 5c-.7 0-1.300-.1-1.900-.3L3 13.500l.7-2.600C2.600 10 2 8.800 2 7.500c0-2.800 2.700-5 6-5z"/>',{s:1.4}),two:svg(20,20,'<path d="M12.500 8.500V5a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v8l2.600-2.200H7.500M9.500 8.500H16a2 2 0 0 1 2 2V18l-2.600-2.200H9.500a2 2 0 0 1-2-2v-3.300a2 2 0 0 1 2-2z"/>',{s:1.6})};
-I.play=svg(18,18,'<path d="M5 2.800v12.400L15.500 9z" fill="currentColor"/>',{s:1.4});I.pause=svg(18,18,'<path d="M5.500 3.500v11M12.500 3.500v11"/>',{s:3.6});I.x=svg(16,16,'<path d="M3.500 3.500l9 9M12.500 3.500l-9 9"/>',{s:1.8});
+I.play=svg(18,18,'<path d="M5 2.800v12.400L15.500 9z" fill="currentColor"/>',{s:1.4});I.pause=svg(18,18,'<path d="M5.500 3.500v11M12.500 3.500v11"/>',{s:3.6});I.fwd=svg(22,22,'<path d="M4.500 4v14L14.500 11zM17.500 4.500v13" fill="currentColor"/>',{s:2});I.prev=svg(22,22,'<path d="M17.500 4v14L7.500 11zM4.500 4.500v13" fill="currentColor"/>',{s:2});I.PLAY=svg(36,36,'<path d="M11 6v24L30 18z" fill="currentColor"/>',{s:2.6});I.PAUSE=svg(36,36,'<path d="M12 7.500v21M24 7.500v21"/>',{s:7});I.x=svg(16,16,'<path d="M3.500 3.500l9 9M12.500 3.500l-9 9"/>',{s:1.8});
 const MARK='<svg width="34" height="28" viewBox="0 0 34 28" aria-hidden="true"><circle cx="17" cy="11" r="9.500" fill="#F88323"/><path d="M1 15c6-3 11-2 16 0s10 2.500 16-1v6c-6 3-11 2.500-16 .5S7 18 1 20.500z" fill="#8FD0B4"/><path d="M1 20c6-3 11-1.500 16 .5s10 2 16-.5v5c-6 3-11 2.500-16 1.500S7 24 1 26z" fill="#006456"/></svg>';
 const SCENE=()=>'<picture><source media="(prefers-color-scheme:dark)" srcset="scene-dark.webp"><img class="pic" src="scene-light.webp" width="1179" height="1100" alt="'+_('The sun going down behind Riyadh and the dunes')+'"></picture>';
 /* two languages. The English text stays the memory of what is read, so changing language never brings read news back. */
 const box=(k,v)=>{try{if(v===undefined)return JSON.parse(localStorage.getItem(k));localStorage.setItem(k,JSON.stringify(v))}catch(e){return null}};
 let lang=box('majlis_lang')==='ar'?'ar':'en';const ar=()=>lang==='ar';
-const U={'Listen':'استمع','Playing':'يُقرأ الآن','Loading':'جارٍ التحميل','Carry on listening':'أكمل الاستماع',"The sound didn't load. Press again.":'لم يُحمَّل الصوت. اضغط مرة أخرى.','Stop listening':'إيقاف الاستماع','New':'جديد','Update':'تحديث','Confirmed':'مؤكد','Reported':'بحسب مصدر','Disputed':'محل خلاف','Rumour':'إشاعة','Not confirmed':'غير مؤكد','Trending on X':'متداول في X',
+const U={'Listen':'استمع','Play':'تشغيل','Loading':'جارٍ التحميل','Pause':'إيقاف مؤقت','Next story':'الخبر التالي','Story before':'الخبر السابق','Place in the sound':'الموضع في التسجيل','All parts':'كل الأقسام',"The sound didn't load. Press again.":'لم يُحمَّل الصوت. اضغط مرة أخرى.','Stop listening':'إيقاف الاستماع','New':'جديد','Update':'تحديث','Confirmed':'مؤكد','Reported':'بحسب مصدر','Disputed':'محل خلاف','Rumour':'إشاعة','Not confirmed':'غير مؤكد','Trending on X':'متداول في X',
 'Sources and X posts':'المصادر ومنشورات X','Search on X':'ابحث في X','Source':'المصدر','Sections':'الأقسام','Reading history':'ما قرأته','Mark as read':'قرأته','Mark all as read':'قرأتها كلها','Bring back':'أعِده','Back':'رجوع',
 'What people say':'ماذا يقول الناس','Why it matters':'لماذا يهم','What comes next':'ما القادم','In one line':'في سطر واحد','Also trending, explained':'متداول أيضًا، مع الشرح','Heard, not confirmed':'يُقال ولم يتأكد',
 'How this issue was made':'كيف أُعدّ هذا العدد','All caught up.':'قرأت كل شيء.','New stories show up here when they come.':'الأخبار الجديدة تظهر هنا عند وصولها.','Nothing here yet. What you read moves here.':'لا شيء هنا بعد. ما تقرأه ينتقل إلى هنا.',
@@ -177,7 +195,7 @@ function rich(t){t=String(t);if(ar()&&mostly(t)){const o=[];let p=0;for(const m 
 const btn=(c,f,...k)=>{const b=document.createElement('button');b.type='button';if(c)b.className=c;b.append(...k.flatMap(x=>typeof x==='string'?rich(x):[x]));b.onclick=f;return b};
 const link=(n,u)=>{const a=document.createElement('a');if(/^https:\/\//.test(u||'')){a.href=u;a.target='_blank';a.rel='noopener'}a.append(...rich(/x\.com\/search/.test(u||'')?_('Search on X'):nameOf(n).replace(/^On X:\s*/,ar()?'على X ':'On X ')),raw('',I.out));return a};
 const SECTIONS=[['top','Top'],['saudi','Saudi'],['talk','السالفة'],['world','World'],['money','Money'],['football','Football'],['motor','Motorsport'],['shows','Shows'],['sport','More sport']];
-const NAME_EN=Object.fromEntries(SECTIONS),NAME_AR={top:'الأهم',saudi:'السعودية',talk:'السالفة',world:'العالم',money:'المال',football:'كرة القدم',motor:'المحركات',shows:'الفن',sport:'رياضة'},NAME=new Proxy({},{get:(_x,k)=>(ar()?NAME_AR:NAME_EN)[k]}),OLD={'Motorsport':'motor','Football':'football','Saudi business':'money'},RANK=['Confirmed','Reported','Disputed','Rumour'];
+const NAME_EN={...Object.fromEntries(SECTIONS),story:'The story to bring'},NAME_AR={story:'قصة تحكيها أنت',top:'الأهم',saudi:'السعودية',talk:'السالفة',world:'العالم',money:'المال',football:'كرة القدم',motor:'المحركات',shows:'الفن',sport:'رياضة'},NAME=new Proxy({},{get:(_x,k)=>(ar()?NAME_AR:NAME_EN)[k]}),OLD={'Motorsport':'motor','Football':'football','Saudi business':'money'},RANK=['Confirmed','Reported','Disputed','Rumour'];
 const key=t=>{let h=5381;for(const c of String(t).toLowerCase().replace(/\s+/g,' ').trim())h=(h*33^c.codePointAt(0))>>>0;return h.toString(36)};
 /* what he has read: seen = {key:[time,pressed]}. Pressed, or seen before this opening, is gone. Same memory as the version before. */
 let seen=box('majlis_seen')||{},gate=box('majlis_gate')||0,issue=null,all=[],digest=[],view='home',shown=[],spot={};
@@ -190,7 +208,7 @@ const sort=d=>{const L=[],add=(s,type,o,t)=>L.push({s,type,o,k:key(t)});
   d.sections.forEach(q=>(q.trends||[]).forEach(t=>add(t.s||'talk','trend',t,t.name+t.t)));
   d.also.forEach(t=>add(t.s||(t.ksa?'saudi':'world'),'line',t,t.t));
   (d.unsure||[]).forEach(t=>{const o=typeof t==='string'?{t}:t;add(o.s||'saudi','unsure',o,o.t)});
-  return L.filter(i=>NAME[i.s])};
+  return L.filter(i=>i.s!=='story'&&NAME[i.s])};
 /* which stories a line of the brief is about: shared rare words, best match first */
 const STOP=new Set('the a an of to in on for and or is are was were be been it its this that with from by at as after over than more not no his her their who what will has have had but so says said people today friday thursday wednesday monday tuesday saturday sunday morning'.split(' '));
 const words=t=>[...new Set(String(t).toLowerCase().replace(/[’']s\b/g,'').match(/[\u0600-\u06FF]+|[a-z]{3,}|\d[\d.,]*/g)||[])].filter(w=>!STOP.has(w)).map(w=>w.length>4?w.replace(/(ing|ed|es|s)$/,''):w);
@@ -267,11 +285,11 @@ const caught=()=>{const e=el('div','night full'),t=el('div','top');t.innerHTML=M
 const history_=s=>{const f=document.createDocumentFragment(),R=all.filter(i=>gone(i)&&(s==='all'||i.s===s)).sort((a,b)=>seen[b.k][0]-seen[a.k][0]);f.append(bar(_('Reading history'),(s==='all'?'':NAME[s]+' · ')+(ar()?stories(R.length):R.length+' read')));if(!R.length)f.append(el('p','empty',_('Nothing here yet. What you read moves here.')));let last;R.forEach(i=>{if(s==='all'&&i.s!==last){last=i.s;f.append(el('h2','part',NAME[i.s]))}f.append(item(i,1))});return f};
 
 /* ---------- moving around ---------- */
-const draw=()=>{shown=[];const [v,s]=view.split(':');const done=v==='home'&&!total();app.replaceChildren(done?caught():v==='home'?home():v==='read'?history_(s):section(v));watch();paint()};
+const draw=()=>{shown=[];if(view==='listen'&&!on&&!tape()){view='home';box('majlis_view',view);try{history.replaceState({v:view,d:0},'')}catch(e){}}const [v,s]=view.split(':');const done=v==='home'&&!total();app.replaceChildren(done?caught():v==='home'?home():v==='listen'?listening():v==='read'?history_(s):section(v));watch();paint()};
 const go=(v,k,swap)=>{spot[view]=scrollY;const d=(history.state&&history.state.d)||0;view=v;box('majlis_view',v);try{history[swap?'replaceState':'pushState']({v,d:swap?d:d+1},'')}catch(e){}draw();
   const t=k&&shown.find(x=>x[0].k===k);scrollTo(0,t?t[1].getBoundingClientRect().top+scrollY-app.querySelector('.head').offsetHeight-$('clock').offsetHeight:0)};
 const back=()=>{if(history.state&&history.state.d>0)history.back();else{view='home';box('majlis_view',view);draw();scrollTo(0,spot.home||0)}};
-addEventListener('popstate',e=>{if(!issue)return;view=(e.state&&e.state.v)||'home';if(view!=='home'&&!view.startsWith('read:')&&!of(view).length)view='home';box('majlis_view',view);draw();scrollTo(0,spot[view]||0)});
+addEventListener('popstate',e=>{if(!issue)return;view=(e.state&&e.state.v)||'home';if(view!=='home'&&view!=='listen'&&!view.startsWith('read:')&&!of(view).length)view='home';box('majlis_view',view);draw();scrollTo(0,spot[view]||0)});
 try{history.scrollRestoration='manual'}catch(e){}
 document.addEventListener('click',e=>{const m=app.querySelector('.menu');if(m&&!m.contains(e.target)&&!m.by.contains(e.target))shut()});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&shut(true))e.preventDefault()});
@@ -290,34 +308,68 @@ const watch=()=>{clearInterval(pulse);pulse=setInterval(()=>{if(document.hidden)
   if(n)save()},500)};
 /* ---------- listen ---------- */
 /* listen.json belongs to one issue. Without it, or from another issue, there is no button and everything else is as always. */
-const A=$('sound');let hear=null,on=false,bad=false;
+const A=$('sound');let hear=null,on=false,bad=false,deck=null,want=null,goal=null,kept=0;
 const tape=()=>!issue||issue.late==='No connection. This is the last issue you opened.'||!hear||hear.issue!==issue.issue||hear.date!==issue.date||hear.built!==issue.built||!hear[lang]||!/^listen-[a-z]+\.mp3$/.test(hear[lang].f)?null:hear[lang];
 const mmss=s=>Math.floor(s/60)+':'+String(Math.floor(s%60)).padStart(2,'0');
-const hush=x=>{on=false;bad=x===true;A.pause();if(A.hasAttribute('src')){A.removeAttribute('src');A.load()}paint()};
-const press=()=>{const t=tape();if(on&&!A.paused){A.pause();return}if(!on){if(!t)return;on=true;bad=false;A.src=t.f+'?v='+encodeURIComponent(hear.v||hear.issue);try{navigator.audioSession.type='playback'}catch(e){}
-    if('mediaSession'in navigator&&window.MediaMetadata){const M=navigator.mediaSession;M.metadata=new MediaMetadata({title:day(issue.date),artist:'Dayline',artwork:[{src:'icon-512.png',sizes:'512x512',type:'image/png'}]});for(const [k,n]of[['seekbackward',-15],['seekforward',15]])try{M.setActionHandler(k,()=>{A.currentTime=Math.max(0,Math.min(A.duration||0,A.currentTime+n))})}catch(e){}}}
-  A.play().catch(e=>{if(on&&e.name!=='AbortError')hush(true)});paint()};
-const player=()=>{const b=btn('hear',press),w=el('span','w'),t=el('span','tm');t.dir='ltr';b.append(raw('ic',''),w,t,document.createElement('i'));return b};
-const fill=b=>{const t=tape(),go=on&&!A.paused,len=A.duration>0&&isFinite(A.duration)?A.duration:t?t.s:0,w=bad?"The sound didn't load. Press again.":!on?'Listen':go?(A.readyState<3?'Loading':'Playing'):'Carry on listening',m=Math.max(1,Math.round(len/60));
-  const set=(c,x)=>{const e=b.querySelector(c);if(e.textContent!==x)e.textContent=x},ic=go?'pause':'play',q=b.querySelector('.ic');if(q.dataset.i!==ic){q.dataset.i=ic;q.innerHTML=I[ic]}
-  set('.w',_(w));const T=b.querySelector('.tm');T.dir=on?'ltr':ar()?'rtl':'ltr';set('.tm',on?'-'+mmss(Math.max(0,len-A.currentTime)):ar()?num(m,'دقيقة','دقيقتان','دقائق','دقيقة'):m+' min');b.lastElementChild.style.width=on&&len?100*A.currentTime/len+'%':'0';
-  b.setAttribute('aria-label',go?(ar()?'إيقاف مؤقت':'Pause'):_(w))};
-const paint=()=>{const slot=app.querySelector('.slot'),N=$('now');if(slot){const want=on||tape();if(!want)slot.replaceChildren();else{const late=!slot.firstChild,ref=late&&scrollY>0&&slot.nextElementSibling,y=ref&&ref.getBoundingClientRect().top;if(late)slot.append(player());fill(slot.firstChild);
+/* the stops: one for each story that is told, inside the same sections as the app */
+const stops=()=>{const t=on?deck:tape(),L=[];if(t&&Array.isArray(t.p))for(const q of t.p)if(q&&NAME[q.s]&&Array.isArray(q.i))for(const x of q.i)if(Array.isArray(x)&&x[0]>=0)L.push({s:q.s,a:x[0],k:x[1]?key(x[1]):'',t:String(x[2]||(ar()?'':x[1])||'')});return L};
+const at=()=>want!=null?want:on?A.currentTime||0:kept,len=()=>A.duration>0&&isFinite(A.duration)?A.duration:((on?deck:tape())||{}).s||0;
+const here=L=>{let n=L.length?0:-1;L.forEach((x,i)=>{if(at()>=x.a-.05)n=i});return n};
+const told=x=>{const i=x&&x.k&&all.find(q=>q.k===x.k||q.type==='trend'&&key(q.o.t)===x.k);return i?i.o:null},title=o=>say(o,o.h?'h':'t'),name=(x,o)=>o?title(o):x?x.t||NAME[x.s]:day(issue.date);
+/* when the sound breaks, the place is kept. Without a sound to offer, the listening page would be dead, so it goes home. */
+const hush=x=>{bad=x===true;kept=bad?at():0;on=false;deck=want=goal=null;A.pause();if(A.hasAttribute('src')){A.removeAttribute('src');A.load()}if(view==='listen'&&issue&&!tape()){draw();scrollTo(0,0)}else paint()};
+const sound=()=>A.play().catch(e=>{if(on&&e.name!=='AbortError')hush(true)});
+const start=a=>{const t=tape();if(!t)return;want=(a==null?kept:a)||null;kept=0;deck=t;on=true;bad=false;A.src=t.f+'?v='+encodeURIComponent(hear.v||hear.issue);try{navigator.audioSession.type='playback'}catch(e){}
+  if('mediaSession'in navigator)for(const [k,f]of[['play',()=>on?sound():start()],['pause',()=>A.pause()],['nexttrack',()=>step(1)],['previoustrack',()=>step(-1)]])try{navigator.mediaSession.setActionHandler(k,f)}catch(e){}
+  sound();paint()};
+const press=()=>{if(!on)return start();if(A.paused)sound();else A.pause();paint()};
+/* before the sound knows its length, the place he chose is kept and used as soon as it can be */
+const jump=(a,quiet)=>{if(!on)return start(a);goal=null;if(A.readyState){want=null;A.currentTime=a}else want=a;if(A.paused&&!quiet)sound();paint()};
+const step=d=>{const L=stops(),n=here(L);if(n<0)return;const m=d>0?n+1:at()-L[n].a>3?n:n-1;if(m<L.length)jump(L[Math.max(0,m)].a)};
+A.addEventListener('loadedmetadata',()=>{if(want!=null){goal=want;want=null;A.currentTime=goal}});
+/* Safari can forget a place that was set before the sound began: look once more when it plays */
+A.addEventListener('playing',()=>{const g=goal;goal=null;if(g!=null&&Math.abs(A.currentTime-g)>1.5)A.currentTime=g});
+const player=()=>{const b=el('div','hear'),p=btn('ic',()=>on?press():listen(),raw('','')),o=btn('open',()=>on?go('listen'):listen(),el('span','w'),el('span','tm')),n=btn('nx',()=>step(1),raw('flip',I.fwd));n.setAttribute('aria-label',_('Next story'));b.append(p,o,n,document.createElement('i'));return b};
+const listen=()=>{start();if(on&&view!=='listen')go('listen')};
+const busy=()=>on&&!A.paused&&A.readyState<3;
+const ICON=(e,i,t)=>{if(e.dataset.i!==i){e.dataset.i=i;e.innerHTML=I[i]}if(e.getAttribute('aria-label')!==t)e.setAttribute('aria-label',t)};
+const words_=(e,t,o)=>{if(e.dataset.t===t)return;e.dataset.t=t;e.replaceChildren(...rich(t));e.removeAttribute('dir');e.removeAttribute('lang');if(o)side(e,o,o.h?'h':'t')};
+const FAIL="The sound didn't load. Press again.";
+const fill=b=>{const go_=on&&!A.paused,L=stops(),x=on&&L[here(L)],o=told(x),q=b.querySelectorAll('button'),m=Math.max(1,Math.round(len()/60));
+  ICON(q[0],go_?'pause':'play',_(go_?'Pause':on?'Play':'Listen'));
+  words_(b.querySelector('.w'),bad?_(FAIL):!on?_('Listen'):name(x,o),!bad&&o);
+  q[1].setAttribute('aria-label',on?_('All parts'):_('Listen')+(bad?'. '+_(FAIL):''));q[1].classList.toggle('cut',on&&!!L.length);q[2].hidden=!on||!L.length;q[2].disabled=here(L)>=L.length-1;
+  const T=b.querySelector('.tm'),t=bad?'':on?busy()?_('Loading'):'':ar()?num(m,'دقيقة','دقيقتان','دقائق','دقيقة'):m+' min';if(T.textContent!==t)T.textContent=t;
+  b.lastElementChild.style.width=on&&len()?100*at()/len()+'%':'0'};
+/* ---------- the listening page ---------- */
+const listening=()=>{const f=document.createDocumentFragment(),L=stops(),w=el('div','play'),k=el('div','keys'),p=btn('main',press),l=btn('ring',()=>step(-1),raw('',I.prev)),n=btn('ring',()=>step(1),raw('',I.fwd)),r=document.createElement('input'),t=el('div','times');
+  f.append(bar(_('Listen'),day(issue.date)));l.setAttribute('aria-label',_('Story before'));n.setAttribute('aria-label',_('Next story'));k.dir=t.dir=r.dir='ltr';k.append(l,p,n);if(!L.length)l.hidden=n.hidden=true;
+  r.type='range';r.min=0;r.step=1;r.setAttribute('aria-label',_('Place in the sound'));r.oninput=()=>jump(+r.value,on&&A.paused);t.append(el('span'),el('span'));
+  const h=el('h2');h.setAttribute('aria-live','off');w.append(el('p','in'),h,k,r,t);f.append(w);
+  if(L.length){const u=el('ul','parts');L.forEach((x,i)=>{if(i&&L[i-1].s===x.s)return;const li=document.createElement('li'),b=btn('',()=>jump(x.a),el('span','',NAME[x.s]),el('span','',mmss(x.a)));b.dataset.s=x.s;li.append(b);u.append(li)});f.append(u)}return f};
+const fillPage=w=>{const go_=on&&!A.paused,L=stops(),n=here(L),x=L[n],o=told(x),T=len(),c=at(),k=w.querySelector('.keys').children,r=w.querySelector('input'),t=w.querySelector('.times').children;
+  words_(w.querySelector('.in'),busy()?_('Loading'):x?NAME[x.s]:'');words_(w.querySelector('h2'),bad?_(FAIL):o?title(o):x?x.t:'',!bad&&o);
+  ICON(k[1],go_?'PAUSE':'PLAY',_(go_?'Pause':'Play'));k[0].disabled=n<1&&c<1;k[2].disabled=n>=L.length-1;
+  r.max=Math.max(1,Math.floor(T)-1);if(+r.value!==Math.round(c))r.value=Math.round(c);r.setAttribute('aria-valuetext',mmss(c));t[0].textContent=mmss(c);t[1].textContent=mmss(T);
+  app.querySelectorAll('.parts button').forEach(b=>b.setAttribute('aria-current',!!x&&b.dataset.s===x.s));};
+/* the lock screen shows the story that is being told */
+let card='';const lock=()=>{if(!on||!('mediaSession'in navigator)||!window.MediaMetadata)return;const L=stops(),x=L[here(L)],o=told(x),z=name(x,o);if(card===z&&navigator.mediaSession.metadata)return;card=z;navigator.mediaSession.metadata=new MediaMetadata({title:z,artist:x?NAME[x.s]:'Dayline',album:'Dayline',artwork:[{src:'icon-512.png',sizes:'512x512',type:'image/png'}]})};
+const paint=()=>{lock();const slot=app.querySelector('.slot'),N=$('now'),page=app.querySelector('.play');if(page)fillPage(page);if(slot){const w=on||bad||tape();if(!w)slot.replaceChildren();else{const late=!slot.firstChild,ref=late&&scrollY>0&&slot.nextElementSibling,y=ref&&ref.getBoundingClientRect().top;if(late)slot.append(player());fill(slot.firstChild);
     /* most browsers keep the place by themselves. Where one doesn't, put back what moved. */
     if(ref)requestAnimationFrame(()=>requestAnimationFrame(()=>{const d=ref.getBoundingClientRect().top-y;if(ref.isConnected&&d>40)scrollBy(0,d)}))}}
-  const mini=(on||bad)&&!slot;if(mini&&!N.firstChild){const x=btn('x',()=>hush(),raw('',I.x));N.append(player(),x)}if(mini){fill(N.firstChild);N.lastChild.setAttribute('aria-label',_('Stop listening'))}N.hidden=!mini;document.body.classList.toggle('hearing',mini)};
-for(const k of['play','pause','timeupdate','durationchange','waiting','playing','canplay','stalled'])A.addEventListener(k,()=>paint());
+  const mini=(on||bad)&&!slot&&!page;if(mini&&!N.firstChild){const x=btn('x',()=>hush(),raw('',I.x));N.append(player(),x)}if(mini){fill(N.firstChild);N.lastChild.setAttribute('aria-label',_('Stop listening'))}else N.replaceChildren();N.hidden=!mini;document.body.classList.toggle('hearing',mini)};
+for(const k of['play','pause','timeupdate','seeking','durationchange','waiting','playing','canplay','stalled'])A.addEventListener(k,()=>paint());
 A.addEventListener('ended',()=>hush());A.addEventListener('error',()=>{if(on)hush(true)});
 /* the small file about the sound may never hold up the news: after a third of a second the page goes on without it */
-const ask=()=>{const q=fetch('listen.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():null).catch(()=>null).then(j=>{hear=j&&typeof j==='object'?j:null;if(issue)paint()});return Promise.race([q,new Promise(r=>setTimeout(r,300))])};
+const ask=()=>{const q=fetch('listen.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():null).catch(()=>undefined).then(j=>{if(j!==undefined)hear=j&&typeof j==='object'?j:null;if(issue)paint()});return Promise.race([q,new Promise(r=>setTimeout(r,300))])};
 const today=()=>new Date().toLocaleDateString('en-GB',{timeZone:'Asia/Riyadh',day:'numeric',month:'long',year:'numeric'});
 let last='';
 const show=(d,off,isNew)=>{const k=JSON.stringify(d),late=off?'No connection. This is the last issue you opened.':d.date.endsWith(today())?'':"Today's issue isn't out yet. This is the one from "+d.date+'.';
   if(k===last&&!isNew&&issue.late===late)return;last=k;if(on&&issue&&(issue.issue!==d.issue||issue.date!==d.date))hush();issue={...d,late};all=sort(d);digest=d.summary.map((t,n)=>({s:'home',type:'sum',o:{t,ar:d.ar&&d.ar.summary&&{t:d.ar.summary[n]}},k:key(t),m:about(d,n)||match(t,all)}));
-  const v=box('majlis_view')||'home';view=!isNew&&(v.startsWith('read:')||of(v).length)?v:'home';try{history.replaceState({v:view,d:0},'')}catch(e){}draw();if(isNew)scrollTo(0,0)};
+  const v=box('majlis_view')||'home';view=(v==='listen'?on||!isNew&&tape():!isNew&&(v.startsWith('read:')||of(v).length))?v:'home';try{history.replaceState({v:view,d:0},'')}catch(e){}draw();if(isNew)scrollTo(0,0)};
 const load=()=>{const isNew=opened(),sound=ask();beat();return fetch('issue.json?t='+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw r.status;return r.json()}).then(d=>sound.then(()=>d)).then(d=>{show(d,false,isNew);box('majlis_last',d)})
   .catch(()=>{const d=box('majlis_last');if(d)show(d,true,isNew);else app.replaceChildren(el('p','empty',_("The issue didn't load. Check your connection and open it again.")))})};
-if(ar())app.firstElementChild.textContent=_("Loading today's issue.");load();document.addEventListener('visibilitychange',()=>{if(!document.hidden)load()});
+if(ar())app.firstElementChild.textContent=_("Loading today's issue.");load();document.addEventListener('visibilitychange',()=>{if(!document.hidden)load()});addEventListener('online',()=>load());
 }
 </script>
 </body>

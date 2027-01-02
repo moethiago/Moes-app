@@ -4,13 +4,471 @@
  "built": "at 11:08 am Riyadh time",
  "en": {
   "f": "listen-en.mp3",
-  "s": 233,
-  "bytes": 1164837
+  "s": 708,
+  "bytes": 3539925,
+  "p": [
+   {
+    "s": "top",
+    "i": [
+     [
+      0.25,
+      "Iran fires seven ballistic missiles at Al-Kharj, all seven are shot down, and for a few minutes the alarm sounds in Riyadh too"
+     ],
+     [
+      31.88,
+      "America and Israel are bombing Iran again, and nobody can say whether its supreme leader is still alive"
+     ],
+     [
+      53.24,
+      "Mohammed bin Salman phoned Trump and tried to talk him out of the attack, American media hear"
+     ],
+     [
+      64.61,
+      "From 4:30 this afternoon Iran threatens every oil port in the Gulf that lets a tanker dock, and oil trades near $95"
+     ]
+    ]
+   },
+   {
+    "s": "saudi",
+    "i": [
+     [
+      82.03,
+      "Saudia cancels its flights to Kuwait, Abu Dhabi, Dubai, Doha and Bahrain until 11 tomorrow morning"
+     ],
+     [
+      96.84,
+      "A martyr’s family gets SAR 1.5 million, a plot of land and help with its loans, say new rules"
+     ],
+     [
+      111.76,
+      "The coalition destroyed another Houthi boat full of explosives in the south of the Red Sea on Friday evening, before it could reach its target."
+     ],
+     [
+      126.4,
+      "Heavy rain with hail can flood the wadis today in Makkah, Madinah, Al-Bahah, Qassim and Hail, and it reaches the west of the Riyadh region; it goes on until Tuesday."
+     ],
+     [
+      138.49,
+      "The new tunnel of King Abdulaziz Road in Riyadh, at Prince Mohammed bin Salman Road, is open: 1,200 metres, three lanes each way and two for buses."
+     ],
+     [
+      162.0,
+      "No children in adverts for donations, and no acted scenes to stir up pity: the new rules for charities begin in 30 days, and a campaign may cost 15% at most."
+     ],
+     [
+      179.54,
+      "The Saudi space academy offers 62 courses this year, from beginners to experts, and registration opens this month."
+     ]
+    ]
+   },
+   {
+    "s": "talk",
+    "i": [
+     [
+      198.4,
+      "Hit back at once, or wait for the right moment? One sentence of the ministry of defence divides the readers"
+     ],
+     [
+      216.87,
+      "“Have mercy on us, we are neighbours”: Iran’s president complains that the Gulf won’t sell him gas"
+     ],
+     [
+      230.3,
+      "غازي الذيابي wins at الصياهد, and his fans push until the barriers fall over"
+     ],
+     [
+      243.93,
+      "Who is a martyr? The new rules name six cases, and the readers say that only God knows"
+     ],
+     [
+      257.31,
+      "«سعودي الأصل»: the Cabinet explains two words, and the readers settle an old argument"
+     ],
+     [
+      275.34,
+      "Three men die in a cash van on the road to ضباء, and the readers talk about the vans"
+     ],
+     [
+      293.44,
+      "How much electricity is in your coffee? 14 halalas more a cup, a writer works out"
+     ],
+     [
+      305.65,
+      "Today «الشولة» begins, the last and coldest star of the المربعانية"
+     ]
+    ]
+   },
+   {
+    "s": "world",
+    "i": [
+     [
+      318.04,
+      "Iran’s answer hits the whole Gulf: one man is dead in Dubai, and a drone damages a site in Qatar"
+     ],
+     [
+      335.0,
+      "Air strikes in Iraq kill ten men of الحشد الشعبي and three soldiers of the army, and the government closes the sky for 24 hours."
+     ],
+     [
+      358.34,
+      "The Democrats take over Congress tomorrow and want to stop the war by refusing the money for it."
+     ],
+     [
+      372.17,
+      "Israeli attacks killed 19 people in Gaza on the first day of the year, seven of them from one family."
+     ],
+     [
+      386.06,
+      "The avalanches in Indian Kashmir have now killed 72 people, and ten are still missing."
+     ]
+    ]
+   },
+   {
+    "s": "money",
+    "i": [
+     [
+      398.12,
+      "The state wants to raise SAR 253 billion in 2027, and one reader can’t sleep over 100 riyals at the grocer’s"
+     ],
+     [
+      413.38,
+      "Tax fines stay cancelled for another six months, until 30 June"
+     ],
+     [
+      428.39,
+      "“A play”: an analyst attacks the last ten minutes of the Saudi stock market"
+     ],
+     [
+      442.77,
+      "Saudi banks earn SAR 96.8 billion in 11 months, 3.3% more than the year before"
+     ]
+    ]
+   },
+   {
+    "s": "football",
+    "i": [
+     [
+      465.39,
+      "مندش needs six minutes to win the derby, Al-Hilal are six points clear, and both clubs are angry with the referee"
+     ],
+     [
+      483.12,
+      "Al-Ahli rebuke their own coach in public, and hours later Neom equalise in the 96th minute"
+     ],
+     [
+      495.49,
+      "Al-Ittihad retire the shirt number 1: from next season it belongs to the fans for good"
+     ],
+     [
+      504.76,
+      "«أنيس قرار المدرج»: Al-Ittihad’s fans still want حاج موسى, but Besiktas are about to get him"
+     ],
+     [
+      520.64,
+      "Al-Hilal’s Martinelli has hurt the same muscle for the fifth time in his career; the club hasn’t said how long he’ll be out."
+     ],
+     [
+      540.21,
+      "Bayern go back to work today, and Kane may play again in February instead of March"
+     ],
+     [
+      554.58,
+      "Striker Arthur Sales, 24, dies two weeks after a blow to the head in training"
+     ],
+     [
+      565.23,
+      "Leeds beat Everton 3-1 and start the year in the Champions League places"
+     ],
+     [
+      577.58,
+      "تركي آل الشيخ watches Derby County in the stadium for the first time, but the club isn’t his yet"
+     ]
+    ]
+   },
+   {
+    "s": "motor",
+    "i": [
+     [
+      592.53,
+      "More engine and less battery: the FIA promises that F1 cars will feel different in 2027"
+     ],
+     [
+      610.69,
+      "Verstappen on the McLaren rumours: he was closer to giving up racing in F1 than to changing teams"
+     ],
+     [
+      623.11,
+      "The Dakar starts in a week, in Portugal and Morocco, because the Kingdom was too dangerous this year"
+     ],
+     [
+      637.05,
+      "MotoGP: Honda warn their new rider Moreira after his drink-driving crash, and may punish him again"
+     ]
+    ]
+   },
+   {
+    "s": "shows",
+    "i": [
+     [
+      649.59,
+      "Songs from the old TV series are on the programme of Riyadh Season this evening, in the Abu Bakr Salem theatre."
+     ]
+    ]
+   },
+   {
+    "s": "sport",
+    "i": [
+     [
+      660.54,
+      "Basketball: LeBron James, 42, breaks his own record as the oldest player with a triple-double."
+     ]
+    ]
+   },
+   {
+    "s": "story",
+    "i": [
+     [
+      668.17,
+      "",
+      "The cave on the way to Al-Kharj"
+     ]
+    ]
+   }
+  ]
  },
  "ar": {
   "f": "listen-ar.mp3",
-  "s": 286,
-  "bytes": 1430637
+  "s": 862,
+  "bytes": 4309485,
+  "p": [
+   {
+    "s": "top",
+    "i": [
+     [
+      0.25,
+      "Iran fires seven ballistic missiles at Al-Kharj, all seven are shot down, and for a few minutes the alarm sounds in Riyadh too"
+     ],
+     [
+      38.11,
+      "America and Israel are bombing Iran again, and nobody can say whether its supreme leader is still alive"
+     ],
+     [
+      63.83,
+      "Mohammed bin Salman phoned Trump and tried to talk him out of the attack, American media hear"
+     ],
+     [
+      79.42,
+      "From 4:30 this afternoon Iran threatens every oil port in the Gulf that lets a tanker dock, and oil trades near $95"
+     ]
+    ]
+   },
+   {
+    "s": "saudi",
+    "i": [
+     [
+      101.7,
+      "Saudia cancels its flights to Kuwait, Abu Dhabi, Dubai, Doha and Bahrain until 11 tomorrow morning"
+     ],
+     [
+      118.33,
+      "A martyr’s family gets SAR 1.5 million, a plot of land and help with its loans, say new rules"
+     ],
+     [
+      136.27,
+      "The coalition destroyed another Houthi boat full of explosives in the south of the Red Sea on Friday evening, before it could reach its target."
+     ],
+     [
+      155.15,
+      "Heavy rain with hail can flood the wadis today in Makkah, Madinah, Al-Bahah, Qassim and Hail, and it reaches the west of the Riyadh region; it goes on until Tuesday."
+     ],
+     [
+      169.36,
+      "The new tunnel of King Abdulaziz Road in Riyadh, at Prince Mohammed bin Salman Road, is open: 1,200 metres, three lanes each way and two for buses."
+     ],
+     [
+      197.83,
+      "No children in adverts for donations, and no acted scenes to stir up pity: the new rules for charities begin in 30 days, and a campaign may cost 15% at most."
+     ],
+     [
+      217.55,
+      "The Saudi space academy offers 62 courses this year, from beginners to experts, and registration opens this month."
+     ]
+    ]
+   },
+   {
+    "s": "talk",
+    "i": [
+     [
+      239.71,
+      "Hit back at once, or wait for the right moment? One sentence of the ministry of defence divides the readers"
+     ],
+     [
+      263.9,
+      "“Have mercy on us, we are neighbours”: Iran’s president complains that the Gulf won’t sell him gas"
+     ],
+     [
+      278.98,
+      "غازي الذيابي wins at الصياهد, and his fans push until the barriers fall over"
+     ],
+     [
+      298.2,
+      "Who is a martyr? The new rules name six cases, and the readers say that only God knows"
+     ],
+     [
+      313.35,
+      "«سعودي الأصل»: the Cabinet explains two words, and the readers settle an old argument"
+     ],
+     [
+      332.54,
+      "Three men die in a cash van on the road to ضباء, and the readers talk about the vans"
+     ],
+     [
+      354.95,
+      "How much electricity is in your coffee? 14 halalas more a cup, a writer works out"
+     ],
+     [
+      371.63,
+      "Today «الشولة» begins, the last and coldest star of the المربعانية"
+     ]
+    ]
+   },
+   {
+    "s": "world",
+    "i": [
+     [
+      385.38,
+      "Iran’s answer hits the whole Gulf: one man is dead in Dubai, and a drone damages a site in Qatar"
+     ],
+     [
+      404.32,
+      "Air strikes in Iraq kill ten men of الحشد الشعبي and three soldiers of the army, and the government closes the sky for 24 hours."
+     ],
+     [
+      431.66,
+      "The Democrats take over Congress tomorrow and want to stop the war by refusing the money for it."
+     ],
+     [
+      447.9,
+      "Israeli attacks killed 19 people in Gaza on the first day of the year, seven of them from one family."
+     ],
+     [
+      465.46,
+      "The avalanches in Indian Kashmir have now killed 72 people, and ten are still missing."
+     ]
+    ]
+   },
+   {
+    "s": "money",
+    "i": [
+     [
+      479.95,
+      "The state wants to raise SAR 253 billion in 2027, and one reader can’t sleep over 100 riyals at the grocer’s"
+     ],
+     [
+      496.41,
+      "Tax fines stay cancelled for another six months, until 30 June"
+     ],
+     [
+      512.93,
+      "“A play”: an analyst attacks the last ten minutes of the Saudi stock market"
+     ],
+     [
+      531.14,
+      "Saudi banks earn SAR 96.8 billion in 11 months, 3.3% more than the year before"
+     ]
+    ]
+   },
+   {
+    "s": "football",
+    "i": [
+     [
+      556.18,
+      "مندش needs six minutes to win the derby, Al-Hilal are six points clear, and both clubs are angry with the referee"
+     ],
+     [
+      577.42,
+      "Al-Ahli rebuke their own coach in public, and hours later Neom equalise in the 96th minute"
+     ],
+     [
+      595.71,
+      "Al-Ittihad retire the shirt number 1: from next season it belongs to the fans for good"
+     ],
+     [
+      608.42,
+      "«أنيس قرار المدرج»: Al-Ittihad’s fans still want حاج موسى, but Besiktas are about to get him"
+     ],
+     [
+      625.68,
+      "Al-Hilal’s Martinelli has hurt the same muscle for the fifth time in his career; the club hasn’t said how long he’ll be out."
+     ],
+     [
+      649.15,
+      "Bayern go back to work today, and Kane may play again in February instead of March"
+     ],
+     [
+      666.58,
+      "Striker Arthur Sales, 24, dies two weeks after a blow to the head in training"
+     ],
+     [
+      681.33,
+      "Leeds beat Everton 3-1 and start the year in the Champions League places"
+     ],
+     [
+      696.95,
+      "تركي آل الشيخ watches Derby County in the stadium for the first time, but the club isn’t his yet"
+     ]
+    ]
+   },
+   {
+    "s": "motor",
+    "i": [
+     [
+      715.08,
+      "More engine and less battery: the FIA promises that F1 cars will feel different in 2027"
+     ],
+     [
+      739.39,
+      "Verstappen on the McLaren rumours: he was closer to giving up racing in F1 than to changing teams"
+     ],
+     [
+      754.43,
+      "The Dakar starts in a week, in Portugal and Morocco, because the Kingdom was too dangerous this year"
+     ],
+     [
+      772.75,
+      "MotoGP: Honda warn their new rider Moreira after his drink-driving crash, and may punish him again"
+     ]
+    ]
+   },
+   {
+    "s": "shows",
+    "i": [
+     [
+      786.82,
+      "Songs from the old TV series are on the programme of Riyadh Season this evening, in the Abu Bakr Salem theatre."
+     ]
+    ]
+   },
+   {
+    "s": "sport",
+    "i": [
+     [
+      799.96,
+      "Basketball: LeBron James, 42, breaks his own record as the oldest player with a triple-double."
+     ]
+    ]
+   },
+   {
+    "s": "story",
+    "i": [
+     [
+      809.12,
+      "",
+      "الكهف الذي في طريق الخرج"
+     ]
+    ]
+   }
+  ]
  },
- "v": "cfd105ff3569"
+ "v": "af37d5aeac78"
 }
