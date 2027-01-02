@@ -34,9 +34,10 @@ EN_VOICE = 'af_heart'
 # the Arabic voice has its own corner, because it needs other versions of the same tools
 FASIH = 'https://huggingface.co/NightPrince/Fasih-TTS-V1/resolve/348f715a4fe52fd4dd39240f420ace2ea29150a3/'
 FASIH_FILES = {'model.pth': 1867864030, 'config.json': 4372, 'vocab.json': 361219, 'speaker_latents.pt': 134664}
-AR_SPEED = 1.15         # the pace of a news bulletin; 1 is slow
+AR_SPEED = 1.3          # gives about 108 words a minute. Measured on 2 January 2027: Saudi TV 100 to 107, Al Arabiya 115, Al Jazeera and Qatar TV 120
 FASIH_TOOLS = ['torch==2.8.0+cpu', 'torchaudio==2.8.0+cpu', 'coqui-tts==0.27.5', 'transformers==4.57.6', 'six', 'numpy']
 MIN_S, MAX_S = 180, 1200
+AR_FLOW = 13            # words in a sentence, on average
 AR_MOST = 8800          # letters, without the marks: about 19 minutes
 ORDER = ['top', 'saudi', 'talk', 'world', 'money', 'football', 'motor', 'shows', 'sport']
 
@@ -432,6 +433,10 @@ def check(talk, issue):
     n = sum(len(letters(i.get('ar') or '')) for q in talk.get('parts') or [] for i in q.get('items') or [])
     if n > AR_MOST:
         wrong.append('the Arabic is too long: %d letters, and %d is the most' % (n, AR_MOST))
+    # the channels speak in flowing sentences of about 20 words. The first try had 9, and that is half of what sounded like a robot
+    S = [len(x.split()) for q in talk.get('parts') or [] for i in q.get('items') or [] for x in re.findall('[^.؟!]+[.؟!]*', i.get('ar') or '') if x.strip()]
+    if S and sum(S) / len(S) < AR_FLOW:
+        wrong.append('the Arabic is chopped up: %.1f words a sentence, and a bulletin has about 20. At least %d: join what belongs together (وذلك، فيما، بينما، بعد أن، حيث), see "how" in talk_example.json' % (sum(S) / len(S), AR_FLOW))
     wrong += ['not told (%s): %s' % (s, h[:110]) for h, s in have.items() if h not in told]
     left = [h for h in may if h not in told]
     if left and not wrong:
@@ -448,7 +453,7 @@ def main(src):
     if wrong:
         sys.exit('STOP: correct talk.json first.\n' + '\n'.join(wrong))
     if '--check' in sys.argv:
-        return print('talk.json is complete:', sum(len(q['items']) for q in talk['parts']), 'stops in', len(talk['parts']), 'parts')
+        return print('talk.json is complete:', sum(len(q['items']) for q in talk['parts']), 'stops in', len(talk['parts']), 'parts. Now run it without --check, in the background, and look once every nine minutes: every look costs him usage.')
     setup()
     import numpy as np, soundfile as sf
     out, h = {'issue': issue['issue'], 'date': issue['date'], 'built': issue.get('built')}, hashlib.sha256()
